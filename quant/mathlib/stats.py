@@ -50,6 +50,26 @@ def mean_absolute_error(actual: Sequence[float], predicted: Sequence[float]) -> 
     return total / len(actual)
 
 
+def weighted_std(returns: Sequence[float], lam: float = 0.94) -> float:
+    """Yakın günlere daha çok ağırlık veren standart sapma (EWMA).
+
+    Her gün varyans tahmini güncellenir:
+        σ²_bugün = λ · σ²_dün + (1 − λ) · r²_dün
+    Yani yeni tahmin, eski tahminle dünkü getirinin karesinin ağırlıklı
+    ortalamasıdır. λ = 0.94 ile dünkü getiri %6, geçmişin tamamı %94 ağırlık alır;
+    eski günlerin etkisi her gün 0.94 ile çarpılarak geometrik olarak söner.
+    """
+    if not 0 < lam < 1:
+        raise ValueError("λ 0 ile 1 arasında olmalı.")
+    if len(returns) < 20:
+        raise ValueError("Ağırlıklı standart sapma için en az 20 getiri gerekir.")
+    # Başlangıç: ilk 20 günün sıradan varyansı
+    variance = std(returns[:20]) ** 2
+    for r in returns[20:]:
+        variance = lam * variance + (1 - lam) * r * r
+    return math.sqrt(variance)
+
+
 def log_returns(prices: Sequence[float]) -> list[float]:
     """Günlük log getiri: r_t = ln(P_t / P_(t−1))
 

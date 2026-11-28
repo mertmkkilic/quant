@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "kind": "human",
+  "label": "baslangic",
+  "instrument": "BRENT",
+  "ticker": "BZ=F",
+  "name": "Brent Petrol",
+  "unit": "USD/varil",
+  "created_at_utc": "2026-11-28T19:33:35Z",
+  "horizon_end": "2027-03-31",
+  "forecast": {
+    "author": "Mert",
+    "target": 120.0,
+    "lower": 111.0,
+    "upper": 123.0,
+    "confidence": 0.9,
+    "horizon_end": "2027-03-31",
+    "rationale": "Fiyat iki faktörün arasında. Önce 100-110 testi, ardından 85'e doğru bir dip, sonrasında 120 seviyesine dönüş beklentisi."
+  },
+  "forecast_hash": "417395ba02face0b525c618b6c4803b7286a3851f54993af8b1dffb77aa01e13"
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "kind": "human",
+  "label": "baslangic",
+  "instrument": "XAUUSD",
+  "ticker": "GC=F",
+  "name": "Altın (ons)",
+  "unit": "USD/ons",
+  "created_at_utc": "2026-11-28T19:33:35Z",
+  "horizon_end": "2027-03-31",
+  "forecast": {
+    "author": "Mert",
+    "target": 4000.0,
+    "lower": 3900.0,
+    "upper": 4150.0,
+    "confidence": 0.9,
+    "horizon_end": "2027-03-31",
+    "rationale": "3.400-3.500 destek bölgesinden tepki alındı. Hedef bölge 3.900-4.150. Asıl soru oraya gelip gelmeyeceği değil, ne zaman geleceği."
+  },
+  "forecast_hash": "0aa90113e852c1533ac1db7b4f18f4437861aec8c315f636a238c9dbc2b14223"
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "kind": "human",
+  "label": "baslangic",
+  "instrument": "NAS100",
+  "ticker": "^NDX",
+  "name": "Nasdaq-100",
+  "unit": "puan",
+  "created_at_utc": "2026-11-28T19:33:35Z",
+  "horizon_end": "2027-03-31",
+  "forecast": {
+    "author": "Mert",
+    "target": 30000.0,
+    "lower": 28600.0,
+    "upper": 31400.0,
+    "confidence": 0.9,
+    "horizon_end": "2027-03-31",
+    "rationale": "24.500 civarında çok güçlü destek var. Fiyatın buradan tepki alıp 30.000 seviyesini hedeflemesi bekleniyor."
+  },
+  "forecast_hash": "df988f0b8cf9744a1687c264fdb352f9d2621c9c83f2a89aeee480beec0aa02a"
+}

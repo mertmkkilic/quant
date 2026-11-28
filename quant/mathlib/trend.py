@@ -49,6 +49,29 @@ class ExponentialFit:
         return (math.exp(self.k) - 1.0) * 100.0
 
 
+def damped_steps(phi: float, h: int) -> float:
+    """Sönümlü trendde h gün sonunda toplam kaç "eğim adımı" ilerlenir.
+
+    Birinci gün eğimin φ katı, ikinci gün φ² katı, ... h. gün φ^h katı kadar
+    ilerlenir. Toplam bir geometrik dizi toplamıdır:
+
+        φ + φ² + ... + φ^h = φ · (1 − φ^h) / (1 − φ)
+
+    φ = 1 ise her gün tam eğim kadar ilerlenir (toplam = h).
+    φ = 0 ise hiç ilerlenmez (toplam = 0).
+    h sonsuza giderken toplam φ / (1 − φ) değerine yaklaşır: trend bir yerde durur.
+    """
+    if not 0 <= phi <= 1:
+        raise ValueError("φ 0 ile 1 arasında olmalı.")
+    if h < 0:
+        raise ValueError("h negatif olamaz.")
+    if phi == 1:
+        return float(h)
+    if phi == 0:
+        return 0.0
+    return phi * (1 - phi**h) / (1 - phi)
+
+
 def fit_linear(xs: Sequence[float], ys: Sequence[float]) -> LinearFit:
     """En küçük kareler doğrusu."""
     if len(xs) != len(ys):
