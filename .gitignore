@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Gizli anahtarlar: ASLA commit edilmez
+.env
+
+# Yerel önbellek (fiyat verisi tekrar çekilebilir)
+data/cache/
+
+# macOS
+.DS_Store
