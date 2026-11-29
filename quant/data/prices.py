@@ -1,11 +1,14 @@
 """Fiyat verisi: Yahoo Finance'ten günlük kapanışlar.
 
-Yahoo bazı sembollerde (ör. Brent, BZ=F) aralıklı olarak boş cevap döndürür:
-aynı istek bir dakika önce çalışıp bir dakika sonra boş gelebilir. Bu yüzden:
-1. Her istek kısa beklemelerle birkaç kez tekrarlanır.
-2. Boş gelirse başlangıç tarihli ve daha kısa dönemli istekler denenir.
-3. Başarılı her çekim yerel önbelleğe (data/cache/) yazılır. Yahoo tamamen
-   cevapsız kalırsa son başarılı veri önbellekten okunur ve bu açıkça yazılır.
+Yahoo bazı sembollerde (ör. Brent, BZ=F) uzun dönem isteklerine aralıklı olarak
+boş cevap döndürür; aynı anda 1 yıllık istek çalışabilir. Bu yüzden veri sırayla
+şu yollarla denenir, her istek kısa beklemelerle birkaç kez tekrarlanır:
+
+1. İstenen dönem (ör. period=2y)
+2. Aynı aralık başlangıç tarihiyle (start=...)
+3. Aynı aralık 1 yıllık parçalar halinde (start/end) ve uç uca eklenerek
+4. Daha kısa dönemler (2y, 1y)
+5. Yerel önbellek (data/cache/): son başarılı veri, açıkça belirtilerek
 """
 
 from __future__ import annotations
@@ -22,18 +25,8 @@ from quant.config import CACHE_DIR
 VALID_PERIODS = ("1mo", "3mo", "6mo", "1y", "2y", "5y", "10y", "ytd", "max")
 _PERIOD_DAYS = {"1mo": 31, "3mo": 92, "6mo": 183, "1y": 366, "2y": 731, "5y": 1827, "10y": 3653}
 _FALLBACK_PERIODS = ("2y", "1y")
+CHUNK_DAYS = 365
 RETRY_WAITS = (2.0, 5.0)  # aynı isteği tekrar denemeden önce beklenecek saniyeler
-
-
-def _attempts(period: str, today: date) -> list[dict]:
-    """Sırayla denenecek istekler."""
-    tries: list[dict] = [{"period": period}]
-    if period in _PERIOD_DAYS:
-        tries.append({"start": (today - timedelta(days=_PERIOD_DAYS[period])).isoformat()})
-    for fallback in _FALLBACK_PERIODS:
-        if fallback != period and _PERIOD_DAYS.get(fallback, 0) < _PERIOD_DAYS.get(period, 10**6):
-            tries.append({"period": fallback})
-    return tries
 
 
 def _cache_path(ticker: str, cache_dir: Path) -> Path:
@@ -67,11 +60,25 @@ def _read_cache(path: Path) -> pd.Series | None:
     return frame["close"].astype(float) if not frame.empty else None
 
 
+def _request(yf, ticker: str, request: dict, retry_waits: tuple[float, ...], tried: list[str]):
+    """Bir isteği birkaç kez dener; veri gelirse DataFrame, gelmezse None döndürür."""
+    label = ", ".join(f"{k}={v}" for k, v in request.items())
+    for wait in (0.0, *retry_waits):
+        if wait:
+            time.sleep(wait)
+        tried.append(label)
+        history = yf.Ticker(ticker).history(interval="1d", auto_adjust=False, **request)
+        if history is not None and not history.empty:
+            return history
+    return None
+
+
 def fetch_closes(
     ticker: str,
     period: str = "2y",
     cache_dir: Path = CACHE_DIR,
     retry_waits: tuple[float, ...] = RETRY_WAITS,
+    today: date | None = None,
 ) -> pd.Series:
     """Bir sembolün günlük kapanış fiyatlarını döndürür.
 
@@ -81,25 +88,54 @@ def fetch_closes(
         raise ValueError(f"Geçersiz dönem: {period}. Geçerli değerler: {', '.join(VALID_PERIODS)}")
     import yfinance as yf  # yalnızca veri çekerken gerekir
 
+    today = today or date.today()
     cache_file = _cache_path(ticker, cache_dir)
     tried: list[str] = []
-    for request in _attempts(period, date.today()):
-        label = ", ".join(f"{k}={v}" for k, v in request.items())
-        for wait in (0.0, *retry_waits):
-            if wait:
-                time.sleep(wait)
-            tried.append(label)
-            history = yf.Ticker(ticker).history(interval="1d", auto_adjust=False, **request)
-            if history is not None and not history.empty:
-                if len(tried) > 1:
-                    print(f"  ({ticker}: {len(tried)}. denemede '{label}' ile alındı)")
-                closes = _clean(history, ticker)
-                _write_cache(closes, cache_file)
-                return closes
+    span = _PERIOD_DAYS.get(period)
 
+    def done(history: pd.DataFrame, how: str) -> pd.Series:
+        if len(tried) > 1:
+            print(f"  ({ticker}: {len(tried)}. denemede {how} ile alındı)")
+        closes = _clean(history, ticker)
+        _write_cache(closes, cache_file)
+        return closes
+
+    # 1–2) Tam aralık: önce dönemle, sonra başlangıç tarihiyle
+    full_requests = [{"period": period}]
+    if span:
+        full_requests.append({"start": (today - timedelta(days=span)).isoformat()})
+    for request in full_requests:
+        history = _request(yf, ticker, request, retry_waits, tried)
+        if history is not None:
+            return done(history, f"'{tried[-1]}'")
+
+    # 3) Tam aralık, 1 yıllık parçalar halinde (en yeniden geriye)
+    if span and span > CHUNK_DAYS + 1:
+        pieces = []
+        end = today + timedelta(days=1)
+        covered = 0
+        while covered < span:
+            start = end - timedelta(days=CHUNK_DAYS)
+            piece = _request(yf, ticker, {"start": start.isoformat(), "end": end.isoformat()}, retry_waits, tried)
+            if piece is None:
+                break
+            pieces.append(piece)
+            covered += CHUNK_DAYS
+            end = start
+        if pieces and covered > CHUNK_DAYS:
+            return done(pd.concat(pieces[::-1]), f"{len(pieces)} parça")
+
+    # 4) Daha kısa dönemler
+    for fallback in _FALLBACK_PERIODS:
+        if fallback != period and _PERIOD_DAYS[fallback] < (span or 10**6):
+            history = _request(yf, ticker, {"period": fallback}, retry_waits, tried)
+            if history is not None:
+                return done(history, f"'period={fallback}' (istenenden kısa)")
+
+    # 5) Önbellek
     cached = _read_cache(cache_file)
     if cached is not None:
-        horizon = pd.Timestamp(date.today() - timedelta(days=_PERIOD_DAYS.get(period, 731)))
+        horizon = pd.Timestamp(today - timedelta(days=span or 731))
         cached = cached[cached.index >= horizon].rename(ticker)
         print(f"  ! {ticker}: Yahoo cevap vermedi; önbellekteki veri kullanılıyor "
               f"(son kapanış {cached.index[-1]:%Y-%m-%d}).")

@@ -1,0 +1,63 @@
+{
+  "description": "31 Ağustos 2026 geriye dönük denemesindeki şok epizodları için doğrulanmış gerçek nedenler. Parmak izi isabet oranını ölçmek için ilk etiketli veri seti.",
+  "verified_on": "2026-11-29",
+  "verified_by": "Mert (kaynak önerisi) + Claude (haber taraması)",
+  "labels": [
+    {
+      "episode_id": "NAS100-SOK-20261030",
+      "fingerprint_verdict": "Fed şahin / faiz yükselişi",
+      "verified_key": "teknoloji_ozel",
+      "verified_detail": "Bilanço: Intel'in zayıf beklentisi (hisse -%28.6) ve Amazon'un artan yapay zeka harcamaları. Aynı gün altının da düşmesi ayrı bir hikâyeydi.",
+      "fingerprint_correct": false,
+      "sources": [
+        "https://lapaasvoice.com/nasdaq-falls-nearly-3-as-intel-and-amazon-trigger-fresh-technology-sell-off/",
+        "https://www.thestar.com.my/tech/tech-news/2026/10/31/october-ends-with-a-thud-for-intel-reddit-ai-stalwarts"
+      ]
+    },
+    {
+      "episode_id": "BRENT-SOK-20261102",
+      "fingerprint_verdict": "Resesyon / büyüme korkusu",
+      "verified_key": "jeopolitik_yumusama",
+      "verified_detail": "ABD-İran savaşında Katar arabuluculuğuyla barış beklentisi; Brent bir haftada %16 düştü.",
+      "fingerprint_correct": false,
+      "sources": [
+        "https://www.nationthailand.com/news/world/40073041",
+        "https://www.nationthailand.com/news/world/40073309"
+      ]
+    },
+    {
+      "episode_id": "NAS100-SOK-20261105",
+      "fingerprint_verdict": "Sınıflandırılamadı",
+      "verified_key": "teknoloji_ozel",
+      "verified_detail": "Siyasi/regülasyon: 3 Kasım ara seçimlerinde Demokratların Kongre'yi kazanması, yapay zeka ve veri merkezi regülasyonu korkusuyla 5 Kasım'da sert teknoloji satışı. Aynı günlerde Brent kendi hikâyesiyle (İran) hareket ediyordu.",
+      "fingerprint_correct": false,
+      "sources": [
+        "https://bdnews24.com/world/americas/pankxnbosh",
+        "https://www.scmp.com/news/world/united-states-canada/article/3373465/ai-storm-dooms-tech-stocks-us2-trillion-decline-darkest-day-2025",
+        "https://www.aa.com.tr/en/world/morning-briefing-nov-5-2026/4112214"
+      ]
+    },
+    {
+      "episode_id": "NAS100-SOK-20261120",
+      "fingerprint_verdict": "Sınıflandırılamadı",
+      "verified_key": "teknoloji_ozel",
+      "verified_detail": "Kısmen doğrulandı: Nvidia'nın 18 Kasım'da beklentiyi aşan bilançosu dört günlük düşüş serisini kesti. 20 Kasım'ın kendisine özgü tetikleyici henüz doğrulanmadı.",
+      "fingerprint_correct": false,
+      "confidence": "orta",
+      "sources": [
+        "https://hdfcsky.com/news/nasdaq-rises-0-23percent-to-24383-83-on-nvidias-103percent-revenue-surge-ends-four-day-losing-streak-dow-falls-191-points",
+        "https://stockanalysis.com/news/stock-futures-rise-nvidia-q3-fy2027-results/"
+      ]
+    },
+    {
+      "episode_id": "XAUUSD-SOK-20261120",
+      "fingerprint_verdict": "Fed şahin / faiz yükselişi",
+      "verified_key": "fed_sahin",
+      "verified_detail": "Dolar 19 ayın zirvesinde, tahvil faizleri yeni faiz artışı beklentisiyle yükseldi; altın 14 ayın dibine indi.",
+      "fingerprint_correct": true,
+      "sources": [
+        "https://www.nationthailand.com/business/trading-investment/40073658"
+      ]
+    }
+  ]
+}

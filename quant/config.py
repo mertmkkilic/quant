@@ -62,3 +62,20 @@ EWMA_LAMBDA = 0.94
 # İç ve dış bant (standart sapma cinsinden)
 INNER_BAND_SIGMA = 1.0  # yaklaşık %68
 OUTER_BAND_SIGMA = 2.0  # yaklaşık %95
+
+# --- Sapma motoru (Faz 2) ---
+JOURNAL_DIR = DATA_DIR / "journal"
+TRACKING_DIR = DATA_DIR / "tracking"
+REPLAY_DIR = DATA_DIR / "replay"
+# Şok: 1 ya da 5 günlük getirinin beklenenden kaç σ saptığı.
+# Neden 2.5 ve 2 değil? Normal dağılımda |z| > 2 şans eseri günlerin yaklaşık %4.6'sında,
+# |z| > 2.5 ise yaklaşık %1.2'sinde görülür. 84 günlük bir çeyrekte, 3 enstrüman ve
+# 2 pencereyle eşik 2 olsaydı yalnızca şans eseri ~23 "şok" beklerdik; 2.5 ile ~6.
+SHOCK_Z = 2.5
+SHOCK_WINDOWS = (1, 5)
+# Aralarında en fazla bu kadar sakin işlem günü olan şok günleri tek epizod sayılır
+EPISODE_GAP_DAYS = 2
+# Kümülatif sapma bu kadar gün üst üste ±2σ dışında kalırsa "kalıcı" sayılır
+PERSISTENT_DAYS = 3
+# Parmak izi: şok günü diğer enstrümanın "hareket etti" sayılması için gereken |z|
+FINGERPRINT_MOVE_Z = 1.0

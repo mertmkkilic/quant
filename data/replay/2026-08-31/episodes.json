@@ -1,0 +1,372 @@
+{
+  "episodes": [
+    {
+      "episode_id": "BRENT_2026-08-31_replay_v1-KUM-20260910",
+      "instrument": "BRENT",
+      "layer": "kümülatif",
+      "source": "BRENT_2026-08-31_replay_v1",
+      "start": "2026-09-10",
+      "end": "2026-09-10",
+      "days": 1,
+      "peak_date": "2026-09-10",
+      "peak_z": 2.32,
+      "peak_window": "kümülatif",
+      "direction": "yukarı",
+      "move_pct": 18.94,
+      "status": "banda döndü",
+      "persistent": false,
+      "peak_move_pct": 0.0,
+      "fingerprint": {
+        "z": {
+          "BRENT": 2.17,
+          "NAS100": -0.93,
+          "XAUUSD": -0.78
+        },
+        "signs": {
+          "BRENT": "+",
+          "NAS100": "0",
+          "XAUUSD": "0"
+        },
+        "pattern": "BRENT▲ NAS100· XAUUSD·",
+        "matches": [
+          {
+            "key": "petrol_ozel",
+            "name": "Petrole özel (OPEC+, stok, arz)",
+            "explanation": "Yalnızca petrol hareket eder: üretim kararı, stok verisi ya da arz kesintisi."
+          }
+        ],
+        "verdict": "Petrole özel (OPEC+, stok, arz)"
+      }
+    },
+    {
+      "episode_id": "BRENT_2026-08-31_replay_v1-KUM-20260915",
+      "instrument": "BRENT",
+      "layer": "kümülatif",
+      "source": "BRENT_2026-08-31_replay_v1",
+      "start": "2026-09-15",
+      "end": "2026-09-15",
+      "days": 1,
+      "peak_date": "2026-09-15",
+      "peak_z": 2.05,
+      "peak_window": "kümülatif",
+      "direction": "yukarı",
+      "move_pct": 20.18,
+      "status": "banda döndü",
+      "persistent": false,
+      "peak_move_pct": 0.0,
+      "fingerprint": {
+        "z": {
+          "BRENT": 1.01,
+          "NAS100": -0.58,
+          "XAUUSD": -0.29
+        },
+        "signs": {
+          "BRENT": "+",
+          "NAS100": "0",
+          "XAUUSD": "0"
+        },
+        "pattern": "BRENT▲ NAS100· XAUUSD·",
+        "matches": [
+          {
+            "key": "petrol_ozel",
+            "name": "Petrole özel (OPEC+, stok, arz)",
+            "explanation": "Yalnızca petrol hareket eder: üretim kararı, stok verisi ya da arz kesintisi."
+          }
+        ],
+        "verdict": "Petrole özel (OPEC+, stok, arz)"
+      }
+    },
+    {
+      "episode_id": "NAS100-SOK-20261030",
+      "instrument": "NAS100",
+      "layer": "şok",
+      "source": "NAS100",
+      "start": "2026-10-30",
+      "end": "2026-10-30",
+      "days": 1,
+      "peak_date": "2026-10-30",
+      "peak_z": -2.84,
+      "peak_window": "1d",
+      "direction": "aşağı",
+      "move_pct": -3.46,
+      "status": "kapandı",
+      "persistent": false,
+      "peak_move_pct": -3.46,
+      "fingerprint": {
+        "z": {
+          "BRENT": 0.84,
+          "NAS100": -2.84,
+          "XAUUSD": -2.17
+        },
+        "signs": {
+          "BRENT": "0",
+          "NAS100": "−",
+          "XAUUSD": "−"
+        },
+        "pattern": "BRENT· NAS100▼ XAUUSD▼",
+        "matches": [
+          {
+            "key": "fed_sahin",
+            "name": "Fed şahin / faiz yükselişi",
+            "explanation": "Yüksek faiz beklentisi, gelecekteki kazançları iskontolayan teknoloji hisselerini ve getirisi olmayan altını baskılar."
+          }
+        ],
+        "verdict": "Fed şahin / faiz yükselişi"
+      }
+    },
+    {
+      "episode_id": "BRENT-SOK-20261102",
+      "instrument": "BRENT",
+      "layer": "şok",
+      "source": "BRENT",
+      "start": "2026-11-02",
+      "end": "2026-11-06",
+      "days": 3,
+      "peak_date": "2026-11-02",
+      "peak_z": -4.1,
+      "peak_window": "1d",
+      "direction": "aşağı",
+      "move_pct": -16.42,
+      "status": "kapandı",
+      "persistent": false,
+      "peak_move_pct": -10.94,
+      "fingerprint": {
+        "z": {
+          "BRENT": -4.1,
+          "NAS100": -1.17,
+          "XAUUSD": 1.17
+        },
+        "signs": {
+          "BRENT": "−",
+          "NAS100": "−",
+          "XAUUSD": "+"
+        },
+        "pattern": "BRENT▼ NAS100▼ XAUUSD▲",
+        "matches": [
+          {
+            "key": "resesyon",
+            "name": "Resesyon / büyüme korkusu",
+            "explanation": "Talep beklentisi düşer, hisseler satılır, para güvenli limana kaçar."
+          }
+        ],
+        "verdict": "Resesyon / büyüme korkusu"
+      }
+    },
+    {
+      "episode_id": "NAS100-SOK-20261105",
+      "instrument": "NAS100",
+      "layer": "şok",
+      "source": "NAS100",
+      "start": "2026-11-05",
+      "end": "2026-11-09",
+      "days": 2,
+      "peak_date": "2026-11-05",
+      "peak_z": -5.24,
+      "peak_window": "1d",
+      "direction": "aşağı",
+      "move_pct": -1.86,
+      "status": "kapandı",
+      "persistent": false,
+      "peak_move_pct": -6.36,
+      "fingerprint": {
+        "z": {
+          "BRENT": 1.35,
+          "NAS100": -5.24,
+          "XAUUSD": 0.64
+        },
+        "signs": {
+          "BRENT": "+",
+          "NAS100": "−",
+          "XAUUSD": "0"
+        },
+        "pattern": "BRENT▲ NAS100▼ XAUUSD·",
+        "matches": [],
+        "verdict": "Sınıflandırılamadı"
+      }
+    },
+    {
+      "episode_id": "NAS100_2026-08-31_replay-KUM-20261120",
+      "instrument": "NAS100",
+      "layer": "kümülatif",
+      "source": "NAS100_2026-08-31_replay",
+      "start": "2026-11-20",
+      "end": "2026-11-20",
+      "days": 1,
+      "peak_date": "2026-11-20",
+      "peak_z": -2.23,
+      "peak_window": "kümülatif",
+      "direction": "aşağı",
+      "move_pct": -18.88,
+      "status": "banda döndü",
+      "persistent": false,
+      "peak_move_pct": 0.0,
+      "fingerprint": {
+        "z": {
+          "BRENT": 0.23,
+          "NAS100": -4.61,
+          "XAUUSD": -3.07
+        },
+        "signs": {
+          "BRENT": "0",
+          "NAS100": "−",
+          "XAUUSD": "−"
+        },
+        "pattern": "BRENT· NAS100▼ XAUUSD▼",
+        "matches": [
+          {
+            "key": "fed_sahin",
+            "name": "Fed şahin / faiz yükselişi",
+            "explanation": "Yüksek faiz beklentisi, gelecekteki kazançları iskontolayan teknoloji hisselerini ve getirisi olmayan altını baskılar."
+          }
+        ],
+        "verdict": "Fed şahin / faiz yükselişi"
+      }
+    },
+    {
+      "episode_id": "NAS100_2026-08-31_replay_v1-KUM-20261120",
+      "instrument": "NAS100",
+      "layer": "kümülatif",
+      "source": "NAS100_2026-08-31_replay_v1",
+      "start": "2026-11-20",
+      "end": "2026-11-20",
+      "days": 1,
+      "peak_date": "2026-11-20",
+      "peak_z": -2.22,
+      "peak_window": "kümülatif",
+      "direction": "aşağı",
+      "move_pct": -19.32,
+      "status": "banda döndü",
+      "persistent": false,
+      "peak_move_pct": 0.0,
+      "fingerprint": {
+        "z": {
+          "BRENT": 0.23,
+          "NAS100": -4.61,
+          "XAUUSD": -3.07
+        },
+        "signs": {
+          "BRENT": "0",
+          "NAS100": "−",
+          "XAUUSD": "−"
+        },
+        "pattern": "BRENT· NAS100▼ XAUUSD▼",
+        "matches": [
+          {
+            "key": "fed_sahin",
+            "name": "Fed şahin / faiz yükselişi",
+            "explanation": "Yüksek faiz beklentisi, gelecekteki kazançları iskontolayan teknoloji hisselerini ve getirisi olmayan altını baskılar."
+          }
+        ],
+        "verdict": "Fed şahin / faiz yükselişi"
+      }
+    },
+    {
+      "episode_id": "NAS100-SOK-20261120",
+      "instrument": "NAS100",
+      "layer": "şok",
+      "source": "NAS100",
+      "start": "2026-11-20",
+      "end": "2026-11-23",
+      "days": 2,
+      "peak_date": "2026-11-23",
+      "peak_z": 5.15,
+      "peak_window": "1d",
+      "direction": "yukarı",
+      "move_pct": 0.86,
+      "status": "kapandı",
+      "persistent": false,
+      "peak_move_pct": 6.86,
+      "fingerprint": {
+        "z": {
+          "BRENT": -1.24,
+          "NAS100": 5.15,
+          "XAUUSD": 2.47
+        },
+        "signs": {
+          "BRENT": "−",
+          "NAS100": "+",
+          "XAUUSD": "+"
+        },
+        "pattern": "BRENT▼ NAS100▲ XAUUSD▲",
+        "matches": [],
+        "verdict": "Sınıflandırılamadı"
+      }
+    },
+    {
+      "episode_id": "XAUUSD_2026-08-31_replay_v1-KUM-20261120",
+      "instrument": "XAUUSD",
+      "layer": "kümülatif",
+      "source": "XAUUSD_2026-08-31_replay_v1",
+      "start": "2026-11-20",
+      "end": "2026-11-20",
+      "days": 1,
+      "peak_date": "2026-11-20",
+      "peak_z": -2.07,
+      "peak_window": "kümülatif",
+      "direction": "aşağı",
+      "move_pct": -21.56,
+      "status": "banda döndü",
+      "persistent": false,
+      "peak_move_pct": 0.0,
+      "fingerprint": {
+        "z": {
+          "BRENT": 0.23,
+          "NAS100": -4.61,
+          "XAUUSD": -3.07
+        },
+        "signs": {
+          "BRENT": "0",
+          "NAS100": "−",
+          "XAUUSD": "−"
+        },
+        "pattern": "BRENT· NAS100▼ XAUUSD▼",
+        "matches": [
+          {
+            "key": "fed_sahin",
+            "name": "Fed şahin / faiz yükselişi",
+            "explanation": "Yüksek faiz beklentisi, gelecekteki kazançları iskontolayan teknoloji hisselerini ve getirisi olmayan altını baskılar."
+          }
+        ],
+        "verdict": "Fed şahin / faiz yükselişi"
+      }
+    },
+    {
+      "episode_id": "XAUUSD-SOK-20261120",
+      "instrument": "XAUUSD",
+      "layer": "şok",
+      "source": "XAUUSD",
+      "start": "2026-11-20",
+      "end": "2026-11-20",
+      "days": 1,
+      "peak_date": "2026-11-20",
+      "peak_z": -3.07,
+      "peak_window": "1d",
+      "direction": "aşağı",
+      "move_pct": -4.62,
+      "status": "kapandı",
+      "persistent": false,
+      "peak_move_pct": -4.62,
+      "fingerprint": {
+        "z": {
+          "BRENT": 0.23,
+          "NAS100": -4.61,
+          "XAUUSD": -3.07
+        },
+        "signs": {
+          "BRENT": "0",
+          "NAS100": "−",
+          "XAUUSD": "−"
+        },
+        "pattern": "BRENT· NAS100▼ XAUUSD▼",
+        "matches": [
+          {
+            "key": "fed_sahin",
+            "name": "Fed şahin / faiz yükselişi",
+            "explanation": "Yüksek faiz beklentisi, gelecekteki kazançları iskontolayan teknoloji hisselerini ve getirisi olmayan altını baskılar."
+          }
+        ],
+        "verdict": "Fed şahin / faiz yükselişi"
+      }
+    }
+  ]
+}

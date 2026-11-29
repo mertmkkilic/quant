@@ -10,6 +10,14 @@ import pandas as pd
 
 # ABD borsa tatilleri (NYSE). Hafta sonları zaten otomatik atlanır.
 US_MARKET_HOLIDAYS = [
+    "2026-01-01",  # Yılbaşı
+    "2026-01-19",  # Martin Luther King Günü
+    "2026-02-16",  # Başkanlar Günü
+    "2026-04-03",  # Kutsal Cuma
+    "2026-05-25",  # Anma Günü
+    "2026-06-19",  # Juneteenth
+    "2026-07-03",  # Bağımsızlık Günü (4 Temmuz cumartesi → cuma)
+    "2026-09-07",  # İşçi Bayramı
     "2026-11-26",  # Şükran Günü
     "2026-12-25",  # Noel
     "2027-01-01",  # Yılbaşı

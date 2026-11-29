@@ -1,6 +1,7 @@
 """Tahmin üretimi ve dondurma testleri (sentetik veriyle, internetsiz)."""
 
 import json
+from datetime import date
 import math
 
 import numpy as np
@@ -79,7 +80,7 @@ def test_invalid_period_rejected_before_network():
 
 
 class _FakeTicker:
-    """Yahoo'yu taklit eder: yalnızca belirli isteklere ve belirli denemeden sonra veri döndürür."""
+    """Yahoo'yu taklit eder: yalnızca belirli istek türlerine ve belirli denemeden sonra veri döndürür."""
 
     calls: list = []
     answers_to: set = set()
@@ -89,12 +90,22 @@ class _FakeTicker:
         self.ticker = ticker
 
     def history(self, **kwargs):
-        key = kwargs.get("period") or "start"
+        if "end" in kwargs:
+            key = "chunk"
+        else:
+            key = kwargs.get("period") or "start"
         _FakeTicker.calls.append(key)
         if key not in _FakeTicker.answers_to or len(_FakeTicker.calls) <= _FakeTicker.fail_first:
             return pd.DataFrame()
-        idx = pd.bdate_range(end="2026-11-27", periods=500, tz="America/New_York")
-        return pd.DataFrame({"Close": np.linspace(60, 95, 500)}, index=idx)
+        if key == "chunk":
+            end = pd.Timestamp(kwargs["end"]) - pd.Timedelta(days=1)
+            idx = pd.bdate_range(start=kwargs["start"], end=end, tz="America/New_York")
+        else:
+            idx = pd.bdate_range(end="2026-11-27", periods=500, tz="America/New_York")
+        return pd.DataFrame({"Close": np.linspace(60, 95, len(idx))}, index=idx)
+
+
+TODAY = date(2026, 11, 28)
 
 
 @pytest.fixture
@@ -114,16 +125,26 @@ def fake_yahoo(monkeypatch):
     [
         ({"5y"}, ["5y"]),
         ({"start"}, ["5y", "start"]),
-        ({"2y"}, ["5y", "start", "2y"]),
+        ({"2y"}, ["5y", "start", "chunk", "2y"]),
     ],
 )
 def test_fetch_falls_back_when_yahoo_returns_empty(fake_yahoo, tmp_path, answers, expected_calls):
     from quant.data.prices import fetch_closes
 
     fake_yahoo.answers_to = answers
-    closes = fetch_closes("BZ=F", period="5y", cache_dir=tmp_path, retry_waits=())
+    closes = fetch_closes("BZ=F", period="5y", cache_dir=tmp_path, retry_waits=(), today=TODAY)
     assert fake_yahoo.calls == expected_calls
     assert len(closes) == 500 and closes.index.tz is None
+
+
+def test_fetch_stitches_one_year_chunks_when_long_requests_fail(fake_yahoo, tmp_path):
+    from quant.data.prices import fetch_closes
+
+    fake_yahoo.answers_to = {"chunk"}
+    closes = fetch_closes("BZ=F", period="2y", cache_dir=tmp_path, retry_waits=(), today=TODAY)
+    assert fake_yahoo.calls == ["2y", "start", "chunk", "chunk", "chunk"]
+    assert closes.index.is_unique and closes.index.is_monotonic_increasing
+    assert closes.index[0] <= pd.Timestamp("2024-12-01") and closes.index[-1] >= pd.Timestamp("2026-11-27")
 
 
 def test_fetch_retries_same_request_before_falling_back(fake_yahoo, tmp_path):
@@ -131,7 +152,7 @@ def test_fetch_retries_same_request_before_falling_back(fake_yahoo, tmp_path):
 
     fake_yahoo.answers_to = {"2y"}
     fake_yahoo.fail_first = 2  # Yahoo ilk iki denemede boş döner
-    fetch_closes("BZ=F", period="2y", cache_dir=tmp_path, retry_waits=(0, 0))
+    fetch_closes("BZ=F", period="2y", cache_dir=tmp_path, retry_waits=(0, 0), today=TODAY)
     assert fake_yahoo.calls == ["2y", "2y", "2y"]
 
 
@@ -139,11 +160,11 @@ def test_fetch_uses_cache_when_yahoo_is_down(fake_yahoo, tmp_path):
     from quant.data.prices import fetch_closes
 
     fake_yahoo.answers_to = {"2y"}
-    first = fetch_closes("BZ=F", period="2y", cache_dir=tmp_path, retry_waits=())
+    first = fetch_closes("BZ=F", period="2y", cache_dir=tmp_path, retry_waits=(), today=TODAY)
     assert (tmp_path / "BZ_F.csv").exists()
 
     fake_yahoo.answers_to = set()  # Yahoo tamamen çöktü
-    second = fetch_closes("BZ=F", period="2y", cache_dir=tmp_path, retry_waits=())
+    second = fetch_closes("BZ=F", period="2y", cache_dir=tmp_path, retry_waits=(), today=TODAY)
     assert second.iloc[-1] == pytest.approx(first.iloc[-1])
     assert second.index[-1] == first.index[-1]
 
@@ -152,5 +173,5 @@ def test_fetch_raises_when_everything_empty_and_no_cache(fake_yahoo, tmp_path):
     from quant.data.prices import fetch_closes
 
     with pytest.raises(RuntimeError, match="Denenenler"):
-        fetch_closes("BZ=F", period="5y", cache_dir=tmp_path, retry_waits=())
-    assert fake_yahoo.calls == ["5y", "start", "2y", "1y"]
+        fetch_closes("BZ=F", period="5y", cache_dir=tmp_path, retry_waits=(), today=TODAY)
+    assert fake_yahoo.calls == ["5y", "start", "chunk", "2y", "1y"]
