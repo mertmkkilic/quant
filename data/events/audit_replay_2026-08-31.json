@@ -1,0 +1,262 @@
+{
+  "audited_on": "2026-11-29",
+  "agent": "Denetçi",
+  "audits": [
+    {
+      "episode_id": "NAS100-SOK-20261030",
+      "move": "NAS100 -%3,46 (z -2,84), 30 Ekim 2026 Cuma; aynı gün altın da düştü (z -2,17)",
+      "audited_route": 1,
+      "claimed_root": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+      "claimed_trigger": "Intel ve Amazon bilançoları teknoloji satışını derinleştirdi",
+      "claimed_confidence": 0.658,
+      "verdict": "ONAY",
+      "checks": {
+        "date": "ok: Intel ve Amazon sonuçları 29 Ekim (Perşembe) kapanış sonrası açıklandı, tepki 30 Ekim seansında geldi. Yıl 2026 olarak doğrulandı.",
+        "source": "ok: AP (NBC Bay Area, Stan Choe) ve Reuters (Star-Advertiser) birbirinden bağımsız iki tier-2 kaynak. İkisi de Intel'in %28,6 düştüğünü ve Amazon'un AI harcaması kaynaklı nakit yakımının endişe yarattığını yazıyor.",
+        "magnitude": "ok: Nasdaq Bileşik -%2,86 (Reuters/AP). NDX'in -%3,46 düşmesi yarı iletken ağırlığıyla tutarlı: SOX -%7,2, Nvidia -%4,2, AMD -%10,9.",
+        "alternatives": "Root cause doğru. Bir gün önce Alphabet'in rekor (%12'yi aşan) düşüşü de aynı capex hikâyesinin parçası ve satış 29 Ekim'de başlamıştı. Parmak izinin 'Fed şahin' etiketi yanlış: AP'ye göre 10 yıllık getiri 4,98'den 4,93'e indi. Getiri düşerken altının düşmesi, Fed kanalından çok hisse satışının yol açtığı marjin çağrısı ve likidite satışıyla açıklanıyor (Commerzbank, investingLive üzerinden). Binance hack haberi kripto hisselerini etkiledi ama NDX için ikincil."
+      },
+      "corrected_explanation": null,
+      "evidence": [
+        {"url": "https://www.nbcbayarea.com/news/national-international/sell-off-tech-stocks-wall-street/4167436/", "publisher": "AP (NBC Bay Area üzerinden)", "tier": 2, "published": "2026-10-30", "supports": "Intel -%28,6 (1974'ten beri en kötü gün), Amazon'un 42,4 milyar $ FCF yakımı, Nasdaq -%2,9; 10 yıllık getiri düştü"},
+        {"url": "https://www.staradvertiser.com/2026/10/30/breaking-news/tech-stocks-tumble-as-amazon-intel-fuel-ai-spending-fears/", "publisher": "Reuters (Star-Advertiser üzerinden)", "tier": 2, "published": "2026-10-30", "supports": "Intel/Amazon sonuçları AI harcama korkusunu artırdı; Nasdaq -%2,86, SOX -%7,2"},
+        {"url": "https://investinglive.com/commodities/gold-s-slide-to-one-year-low-margin-calls-amplified-a-fall-driven-by-fed-hike-bets/", "publisher": "investingLive", "tier": 3, "published": "2026-11-02", "supports": "30 Ekim'de altının %3 düşüşünde teknoloji satışının tetiklediği marjin çağrılarının güçlendirici rolü"}
+      ],
+      "notes": "Route #2 (EVT-20261030-intel-amazon-ai-capex) aynı olayın Gazeteci B kopyası. İki kopya birleştirilseydi güven daha da yüksek çıkardı."
+    },
+    {
+      "episode_id": "BRENT-SOK-20261102",
+      "move": "BRENT -%10,94 (z -4,10), 2 Kasım 2026 Pazartesi; 2–6 Kasım kümülatif -%16,4",
+      "audited_route": 1,
+      "claimed_root": "ABD-İsrail'in İran ile savaşı ve Hürmüz Boğazı arz şoku",
+      "claimed_trigger": "Katar arabuluculuğunda barış umudu: Brent haftada -%16",
+      "claimed_confidence": 0.49,
+      "verdict": "ŞÜPHELİ",
+      "checks": {
+        "date": "ok: İran–Katar görüşmeleri hafta sonu (31 Ekim–1 Kasım) yapıldı, piyasa 2 Kasım Pazartesi tepki verdi. Ancak başlıktaki 'haftada -%16' 2–6 Kasım haftasının toplamı ve 4 Kasım'daki -%8,9'luk ayrı düşüşü (Trump'ın FT röportajı) de içeriyor. Bu nedenle 2 Kasım'ın tetikleyicisi olarak yanıltıcı.",
+        "source": "sorun: Olaya eklenen Reuters/NST haberi 10 Kasım tarihli ve 9 Kasım seansını anlatıyor, 2 Kasım'ı desteklemiyor. Nation Thailand tier-3. Kendi bulduğum tier-2 kaynaklar açıklamayı destekliyor: Reuters (Khaleej Times üzerinden) 2 Kasım'da İran–Katar görüşmeleriyle ~%6 gün içi düşüş, AP (AJC) ise -%7,6 ile 104,77 $ kapanış veriyor.",
+        "magnitude": "sorun: Kaynaklar 113,43 $'dan 104,77 $'a -%7,6 veriyor (AP; Gulf News 21:38 GMT'de -%8,22). Bizim verimizdeki -%10,94 yaklaşık 3,3 puan fazla. Aralık 2026 Brent kontratının vadesi 30 Ekim civarında doluyor olabilir; sürekli vadeli serisindeki kontrat geçişi (roll) yapay bir sıçrama üretmiş olabilir. Bu doğrulanmadı ve veriyle kontrol edilmeli.",
+        "alternatives": "Yön ve neden doğru: barış umudu, Hürmüz'ün yeniden açılma ihtimali, hafta sonu askerî tırmanmanın olmaması. Parmak izinin 'Resesyon / büyüme korkusu' etiketi yanlış; olay arz tarafında jeopolitik bir gerileme. Nasdaq'ın aynı gün düşmesi 30 Ekim'deki AI satışının sürmesinden kaynaklandı (AP)."
+      },
+      "corrected_explanation": "2 Kasım: hafta sonu İran–Katar arabuluculuğu ve Hürmüz'ü yeniden açmayı merkeze alan taslak öneri petrolü sattırdı. Gerçek kapanış hareketi yaklaşık -%7,6. Kalan ~3 puanlık fark büyük olasılıkla vadeli kontrat geçişinden kaynaklanan veri artefaktı. '-%16 haftalık' rakamı 2 Kasım'ın değil 2–6 Kasım dönemi kümülatif hareketinin açıklamasıdır ve 4 Kasım'daki ayrı tetikleyiciyi de içerir.",
+      "evidence": [
+        {"url": "https://www.khaleejtimes.com/business/oil-prices-ease-3-on-optimism-for-qatari-led-talks-on-ending-iran-war", "publisher": "Reuters (Khaleej Times üzerinden)", "tier": 2, "published": "2026-11-02", "supports": "İran–Katar görüşmeleri ve dolaşan taslak öneri; Brent 13:57 GMT'de ~-%6, 106,65 $"},
+        {"url": "https://www.ajc.com/news/2026/11/global-shares-are-mixed-and-us-futures-advance-while-oil-prices-fall-nearly-4/", "publisher": "AP (AJC üzerinden, Stan Choe)", "tier": 2, "published": "2026-11-02", "supports": "Brent -%7,6, 104,77 $ kapanış; İran savaşının belirsizliği"},
+        {"url": "https://gulfnews.com/business/energy/oil-plunges-8-as-us-iran-peace-hopes-ease-hormuz-fears-1.500733408", "publisher": "Gulf News (OilPrice verisi)", "tier": 3, "published": "2026-11-03", "supports": "-%8,22 (21:38 GMT); analistlere göre 'umut, anlaşma değil'"},
+        {"url": "https://www.nst.com.my/amp/business/economy/2026/11/1574340/oil-falls-over-us7-trump-signals-restraint-on-iran", "publisher": "Reuters (NST üzerinden)", "tier": 2, "published": "2026-11-10", "supports": "Yalnızca 'geçen hafta -%16' bilgisi; 9 Kasım seansını anlatıyor, 2 Kasım'ı değil"}
+      ],
+      "notes": "Açıklamanın içeriği doğru, ancak magnitude uyuşmazlığı ve yanlış eşleştirilmiş kaynak nedeniyle ONAY verilmedi."
+    },
+    {
+      "episode_id": "BRENT-SOK-20261102",
+      "move": "BRENT -%10,94 (z -4,10), 2 Kasım 2026",
+      "audited_route": 2,
+      "claimed_root": "ABD-İsrail'in İran ile savaşı ve Hürmüz Boğazı arz şoku",
+      "claimed_trigger": "İran–Katar arabuluculuğu barış umudu yarattı; Brent %8 düştü",
+      "claimed_confidence": 0.3696,
+      "verdict": "ŞÜPHELİ",
+      "checks": {
+        "date": "ok: 2 Kasım 2026.",
+        "source": "sorun: Tek kaynak Gulf News (tier-3, ajans adı yok). Tier-2 teyit olayda yoktu; ben Reuters (Khaleej) ve AP (AJC) ile teyit ettim.",
+        "magnitude": "sorun: -%8,22, uzlaşma sonrası 21:38 GMT fiyatı. Resmî kapanış -%7,6; bizim -%10,94 ile uyuşmuyor (route #1'deki roll şüphesine bakınız).",
+        "alternatives": "Route #1 ile aynı olay. Gazeteci A ve B kopyaları ayrı düğüm olarak tutulmuş."
+      },
+      "corrected_explanation": "Route #1 ile birleştirilmeli. Açıklama aynı, hareket büyüklüğü ise yaklaşık -%7,6 olarak düzeltilmeli.",
+      "evidence": [
+        {"url": "https://gulfnews.com/business/energy/oil-plunges-8-as-us-iran-peace-hopes-ease-hormuz-fears-1.500733408", "publisher": "Gulf News", "tier": 3, "published": "2026-11-03", "supports": "Hafta sonu İran–Katar arabuluculuğu, Hürmüz odaklı taslak öneri, OPEC+ hedefleri değişmedi"},
+        {"url": "https://www.itv.com/news/2026-11-02/us-futures-climb-on-as-energy-prices-retreat", "publisher": "ITV News (ajans adı yok)", "tier": 3, "published": "2026-11-02", "supports": "İran dışişleri bakanına göre öneri, koşullar karşılanırsa Hürmüz'ü iki gün içinde açabilir; Brent sabah -%4,2"}
+      ],
+      "notes": "Yinelenen olay."
+    },
+    {
+      "episode_id": "NAS100-SOK-20261105",
+      "move": "NAS100 -%6,36 (z -5,24), 5 Kasım 2026 Perşembe",
+      "audited_route": 1,
+      "claimed_root": "2026 ABD ara seçimleri: Demokrat zaferi ve AI/veri merkezi regülasyon korkusu",
+      "claimed_trigger": "Ara seçim: Demokratlar iki meclisi kazandı",
+      "claimed_confidence": 0.7401,
+      "verdict": "ONAY",
+      "checks": {
+        "date": "ok, notla: Seçim 3 Kasım'da yapıldı, çöküş 5 Kasım'da geldi (lead 2 gün). 4 Kasım'da endeksler önce yükseldi; Reuters'a göre aynı gün veri merkezi hisselerinde satış başlamıştı ve 5 Kasım AI satışının ikinci günüydü. Gecikmenin nedeni hiçbir kaynakta açıklanmıyor.",
+        "source": "ok: Reuters (ThePrint ve GV Wire'da iki ayrı haber) ve AP (AJC, Stan Choe) bağımsız tier-2 kaynaklar. Hepsi nedeni Demokratların AI altyapısını yavaşlatacak düzenleme ve veri merkezi moratoryumu riskine bağlıyor (ör. Teksas'ta seçilen vali Hinojosa).",
+        "magnitude": "ok: Reuters (GV Wire) Nasdaq 100 için -%6,4 ve 2,5 trilyon $ kayıp veriyor; bizim -%6,36 ile birebir uyumlu. Bileşik -%5,5/-%5,56.",
+        "alternatives": "Ana neden doğru, ama tek başına değil. Güçlendirici etkenler: (1) AP'ye göre yüksek borçlanma maliyetleri ve AI balonu kaygısı; (2) AMD'nin beklenti üstü sonuca rağmen -%17,3 düşmesi, Nvidia -%9,3, SOX -%12'nin üzerinde; (3) Nomura'ya göre kaldıraçlı ETF'lerin kapanışta ~47 milyar $ satışı, Goldman'a göre çok stratejili hedge fonlarının AI pozisyon kayıpları, Vanda'ya göre rekor perakende satış (Wealth Professional, Reuters'a atıfla); (4) Hammack ve Barkin'in şahin sinyalleri. Bu etkenler, ilk tetikleyici olan seçim haberinin pozisyon yoğunluğu nedeniyle zorunlu satışla katlandığını gösteriyor. Yani hareketin büyüklüğünün bir kısmı teknik."
+      },
+      "corrected_explanation": null,
+      "evidence": [
+        {"url": "https://theprint.in/world/democrats-election-wins-spooks-ai-investors-hammering-stocks/3092005/", "publisher": "Reuters (ThePrint üzerinden)", "tier": 2, "published": "2026-11-05", "supports": "Demokrat kazanımları AI altyapısını yavaşlatacak düzenleme korkusu yarattı; Nasdaq -%5,56, 19 ayın en sert düşüşü"},
+        {"url": "https://gvwire.com/2026/11/05/blue-tsunami-wipes-out-2-5-trillion-from-nasdaq-as-investors-fret-about-ai-trade/", "publisher": "Reuters (GV Wire üzerinden)", "tier": 2, "published": "2026-11-05", "supports": "Nasdaq 100 -%6,4; UBS'e göre 2028 veri merkezi kapasite eklemelerinin ~%30'u duraklama riski altında"},
+        {"url": "https://www.ajc.com/news/2026/11/a-wipeout-for-ai-stocks-sends-wall-street-reeling-and-the-sp-500-tumbles-more-than-35/", "publisher": "AP (AJC üzerinden)", "tier": 2, "published": "2026-11-05", "supports": "S&P -%4,4, Nasdaq -%5,5, Nvidia -%9,3, AMD -%17,3; seçim, borçlanma maliyetleri ve balon kaygısı"},
+        {"url": "https://www.wealthprofessional.ca/investments/equity-markets/wall-street-sheds-us3-trillion-in-worst-session-since-april-2025/393958", "publisher": "Wealth Professional (Reuters/CNBC/AP/CNN'e atıfla)", "tier": 3, "published": "2026-11-06", "supports": "Nomura'ya göre ~47 milyar $ kaldıraçlı ETF satışı, Goldman'a göre hedge fon kayıpları, Hammack/Barkin"}
+      ],
+      "notes": "Gazeteci A, WUNC haberini 'NPR/AP' tier-2 olarak işaretlemiş. Haber NPR'dan Rafael Nam'ın imzasını taşıyor; proje kuralına göre tier-3 olmalı. Onay, Reuters ve AP kaynaklarına dayanıyor."
+    },
+    {
+      "episode_id": "NAS100-SOK-20261109",
+      "move": "NAS100 +%3,40 (z +2,56), 9 Kasım 2026 Pazartesi; Brent z -2,13",
+      "audited_route": 1,
+      "claimed_root": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+      "claimed_trigger": "Petrol fiyatlarındaki düşüş enflasyon endişelerini hafifletti; analistler önceki haftanın düşüşünü aşırı tepki olarak gördü",
+      "claimed_confidence": 0.48,
+      "verdict": "ŞÜPHELİ",
+      "checks": {
+        "date": "ok: 9 Kasım 2026 seansı. NST'deki Reuters haberi 10 Kasım tarihli ama 9 Kasım'ı anlatıyor.",
+        "source": "ok: Reuters (NST) ve AP (Click2Houston, Kurtenbach) iki bağımsız tier-2 kaynak. Reuters'ın sabah versiyonunda (Star-Advertiser) petrol hiç geçmiyor; ana gerekçe Morgan Stanley ve UBS'in AI satışını 'aşırı' bulması ve aşırı veri merkezi regülasyonu riskini düşük görmesi.",
+        "magnitude": "ok: Stockanalysis öğlen NDX +%3,3 veriyor; Bileşik +%2,74 (Reuters/AP). SOX +%6,9, AMD +%13,3, Brent -%5,85 (92,57 $).",
+        "alternatives": "Root cause etiketi yanlış. Bu hareket 'AI capex getiri şüphesi' hikâyesinin değil, (a) 5 Kasım'daki seçim kaynaklı aşırı satıştan teknik toparlanmanın (ortalamaya dönüş) ve (b) İran savaşı/petrol kanalının ürünü. Trump'ın CNN'de yeni saldırıyı 'çok olası değil' bulması petrolü düşürdü, bu da enflasyon ve faiz kaygısını azalttı. Sabah haberinde petrol olmaması, ana sürücünün toparlanma ve analist yorumları olduğunu gösteriyor. Hem kök hem kanal yanlış hikâyeye bağlanmış."
+      },
+      "corrected_explanation": "9 Kasım: önceki haftanın seçim kaynaklı AI çöküşünden teknik toparlanma. Morgan Stanley ve UBS satışı aşırı buldu, regülasyon riskini abartılı gördü; çipler (SOX +%6,9) geri döndü. Destekleyici kanal: Trump'ın İran'a yeni saldırıyı olası görmemesiyle Brent -%5,85 düştü, bu da enflasyon ve faiz kaygısını hafifletti. Kök hikâye STORY-us-midterms-2026 (geri dönüş) olmalı, petrol kanalı için STORY-iran-war. Nvidia'nın -%4,2 düşmesi endeksi aşağı çekti, toparlanmayı sınırladı.",
+      "evidence": [
+        {"url": "https://www.nst.com.my/amp/business/corporate/2026/11/1574335/wall-street-jumps-oil-slide-cools-inflation-worries-nvidia", "publisher": "Reuters (NST üzerinden)", "tier": 2, "published": "2026-11-10", "supports": "Petrol düşüşü enflasyon kaygısını azalttı; önceki haftanın satışından toparlanma; Nasdaq +%2,74, SOX +%6,9, Nvidia -%4,2"},
+        {"url": "https://www.click2houston.com/business/2026/11/09/asian-markets-bounce-back-after-a-recovery-for-ai-stocks-on-wall-street/", "publisher": "AP (Click2Houston üzerinden)", "tier": 2, "published": "2026-11-09", "supports": "AI hisseleri seçim kaynaklı satıştan döndü; Brent -%5,8, Trump yeni saldırıyı 'çok olası değil' buldu"},
+        {"url": "https://www.staradvertiser.com/2026/11/09/breaking-news/wall-street-rallies-after-last-weeks-ai-rout-nvidia-falls/", "publisher": "Reuters (Star-Advertiser, fotoğraf kredisi)", "tier": 2, "published": "2026-11-09", "supports": "Sabah versiyonu: MS/UBS satışı aşırı buldu; petrolden söz yok"},
+        {"url": "https://stockanalysis.com/news/nasdaq-100-rallies-after-ai-selloff-nvidia-falls/", "publisher": "StockAnalysis", "tier": 3, "published": "2026-11-09", "supports": "Nasdaq 100 öğlen +%3,3; Brent -%4,7"}
+      ],
+      "notes": "Tetikleyici metni doğru, hikâye eşleştirmesi yanlış."
+    },
+    {
+      "episode_id": "NAS100-SOK-20261109",
+      "move": "NAS100 +%3,40, 9 Kasım 2026",
+      "audited_route": 2,
+      "claimed_root": "Jensen Huang skandalı: ABD'nin Çin casusu saydığı kişiyle ilişki iddiası",
+      "claimed_trigger": "Jensen Huang skandalı: ABD'nin Çin casusu saydığı kişiyle ilişki iddiası",
+      "claimed_confidence": 0.2264,
+      "verdict": "RED",
+      "checks": {
+        "date": "ok: Skandal 8 Kasım (Pazar) haberleri ve yönetim kurulu soruşturması; tepki 9 Kasım'da.",
+        "source": "ok: AP ve Reuters skandalı ve Nvidia'nın düşüşünü doğruluyor.",
+        "magnitude": "sorun, yön ters: Skandal Nvidia'yı -%4,2/-%4,3 düşürdü, yani NDX'e negatif katkı yaptı. Endeks ise +%3,4 yükseldi. Bu olay yükselişi açıklayamaz, ancak yükselişi sınırlamış olabilir.",
+        "alternatives": "Rota yalnızca zamansal yakınlığa ('zaman' bazı) dayanıyor; yön kontrolü yapılmamış. Doğru açıklama route #1'in düzeltilmiş hâli."
+      },
+      "corrected_explanation": "Huang skandalı 9 Kasım yükselişinin nedeni değil, karşı yönlü bir etken. Bu rota elenmeli.",
+      "evidence": [
+        {"url": "https://www.click2houston.com/business/2026/11/09/asian-markets-bounce-back-after-a-recovery-for-ai-stocks-on-wall-street/", "publisher": "AP (Click2Houston üzerinden)", "tier": 2, "published": "2026-11-09", "supports": "Nvidia, Huang soruşturmasıyla -%4,3 düştü; piyasa ise yükseldi"}
+      ],
+      "notes": "Navigasyon algoritmasına işaret (yön) tutarlılığı kontrolü eklenmeli."
+    },
+    {
+      "episode_id": "NAS100-SOK-20261120",
+      "move": "NAS100 -%5,61 (z -4,61), 20 Kasım 2026 Cuma; altın z -3,07",
+      "audited_route": 1,
+      "claimed_root": "Nvidia liderlik krizi: Jensen Huang'ın istifası ve geri dönüşü",
+      "claimed_trigger": "Reuters: SEC icra birimi Nvidia'da olası muhasebe sorunlarını inceliyor",
+      "claimed_confidence": 0.3696,
+      "verdict": "ŞÜPHELİ",
+      "checks": {
+        "date": "ok, ama zamanlama kısmi: Reuters haberi 20 Kasım seans içinde çıktı (24/7 Wall St, Motley Fool, Mostly Markets). Haber geldiğinde Nvidia zaten ~%6 düşüktü (Motley Fool) ve NDX ~%4 kayıptaydı (24/7 Wall St, 15:11 ET). Yani haber düşüşün başlangıcını değil, son ~1,5 puanını açıklıyor.",
+        "source": "sorun: Reuters'ın orijinal metni ne gazeteci verisinde ne benim aramamda açılabildi. Varlığı birden fazla bağımsız tier-3 kaynakta tutarlı biçimde aktarılıyor: iki kaynağa dayanan, 'olası muhasebe sorunları' ifadeli, SEC'in yorum yapmadığı bir haber. Tier-1 ya da açılmış tier-2 teyit yok. WSJ'nin 17 Kasım'daki SEC ifşa soruşturması haberi ayrı ve daha erken bir olay.",
+        "magnitude": "ok: Bileşik -%5,28 (La Nación tablosu), NDX -%5,61 ile uyumlu. Nvidia -%14,01, kapanış 125,53 $ (heygotrade).",
+        "alternatives": "Daha güçlü açıklama sektör genelinde AI/çip çöküşü. AMD -%13,25, Micron -%13,89, Broadcom -%12,19 (Kuo: Google 2027 TPU sevkiyatını ~%20 kesebilir), SOX ~-%10,7 düştü. Bu hisselerin Nvidia'ya özgü SEC haberinden etkilenmesi beklenmez. Ayrıca Anthropic halka arzının ikinci gününde -%8,5 düştü ve likidite çekti (Ives). California Başsavcılığı 19 Kasım'da Nvidia'ya celp gönderdi. VIX +%26 ile 35,89'a çıktı, bu da kaldıraç azaltmaya işaret ediyor. Nvidia'nın NDX ağırlığıyla -%14'ün endekse katkısı kabaca 1–1,5 puan; kalan ~4 puan sektör geneli ve zorunlu satış. Kök neden 'Nvidia liderlik krizi'nden çok 'AI capex/çip değerleme çöküşü + kaldıraç tasfiyesi' olmalı; SEC haberi güçlendirici."
+      },
+      "corrected_explanation": "20 Kasım: AI/çip sektöründe kapitülasyon. Broadcom/Google TPU kesintisi iddiası, Anthropic arzının likidite çekmesi ve S&P'nin üst üste yedinci düşüşüyle VIX 35,9'a çıktı ve kaldıraçlı pozisyonlar tasfiye edildi. Seans içinde gelen Reuters SEC-muhasebe haberi Nvidia'yı -%6'dan -%14'e taşıyarak düşüşü derinleştirdi (endekse ek ~1 puan). Kök: STORY-ai-capex-cycle. Nvidia krizi ikincil kanal.",
+      "evidence": [
+        {"url": "https://247wallst.com/investing/2026/11/20/nvidia-stock-plunges-12-after-reuters-reports-an-sec-probe-of-its-accounting-its-nvidias-worst-day-since-deepseek-and-it-has-lost-2-7-trillion-since-october/", "publisher": "24/7 Wall St.", "tier": 3, "published": "2026-11-20", "supports": "Reuters'ın iki kaynağa dayalı SEC haberi seans içinde çıktı; o sırada NDX ~-%4, Broadcom -%12"},
+        {"url": "https://www.fool.com/investing/2026/11/20/nvidia-stock-plunge-wipes-out-nearly-usd500-billion-in-one-day-as-sec-reportedly-probes-its-accounting/", "publisher": "The Motley Fool", "tier": 3, "published": "2026-11-20", "supports": "Haber öncesinde Nvidia zaten %6'nın üzerinde düşüktü; gün sonu ~-%14"},
+        {"url": "https://mostlymarkets.substack.com/p/stock-market-today-the-s-and-p-500", "publisher": "Mostly Markets (Substack)", "tier": 3, "published": "2026-11-21", "supports": "Reuters SEC haberi, Kuo/Broadcom, Anthropic -%8,5, VIX 35,89, 10 yıllık getiri ~%4,91'e düştü"},
+        {"url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-23-2026/", "publisher": "Gotrade", "tier": 3, "published": "2026-11-23", "supports": "NVDA -%14,01, AMD -%13,25, AVGO -%12,19, MU -%13,89; 19 Kasım California AG celbi"},
+        {"url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-11202026-nid20112026/", "publisher": "La Nación ('News Services')", "tier": 3, "published": "2026-11-20", "supports": "Bileşik -%5,3, S&P -%3,7 (düzeltme); neden: AI hisselerinde sert satış"}
+      ],
+      "notes": "SEC haberi var gibi görünüyor ama tier-2 teyidi açılamadı. Bu ana açık bir 'Reuters orijinali aranmalı' görevi olarak kalmalı."
+    },
+    {
+      "episode_id": "NAS100-SOK-20261120",
+      "move": "NAS100 -%5,61, 20 Kasım 2026",
+      "audited_route": 2,
+      "claimed_root": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+      "claimed_trigger": "Anthropic halka arzının AI güvenliği/finansmanı belirsizliğini giderememesi ve diğer teknoloji hisselerinden likidite çekmesi",
+      "claimed_confidence": 0.24,
+      "verdict": "ŞÜPHELİ",
+      "checks": {
+        "date": "ok: Anthropic'in ikinci işlem günü 20 Kasım.",
+        "source": "sorun: Yalnızca Yahoo Finance canlı bloğu (tier-3; Dan Ives yorumu). URL'deki 'november-19' ifadesi yanıltıcı ama içerik 20 Kasım 2026'yı anlatıyor (kontrol edildi).",
+        "magnitude": "ok (endeks hareketi tutarlı), ancak 'likidite çekme' kanalının büyüklüğü ölçülemez.",
+        "alternatives": "Kök hikâye (AI capex) route #1'den daha doğru, fakat tetikleyici zayıf. Çip sektöründeki geniş satış (Broadcom/TPU, AMD, Micron) ve VIX kaynaklı tasfiye daha iyi tetikleyiciler."
+      },
+      "corrected_explanation": "Route #1'in düzeltilmiş açıklamasıyla birleştirilmeli: kök AI capex/çip değerleme çöküşü; Anthropic, Broadcom ve SEC haberi birlikte etkili.",
+      "evidence": [
+        {"url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html", "publisher": "Yahoo Finance", "tier": 3, "published": "2026-11-20", "supports": "Ives: halka arz diğer teknoloji hisselerinden likiditeyi marjinal olarak azalttı; Cook 'geride kalma' riskini vurguladı; SEC haberinden söz yok"}
+      ],
+      "notes": null
+    },
+    {
+      "episode_id": "XAUUSD-SOK-20261120",
+      "move": "XAUUSD -%4,62 (z -3,07), 20 Kasım 2026; aynı gün NAS100 -%5,61",
+      "audited_route": 1,
+      "claimed_root": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+      "claimed_trigger": "Fed Guvernörleri Cook ve Waller'dan şahin mesajlar; Aralık artışı ~%92–97 fiyatlandı",
+      "claimed_confidence": 0.4618,
+      "verdict": "RED",
+      "checks": {
+        "date": "sorun: Waller'ın 50 bp artış çağrısı 18 Kasım Çarşamba günü CNBC'de yapıldı (Reuters/BusinessDay, Stocktwits); 20 Kasım'da yeni bir Waller açıklaması bulunamadı. Cook'un 'geride kalma' yorumu yalnızca tier-3 Yahoo bloğunda geçiyor ve tarihi doğrulanamadı. Aralık artış olasılığı zaten 18 Kasım'da %97,8'di (Reuters), yani 20 Kasım'da yeni bir şahin sürpriz yok.",
+        "source": "sorun: Olayın üç kaynağı da tier-3. Üstelik olayın dayandığı Kitco makalesinde Cook ve Waller hiç geçmiyor.",
+        "magnitude": "ok (vadeli bazda): Kitco'ya göre spot -%2,38 (3.537,90 $, 17:00 ET), Mostly Markets'e göre vadeli -%3,98. Bizim -%4,62 vadeli uzlaşma/kapanış serisiyle uyumlu görünüyor. Spot ile vadeli farkı belgelenmeli.",
+        "alternatives": "Fed kanalı o günün piyasa verisiyle çelişiyor. Kitco'ya göre 10 yıllık getiri ~10 bp düşerek ~%4,94'e indi, 2 yıllık %4,65'e geriledi ve dolar zirvelerden çekildi. Ayrıca vadeliler 50 bp yerine 25 bp'yi daha olası görmeye başladı, bu daha az şahin bir yeniden fiyatlama. Şahin Fed şoku olsaydı getiriler ve dolar yükselirdi. Altın, getiriler düşerken hisselerle birlikte düştü. Bu, güvenli liman alımı değil, hisse çöküşü ve VIX sıçramasıyla gelen marjin çağrısı ve çapraz varlık tasfiyesi. Gümüşün -%4 ile -%7 arasında düşmesi de bununla tutarlı. Aynı desen 30 Ekim'de de görüldü (Commerzbank). Şahin Fed rejimi altının genel düşüş trendinin arka planı, 20 Kasım'ın tetikleyicisi değil."
+      },
+      "corrected_explanation": "20 Kasım altın düşüşü: AI hisselerindeki çöküş (S&P düzeltmeye girdi, VIX 35,9) marjin çağrıları ve çapraz varlık kaldıraç azaltımı yarattı; yatırımcılar kâr içindeki/likit metal pozisyonlarını sattı. Getiriler ve dolar düştüğü için Fed kanalı o gün işlemedi. Fed'in artırım döngüsü yalnızca yapısal arka plan. Kök: AI çöküşü kaynaklı tasfiye (route #2'nin kanalı), arka plan: STORY-fed-tightening-2026.",
+      "evidence": [
+        {"url": "https://www.kitco.com/news/article/2026-11-20/gold-falls-toward-3500-silver-slides-stock-markets-enter-correction", "publisher": "Kitco", "tier": 3, "published": "2026-11-20", "supports": "Spot -%2,38; metaller hisselerle birlikte düştü (tasfiye); 10 yıllık getiri ~10 bp düştü, dolar geriledi; Cook/Waller'dan söz yok"},
+        {"url": "https://www.businessday.co.za/world/americas/2026-11-18-waller-hints-at-more-aggressive-fed-response-over-inflation/", "publisher": "Reuters (BusinessDay üzerinden)", "tier": 2, "published": "2026-11-18", "supports": "Waller'ın 50 bp çağrısı 18 Kasım'da yapıldı, 20 Kasım'da değil"},
+        {"url": "https://stocktwits.com/news-articles/markets/equity/fed-s-waller-stresses-on-the-need-for-half-point-rate-hike-in-december-says-i-am-very-concerned-about-inflation/cNbg5eSR9LV", "publisher": "Stocktwits", "tier": 3, "published": "2026-11-18", "supports": "Waller'ın 'enflasyondan çok endişeliyim' sözünün tarihi 18 Kasım"},
+        {"url": "https://www.nst.com.my/amp/business/economy/2026/11/1580594/gold-drops-2pct-over-one-year-low-hawkish-fed-signals-boost-dollar", "publisher": "Reuters (NST üzerinden)", "tier": 2, "published": "2026-11-18", "supports": "Aralık artış olasılığı 18 Kasım'da zaten %97,8; Fed sinyalleri ve dolar o günün altın düşüşünü açıklıyordu"},
+        {"url": "https://mostlymarkets.substack.com/p/stock-market-today-the-s-and-p-500", "publisher": "Mostly Markets (Substack)", "tier": 3, "published": "2026-11-21", "supports": "Altın vadeli -%3,98; High Ridge'den Meger zorunlu tasfiyeye işaret etti"}
+      ],
+      "notes": "Mostly Markets, Waller'ın 'çok, çok endişeliyim' sözünü 20 Kasım hikâyesine bağlıyor; bu söz 18 Kasım tarihli. Gazeteci verisi tarihi bu ikincil kaynaktan devralmış olabilir."
+    },
+    {
+      "episode_id": "XAUUSD-SOK-20261120",
+      "move": "XAUUSD -%4,62, 20 Kasım 2026",
+      "audited_route": 2,
+      "claimed_root": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+      "claimed_trigger": "VIX sıçramasının tetiklediği marjin çağrısı tasfiyeleri",
+      "claimed_confidence": 0.24,
+      "verdict": "ŞÜPHELİ",
+      "checks": {
+        "date": "ok: 20 Kasım 2026, VIX +%26 ile 35,89 (Mostly Markets).",
+        "source": "sorun: Yalnızca otomatik tier-3 özet (Stock Market Watch). Kanal Kitco ve Mostly Markets'teki tasfiye yorumlarıyla tutarlı ama tier-2 teyit yok.",
+        "magnitude": "ok: Kaynakta -%4,14 vadeli; bizim -%4,62 ile yakın.",
+        "alternatives": "Bu, route #1'den daha iyi bir açıklama ve sıralamada üste çıkmalı. Kanal: AI çöküşü → VIX → marjin çağrısı → altın satışı. Kaynak zayıflığı nedeniyle ONAY verilmedi."
+      },
+      "corrected_explanation": "Route #1 yerine birincil açıklama bu olmalı; tier-2 teyit (Reuters/Bloomberg altın raporu) aranmalı.",
+      "evidence": [
+        {"url": "https://www.kitco.com/news/article/2026-11-20/gold-falls-toward-3500-silver-slides-stock-markets-enter-correction", "publisher": "Kitco", "tier": 3, "published": "2026-11-20", "supports": "Metaller savunma amaçlı alınmak yerine hisselerle birlikte tasfiye edildi"}
+      ],
+      "notes": null
+    },
+    {
+      "episode_id": "NAS100-SOK-20261123",
+      "move": "NAS100 +%6,86 (z +5,15), 23 Kasım 2026 Pazartesi; altın da +, Brent −",
+      "audited_route": 1,
+      "claimed_root": "Nvidia liderlik krizi: Jensen Huang'ın istifası ve geri dönüşü",
+      "claimed_trigger": "Nvidia Jensen Huang'ı yeniden CEO yaptı; hisse %31,5 yükseldi",
+      "claimed_confidence": 0.57,
+      "verdict": "ONAY",
+      "checks": {
+        "date": "ok: SEC 8-K'ya göre yönetim kurulu kararı 22 Kasım 2026 (Pazar), basın bülteni ve imza 23 Kasım. Karar hafta sonu alındı, tepki Pazartesi seansında geldi.",
+        "source": "ok: Tier-1 SEC EDGAR 8-K (Item 5.02) ve basın bülteni (Ex. 99.1): Huang derhâl CEO'luğa iade edildi, kurul ulusal güvenlik riski görmedi, Kress CFO'luğa döndü, yeni Ulusal Güvenlik ve İhracat Kontrol Komitesi kuruldu. Tier-2 Reuters (Investing.com) hissenin %31,5 yükseldiğini ve Trump'ın baskısını aktarıyor. Not: Investing.com sayfasının yayın tarihi 25 Kasım, dateline 23 Kasım.",
+        "magnitude": "ok: Bileşik +%6,5, S&P +%4,7 (La Nación tablosu). NDX +%6,86 ile tutarlı; Nvidia'nın ~1 trilyon $ değer artışı tek başına NDX'e kabaca 3 puan katkı demek.",
+        "alternatives": "Huang'ın dönüşü ana tetikleyici, ancak hareketin yaklaşık yarısı genel toparlanma. S&P 500 yedi günlük düşüş serisiyle zirvesinden %10'un üzerinde aşağıdaydı; La Nación'a göre vadeliler zaten serinin biteceğine işaret ediyordu. Dövülmüş AI hisseleri de geri döndü. Aynı gün altının yükselmesi (+%3,3–3,9) ve VIX'in gerilemesi, 20 Kasım'daki zorunlu tasfiyenin tersine döndüğünü (short covering, risk iştahının geri gelmesi) düşündürüyor. Zayıf PMI ve düşen getiriler (route #2, yalnızca tier-3) ikincil."
+      },
+      "corrected_explanation": null,
+      "evidence": [
+        {"url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nvda-20261122.htm", "publisher": "NVIDIA / SEC EDGAR 8-K", "tier": 1, "published": "2026-11-23", "supports": "Rapor tarihi 22 Kasım 2026; Item 5.02: Huang derhâl CEO ve yönetim kurulu üyeliğine iade edildi"},
+        {"url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm", "publisher": "NVIDIA basın bülteni (8-K Ex. 99.1)", "tier": 1, "published": "2026-11-23", "supports": "Oybirliğiyle iade; ABD hükümeti yetkililerinden görüş alındı; yeni ulusal güvenlik komitesi"},
+        {"url": "https://au.investing.com/news/stock-market-news/huang-returns-as-nvidia-ceo-after-trump-intervention-in-abrupt-board-reversal-4794532", "publisher": "Reuters (Investing.com üzerinden)", "tier": 2, "published": "2026-11-23", "supports": "Nvidia +%31,5, ~1 trilyon $; Trump'ın müdahalesi"},
+        {"url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-11232026-nid23112026/", "publisher": "La Nación ('News Services')", "tier": 3, "published": "2026-11-23", "supports": "Bileşik +%6,5, S&P +%4,7; vadeliler serinin sonuna zaten işaret ediyordu"}
+      ],
+      "notes": "Olay arşivindeki iki kopya (Gazeteci A: EVT-20261123-huang-iade, B: EVT-20261123-huang-yeniden-ceo) birleştirilmeli. Gazeteci A 'tepki bulunamadı' demiş, B ise bulmuş."
+    }
+  ],
+  "systemic_issues": [
+    "Yinelenen olaylar birleştirilmiyor: 30 Ekim (Intel/Amazon), 2 Kasım (Katar) ve 23 Kasım (Huang) olayları iki gazetecide ayrı ID'lerle tutulmuş. Navigasyon bunları rakip rotalar olarak sıralıyor; kanıtları toplamak yerine bölüyor.",
+    "Yön (işaret) tutarlılığı kontrolü yok: 9 Kasım route #2, NDX'i yükselten günde Nvidia'yı düşüren Huang skandalını yalnızca zamansal yakınlıkla ('zaman' bazı) neden olarak öneriyor.",
+    "Hikâye (root) eşleştirmesi tetikleyici metnine göre değil, gazetecinin 'story_hint' alanına göre yapılıyor. 9 Kasım'daki petrol/enflasyon kanalı 'AI capex' hikâyesine bağlanmış.",
+    "Parmak izi sınıflandırıcısı getiri ve dolar verisini kullanmıyor. 30 Ekim ve 20 Kasım 'Fed şahin' etiketlendi, oysa iki günde de 10 yıllık getiri düştü. Hisse + altın birlikte düşerken getiri düşüyorsa doğru sınıf 'zorunlu tasfiye / kaldıraç azaltma' olmalı. 2 Kasım'daki 'Resesyon' etiketi de yanlış; olay jeopolitik arz gerilemesi. Sınıflandırıcıya bir 'likidite/marjin çağrısı' kalıbı ve getiri/DXY girdisi eklenmeli.",
+    "Enstrüman uyuşmazlıkları belgelenmemiş: kaynaklar Nasdaq Bileşik, verimiz NDX; kaynaklar spot altın (Kitco -%2,38), verimiz büyük olasılıkla vadeli (-%4,62). Brent 2 Kasım'da kaynaklar -%7,6 verirken verimiz -%10,94 gösteriyor; vadeli kontrat geçişi (roll) şüphesi var ve fiyat serisi kontrol edilmeli.",
+    "Olay–kaynak tarih eşleşmesi doğrulanmıyor: EVT-20261102-katar-arabuluculugu, 9 Kasım seansını anlatan 10 Kasım tarihli Reuters haberini kaynak gösteriyor. EVT-20261120-fed-cook-waller-sahin, Cook ve Waller'dan hiç söz etmeyen Kitco makalesini kaynak gösteriyor ve Waller'ın 18 Kasım tarihli sözlerini 20 Kasım'a taşıyor.",
+    "Tier hataları: WUNC'deki haber NPR (Rafael Nam) imzalı, ama Gazeteci A onu 'NPR/AP' tier-2 olarak işaretlemiş; proje kuralına göre tier-3. Diğer yandan 'Reuters (X üzerinden)' etiketleri çoğunlukla doğru; Star-Advertiser'da ajans adının yalnızca fotoğraf kredisinden çıkarılması ise zayıf bir kanıt.",
+    "Zaman içi sıralama dikkate alınmıyor: 20 Kasım'da SEC haberi seans içinde, düşüşün büyük kısmı gerçekleştikten sonra geldi. Navigasyon gün içi zamanlamayı bilmediği için güçlendirici bir olayı birincil tetikleyici seçebiliyor. time_et alanı doldurulmalı ve kullanılmalı.",
+    "Sektör geneli hareketler ile tek şirket haberleri ayrıştırılmıyor: tek şirket haberi (Nvidia SEC) AMD, Micron ve Broadcom'un benzer düşüşünü açıklayamaz. Endeks ağırlığı × hisse hareketi ile katkı hesabı eklenmeli.",
+    "Teknik/akış kaynaklı hareketler (kaldıraçlı ETF dengelemesi, hedge fon tasfiyesi, aşırı satış sonrası toparlanma) ayrı bir 'kanal' olarak modellenmiyor. 5, 9, 20 ve 23 Kasım'daki hareketlerin önemli bir kısmı bu kanaldan geliyor.",
+    "Veri hijyeni: episodes_nav.json'da 20 Kasım için 'replay' ve 'replay_v1' kümülatif katmanları çift kayıtlı ve peak_move_pct=0.0. Rotalardaki '::iddiaNN' numaraları events dosyasındaki causal_claims sırasıyla 28 kayık (ör. iddia39 = indeks 11); bu, izlenebilirliği zorlaştırıyor."
+  ]
+}

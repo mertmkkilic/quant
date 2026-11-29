@@ -170,3 +170,13 @@ def test_peak_move_reports_the_window_that_triggered():
     peak = pd.Timestamp(ep.peak_date)
     i = actual.index.get_loc(peak)
     assert ep.peak_move_pct == pytest.approx((actual.iloc[i] / actual.iloc[i - 5] - 1) * 100, abs=0.01)
+
+
+def test_crash_followed_by_rebound_are_separate_episodes():
+    rec, _ = _record()
+    moves = [0.0] * 30
+    moves[10] = -0.06  # cuma çöküş
+    moves[11] = 0.07  # pazartesi toparlanma
+    episodes = shock_episodes("NAS100", shock_table(rec, _actual_following(rec, moves)))
+    assert [e.direction for e in episodes] == ["aşağı", "yukarı"]
+    assert episodes[0].end < episodes[1].start

@@ -1,0 +1,402 @@
+[
+  {
+    "target": "NAS100-SOK-20261030",
+    "noise_probability": 0.00451135338308465,
+    "routes": [
+      {
+        "confidence": 0.658,
+        "root_cause": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+        "channel": [],
+        "trigger": "Intel ve Amazon bilançoları teknoloji satışını derinleştirdi",
+        "trigger_date": "2026-10-30",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-ai-capex-cycle",
+          "EVT-20261030-intel-amazon-bilanco",
+          "NAS100-SOK-20261030"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak+piyasa"
+        ]
+      },
+      {
+        "confidence": 0.564,
+        "root_cause": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+        "channel": [],
+        "trigger": "Intel ve Amazon bilançoları AI harcama korkusunu körükledi; altın 4.000 $ altına indi",
+        "trigger_date": "2026-10-30",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-ai-capex-cycle",
+          "EVT-20261030-intel-amazon-ai-capex",
+          "NAS100-SOK-20261030"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak+piyasa"
+        ]
+      },
+      {
+        "confidence": 0.1359,
+        "root_cause": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+        "channel": [],
+        "trigger": "3. çeyrek GSYH öncü tahmini %3,4; Eylül PCE yıllık %3,6",
+        "trigger_date": "2026-10-29",
+        "lead_days": 1,
+        "nodes": [
+          "STORY-fed-tightening-2026",
+          "EVT-20261029-gsyh-3c-oncu-ve-pce",
+          "NAS100-SOK-20261030"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      }
+    ],
+    "verdict": "Güçlü açıklama"
+  },
+  {
+    "target": "BRENT-SOK-20261102",
+    "noise_probability": 4.1315013825093576e-05,
+    "routes": [
+      {
+        "confidence": 0.49,
+        "root_cause": "ABD-İsrail'in İran ile savaşı ve Hürmüz Boğazı arz şoku",
+        "channel": [],
+        "trigger": "Katar arabuluculuğunda barış umudu: Brent haftada -%16",
+        "trigger_date": "2026-11-02",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-iran-war",
+          "EVT-20261102-katar-arabuluculugu",
+          "BRENT-SOK-20261102"
+        ],
+        "bases": [
+          "hikâye",
+          "piyasa"
+        ]
+      },
+      {
+        "confidence": 0.3696,
+        "root_cause": "ABD-İsrail'in İran ile savaşı ve Hürmüz Boğazı arz şoku",
+        "channel": [],
+        "trigger": "İran–Katar arabuluculuğu barış umudu yarattı; Brent %8 düştü",
+        "trigger_date": "2026-11-02",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-iran-war",
+          "EVT-20261102-katar-arabuluculuk-petrol-cokusu",
+          "BRENT-SOK-20261102"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak+piyasa"
+        ]
+      },
+      {
+        "confidence": 0.13,
+        "root_cause": "ABD-İsrail'in İran ile savaşı ve Hürmüz Boğazı arz şoku",
+        "channel": [],
+        "trigger": "Ekim: gemi saldırılarında rekor ay, Brent 117 doları gördü",
+        "trigger_date": "2026-10-30",
+        "lead_days": 3,
+        "nodes": [
+          "STORY-iran-war",
+          "EVT-20261030-brent-117",
+          "BRENT-SOK-20261102"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      }
+    ],
+    "verdict": "Orta güvenli açıklama"
+  },
+  {
+    "target": "NAS100-SOK-20261105",
+    "noise_probability": 1.605765972299179e-07,
+    "routes": [
+      {
+        "confidence": 0.7401,
+        "root_cause": "2026 ABD ara seçimleri: Demokrat zaferi ve AI/veri merkezi regülasyon korkusu",
+        "channel": [],
+        "trigger": "Ara seçim: Demokratlar iki meclisi kazandı",
+        "trigger_date": "2026-11-03",
+        "lead_days": 2,
+        "nodes": [
+          "STORY-us-midterms-2026",
+          "EVT-20261103-ara-secim",
+          "NAS100-SOK-20261105"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak+zaman"
+        ]
+      },
+      {
+        "confidence": 0.24,
+        "root_cause": "2026 ABD ara seçimleri: Demokrat zaferi ve AI/veri merkezi regülasyon korkusu",
+        "channel": [],
+        "trigger": "Kaldıraçlı ETF satışları (~47 milyar $, Nomura tahmini) ve AI'ya yüklü hedge fonların p…",
+        "trigger_date": "2026-11-05",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-us-midterms-2026",
+          "EVT-20261105-ai-cokusu-secim-sonrasi::iddia39",
+          "NAS100-SOK-20261105"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak"
+        ]
+      },
+      {
+        "confidence": 0.1857,
+        "root_cause": "Apple mali 4. çeyrek sonuçları: rekor gelir 114,5 milyar $",
+        "channel": [],
+        "trigger": "Apple mali 4. çeyrek sonuçları: rekor gelir 114,5 milyar $",
+        "trigger_date": "2026-11-02",
+        "lead_days": 3,
+        "nodes": [
+          "EVT-20261102-apple-bilanco",
+          "NAS100-SOK-20261105"
+        ],
+        "bases": [
+          "zaman"
+        ]
+      }
+    ],
+    "verdict": "Güçlü açıklama"
+  },
+  {
+    "target": "NAS100-SOK-20261109",
+    "noise_probability": 0.01046721632711158,
+    "routes": [
+      {
+        "confidence": 0.48,
+        "root_cause": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+        "channel": [],
+        "trigger": "Petrol fiyatlarındaki düşüş enflasyon endişelerini hafifletti; analistler önceki haftan…",
+        "trigger_date": "2026-11-09",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-ai-capex-cycle",
+          "EVT-20261109-toparlanma-petrol-dususu::iddia41",
+          "NAS100-SOK-20261109"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak"
+        ]
+      },
+      {
+        "confidence": 0.2264,
+        "root_cause": "Jensen Huang skandalı: ABD'nin Çin casusu saydığı kişiyle ilişki iddiası",
+        "channel": [],
+        "trigger": "Jensen Huang skandalı: ABD'nin Çin casusu saydığı kişiyle ilişki iddiası",
+        "trigger_date": "2026-11-08",
+        "lead_days": 1,
+        "nodes": [
+          "EVT-20261108-huang-skandal",
+          "NAS100-SOK-20261109"
+        ],
+        "bases": [
+          "zaman"
+        ]
+      },
+      {
+        "confidence": 0.125,
+        "root_cause": "Apple mali 4. çeyrek sonuçları: rekor gelir 114,5 milyar $",
+        "channel": [],
+        "trigger": "Apple mali 4. çeyrek sonuçları: rekor gelir 114,5 milyar $",
+        "trigger_date": "2026-11-02",
+        "lead_days": 7,
+        "nodes": [
+          "EVT-20261102-apple-bilanco",
+          "NAS100-SOK-20261109"
+        ],
+        "bases": [
+          "zaman"
+        ]
+      }
+    ],
+    "verdict": "Orta güvenli açıklama"
+  },
+  {
+    "target": "NAS100-SOK-20261120",
+    "noise_probability": 4.02668970961868e-06,
+    "routes": [
+      {
+        "confidence": 0.3696,
+        "root_cause": "Nvidia liderlik krizi: Jensen Huang'ın istifası ve geri dönüşü",
+        "channel": [],
+        "trigger": "Reuters: SEC icra birimi Nvidia'da olası muhasebe sorunlarını inceliyor",
+        "trigger_date": "2026-11-20",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-nvidia-leadership",
+          "EVT-20261120-nvidia-sec-muhasebe-haberi",
+          "NAS100-SOK-20261120"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak+piyasa"
+        ]
+      },
+      {
+        "confidence": 0.24,
+        "root_cause": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+        "channel": [],
+        "trigger": "Anthropic halka arzının AI güvenliği/finansmanı belirsizliğini giderememesi ve diğer te…",
+        "trigger_date": "2026-11-20",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-ai-capex-cycle",
+          "EVT-20261120-ai-cokusu-duzeltme::iddia57",
+          "NAS100-SOK-20261120"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak"
+        ]
+      },
+      {
+        "confidence": 0.24,
+        "root_cause": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+        "channel": [],
+        "trigger": "Yüksek AI değerlemeleri ve harcamaları; Nvidia'nın güçlü bilançosu ve Anthropic arzının…",
+        "trigger_date": "2026-11-20",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-ai-capex-cycle",
+          "EVT-20261120-ai-cokusu-duzeltme::iddia58",
+          "NAS100-SOK-20261120"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak"
+        ]
+      }
+    ],
+    "verdict": "Orta güvenli açıklama"
+  },
+  {
+    "target": "XAUUSD-SOK-20261120",
+    "noise_probability": 0.00214058770935785,
+    "routes": [
+      {
+        "confidence": 0.4618,
+        "root_cause": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+        "channel": [],
+        "trigger": "Fed Guvernörleri Cook ve Waller'dan şahin mesajlar; Aralık artışı ~%92–97 fiyatlandı",
+        "trigger_date": "2026-11-20",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-fed-tightening-2026",
+          "EVT-20261120-fed-cook-waller-sahin",
+          "XAUUSD-SOK-20261120"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak+piyasa"
+        ]
+      },
+      {
+        "confidence": 0.24,
+        "root_cause": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+        "channel": [],
+        "trigger": "VIX sıçramasının tetiklediği marjin çağrısı tasfiyeleri",
+        "trigger_date": "2026-11-20",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-ai-capex-cycle",
+          "EVT-20261120-ai-cokusu-duzeltme::iddia61",
+          "XAUUSD-SOK-20261120"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak"
+        ]
+      },
+      {
+        "confidence": 0.1805,
+        "root_cause": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+        "channel": [],
+        "trigger": "Ekim FOMC tutanakları: neredeyse tüm üyeler ek artırım bekliyor",
+        "trigger_date": "2026-11-18",
+        "lead_days": 2,
+        "nodes": [
+          "STORY-fed-tightening-2026",
+          "EVT-20261118-fomc-tutanaklari",
+          "XAUUSD-SOK-20261120"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      }
+    ],
+    "verdict": "Orta güvenli açıklama"
+  },
+  {
+    "target": "NAS100-SOK-20261123",
+    "noise_probability": 2.6048645906640325e-07,
+    "routes": [
+      {
+        "confidence": 0.57,
+        "root_cause": "Nvidia liderlik krizi: Jensen Huang'ın istifası ve geri dönüşü",
+        "channel": [],
+        "trigger": "Nvidia Jensen Huang'ı yeniden CEO yaptı; hisse %31,5 yükseldi",
+        "trigger_date": "2026-11-23",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-nvidia-leadership",
+          "EVT-20261123-huang-yeniden-ceo",
+          "NAS100-SOK-20261123"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak+piyasa"
+        ]
+      },
+      {
+        "confidence": 0.3696,
+        "root_cause": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+        "channel": [],
+        "trigger": "S&P Global öncü hizmet PMI beklentinin altında (54,7)",
+        "trigger_date": "2026-11-23",
+        "lead_days": 0,
+        "nodes": [
+          "STORY-fed-tightening-2026",
+          "EVT-20261123-flash-pmi",
+          "NAS100-SOK-20261123"
+        ],
+        "bases": [
+          "hikâye",
+          "kaynak+piyasa"
+        ]
+      },
+      {
+        "confidence": 0.1279,
+        "root_cause": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+        "channel": [],
+        "trigger": "Anthropic Nasdaq'ta işlem görmeye başladı (rekor halka arz)",
+        "trigger_date": "2026-11-19",
+        "lead_days": 4,
+        "nodes": [
+          "STORY-ai-capex-cycle",
+          "EVT-20261119-anthropic-halka-arz",
+          "NAS100-SOK-20261123"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      }
+    ],
+    "verdict": "Güçlü açıklama"
+  }
+]

@@ -1,0 +1,356 @@
+{
+  "generated_on": "2026-11-29",
+  "agent": "Gazeteci A",
+  "notes": "Tier: 1=resmi/birincil, 2=büyük ajans/finans basını (Reuters/AP/Bloomberg/AFP, başka sitelerde yeniden yayımlanmış olsa da ajans metni esas alındı), 3=diğer. NPR, Al Jazeera, Axios, Fortune, Euronews vb. temkinli olarak tier 3 sayıldı. Güven: high = tier1 veya iki bağımsız tier2; medium = tek tier2; low = yalnız tier3.",
+  "stories": [
+    {
+      "story_id": "STORY-iran-war",
+      "title": "ABD-İsrail'in İran ile savaşı ve Hürmüz Boğazı arz şoku",
+      "root_cause": "ABD ve İsrail 28 Şubat 2026'da İran'a ortak saldırı başlattı (Trump'ın gerekçeleri: nükleer program, uzun menzilli füzeler, vekil güçler, rejim değişikliği çağrısı). İran'ın Hürmüz Boğazı'nı fiilen kapatması, IEA'nın 'tarihin en büyük arz kesintisi' dediği petrol şokunu doğurdu.",
+      "start_date": "2026-02-28",
+      "status_as_of_2026-11-27": "Savaş resmi olarak bitmedi. Haziran'daki geçici mutabakat (MoU) 17 Ağustos'ta 60 günlük süresi dolarken büyük ölçüde çöktü; Kasım başında Katar arabuluculuğunda barış görüşmeleri petrolü sert düşürdü, ancak Trump 12-13 Kasım'da 'İran ile anlaşmaya ihtiyacımız yok' dedi. 27 Kasım itibarıyla kalıcı anlaşma doğrulanamadı; ABD'nin İran limanlarına ablukası ve Körfez'de gemi saldırıları sürüyordu (son durum doğrulanmadı).",
+      "affected": {"BRENT": "+ (savaş/kapanma) / - (ateşkes-barış haberleri)", "NAS100": "mixed", "XAUUSD": "- (petrol→enflasyon→faiz kanalı baskın; güvenli liman etkisi zayıf kaldı)"},
+      "transmission_channels": [
+        "Hürmüz kapanması → Körfez arzında kayıp → Brent yükselişi",
+        "petrol/benzin fiyatı → ABD TÜFE → Fed'in faiz indirimi yerine artırıma dönmesi → dolar ve tahvil faizi yükselişi → altın düşüşü",
+        "savaş/jeopolitik belirsizlik → dolara güvenli liman talebi",
+        "yakıt maliyetleri → seçmen memnuniyetsizliği → ara seçimde Demokrat zaferi (Reuters'ın değerlendirmesi)"
+      ],
+      "milestones": [
+        {"event_id": "EVT-20260228-abd-israil-iran-saldirisi", "date": "2026-02-28", "title": "ABD ve İsrail İran'a savaş başlattı", "summary": "ABD-İsrail ortak saldırıları başladı; Trump nükleer program, füzeler ve rejim değişikliğini gerekçe gösterdi. İran bölgedeki birçok ülkeye misilleme yaptı; Hürmüz'de tanker trafiği sert düştü, en az 150 tanker boğaz dışında demirledi.", "planned": false, "category": "jeopolitik", "market_moves_reported": {},
+         "sources": [
+           {"url": "https://www.al-monitor.com/originals/2026/02/explainer-why-us-attacking-iran", "publisher": "Reuters (Al-Monitor üzerinden)", "tier": 2, "published": "2026-02-28"},
+           {"url": "https://www.aljazeera.com/news/2026/3/1/how-us-israel-attacks-on-iran-threaten-the-strait-of-hormuz-oil-markets", "publisher": "Al Jazeera", "tier": 3, "published": "2026-03-01"},
+           {"url": "https://www.pbs.org/newshour/amp/world/the-60-day-deadline-for-a-peace-deal-with-iran-is-expiring-heres-where-things-stand", "publisher": "AP (PBS üzerinden)", "tier": 2, "published": "2026-08-17"}
+         ], "confidence": "high"},
+        {"event_id": "EVT-20260308-mojtaba-hamaney-lider", "date": "2026-03-08", "title": "Ali Hamaney'nin öldürülmesi ve Mücteba Hamaney'in dini lider seçilmesi", "summary": "Ali Hamaney savaşın başında Tahran'a yapılan ABD-İsrail saldırısında öldürüldü; Uzmanlar Meclisi 8 Mart'ta oğlu Mücteba Hamaney'i dini lider seçti. Aynı günlerde İsrail Tahran çevresinde petrol tesislerini vurdu.", "planned": false, "category": "jeopolitik", "market_moves_reported": {},
+         "sources": [
+           {"url": "https://www.aljazeera.com/news/2026/3/8/iran-names-khameneis-son-as-new-supreme-leader-after-fathers-killing-2", "publisher": "Al Jazeera", "tier": 3, "published": "2026-03-08"}
+         ], "confidence": "low"},
+        {"event_id": "EVT-20260312-iea-en-buyuk-arz-kesintisi", "date": "2026-03-12", "title": "IEA: tarihin en büyük petrol arz kesintisi; 400 milyon varil acil stok", "summary": "IEA üyeleri savaşın ilk iki haftasında tarihindeki en büyük acil stok salımı olan 400 milyon varilde anlaştı. Hürmüz'den akış savaş öncesi ~20 mb/g'den Mart-Mayıs ortalamasında 2,7 mb/g'ye düştü; IEA durumu tarihin en büyük arz kesintisi olarak niteledi.", "planned": false, "category": "emtia_arz", "market_moves_reported": {},
+         "sources": [
+           {"url": "https://www.iea.org/commentaries/how-global-oil-supplies-have-readjusted-to-help-fill-the-huge-gap-left-by-the-strait-of-hormuz-shock", "publisher": "IEA", "tier": 1, "published": "2026-06 (tahmini; sayfada kesin tarih yok)"}
+         ], "confidence": "high"},
+        {"event_id": "EVT-20260407-iki-haftalik-ateskes", "date": "2026-04-07", "title": "ABD-İran iki haftalık ateşkes", "summary": "ABD ve İran iki haftalık ateşkes ilan etti; anlaşmaya göre İran Hürmüz'ü yeniden açacaktı. 8 Nisan'da Brent açılışta %16'ya kadar düşerek 91,70 dolara indi. Nisan ortasında ABD İran limanlarına abluka uyguladı.", "planned": false, "category": "jeopolitik", "market_moves_reported": {"BRENT": "8 Nisan gün içi -%16'ya kadar (91,70 $)"},
+         "sources": [
+           {"url": "https://www.bloomberg.com/news/articles/2026-04-08/brent-slumps-16-at-open-as-us-iran-agree-to-two-week-ceasefire", "publisher": "Bloomberg", "tier": 2, "published": "2026-04-08"},
+           {"url": "https://www.al-monitor.com/originals/2026/04/oil-surges-past-120-war-time-high-trump-rejects-iran-overture", "publisher": "Al-Monitor", "tier": 3, "published": "2026-04-29"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20260429-brent-savas-zirvesi", "date": "2026-04-29", "title": "Brent savaş dönemi zirvesi (~120 $)", "summary": "Trump İran'ın Hürmüz'ü açma önerisini reddedip nükleer anlaşma olmadan ablukanın süreceğini söyleyince Brent 120 doları aştı; AFP'ye göre Brent %7,6 artışla 119,69 dolara çıkarak 2022'den beri en yükseğe ulaştı.", "planned": false, "category": "emtia_arz", "market_moves_reported": {"BRENT": "+%7,6 (119,69 $), gün içi >120 $"},
+         "sources": [
+           {"url": "https://www.dawn.com/news/1996132", "publisher": "AFP (Dawn üzerinden)", "tier": 2, "published": "2026-04-29"},
+           {"url": "https://www.al-monitor.com/originals/2026/04/oil-surges-past-120-war-time-high-trump-rejects-iran-overture", "publisher": "Al-Monitor", "tier": 3, "published": "2026-04-29"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20260617-abd-iran-gecici-mutabakat", "date": "2026-06-17", "title": "ABD-İran geçici barış mutabakatı (MoU) yürürlüğe girdi", "summary": "Pakistan arabuluculuğunda imzalanan MoU ile İran'ın Hürmüz'ü açması ve ABD'nin ablukayı kaldırması öngörüldü; nihai anlaşma (nükleer dahil) için 60 günlük süre kondu. 18 Haziran'da Brent %2,3 düşüşle ~77,73 dolara geriledi.", "planned": false, "category": "jeopolitik", "market_moves_reported": {"BRENT": "18 Haziran -%2,3 (~77,73 $)", "NAS100": "Nasdaq vadelileri ~+%1,3"},
+         "sources": [
+           {"url": "https://www.aljazeera.com/news/2026/6/18/oil-prices-fall-stocks-rally-as-us-iran-sign-framework-to-end-war", "publisher": "Al Jazeera", "tier": 3, "published": "2026-06-18"},
+           {"url": "https://www.pbs.org/newshour/amp/world/the-60-day-deadline-for-a-peace-deal-with-iran-is-expiring-heres-where-things-stand", "publisher": "AP (PBS üzerinden)", "tier": 2, "published": "2026-08-17"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20260713-abd-saldirilari-yeniden", "date": "2026-07-13", "title": "ABD saldırıları yeniden başladı; abluka ve %20 'koruma ücreti'", "summary": "İran'ın ABD gözetimindeki rotadaki gemilere saldırması üzerine ABD İran kıyı savunmalarını vurdu; Trump ablukayı yeniden başlattı ve gemilerden yük değerinin %20'si oranında koruma ücreti alınacağını açıkladı. Brent 14 Temmuz'da 87 doları aşarak bir ayın zirvesine çıktı.", "planned": false, "category": "jeopolitik", "market_moves_reported": {"BRENT": ">87 $ (1 ayın zirvesi)"},
+         "sources": [
+           {"url": "https://www.opb.org/article/2026/07/14/us-attacks-iran-and-tehran-retaliates-across-the-middle-east-threatening-a-return-to-all-out-war/", "publisher": "AP (OPB üzerinden)", "tier": 2, "published": "2026-07-14"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20260817-mou-suresi-doldu", "date": "2026-08-17", "title": "60 günlük barış süresi doldu, mutabakat fiilen çöktü", "summary": "AP'ye göre Haziran mutabakatından 'neredeyse hiçbir şey kalmadı'; Trump ablukayı geri getirdi ve petrol satış muafiyetlerini iptal etti, Hürmüz trafiği savaş öncesinin küçük bir kesrinde kaldı.", "planned": true, "category": "jeopolitik", "market_moves_reported": {},
+         "sources": [
+           {"url": "https://www.pbs.org/newshour/amp/world/the-60-day-deadline-for-a-peace-deal-with-iran-is-expiring-heres-where-things-stand", "publisher": "AP (PBS üzerinden)", "tier": 2, "published": "2026-08-17"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20260831-hurmuz-catisma", "date": "2026-08-31", "title": "Hürmüz'de yaklaşık bir ay sonra yeni çatışma", "summary": "ABD güçleri Hürmüz'de bir adayı vurdu, İran BAE ve Ürdün'e saldırdı; Brent %1,3 artışla 90,49 dolardan kapandı. Bloomberg'e göre her iki taraf da savaşın aylarca süreceğini bekliyordu.", "planned": false, "category": "jeopolitik", "market_moves_reported": {"BRENT": "+%1,3 (90,49 $)"},
+         "sources": [
+           {"url": "https://www.rigzone.com/news/wire/oil_rallies_on_fresh_usiran_fighting-31-aug-2026-184500-article/", "publisher": "Bloomberg (Rigzone üzerinden)", "tier": 2, "published": "2026-08-31"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20261030-brent-117", "date": "2026-10-30", "title": "Ekim: gemi saldırılarında rekor ay, Brent 117 doları gördü", "summary": "Ekim savaşın ticari gemilere en çok saldırı yapılan ayı oldu (UKMTO 32 olay; Verisk Maplecroft 36). Küresel stoklar savaş öncesinin ~509 milyon varil altına indi. Brent 30 Ekim'de kısa süreli 117 doları aştı; AP'ye göre gün 113,43 dolardan (+%2,4) kapandı. Piyasa ara seçim sonrası çatışmanın yeniden alevlenmesinden endişe ediyordu.", "planned": false, "category": "emtia_arz", "market_moves_reported": {"BRENT": "30 Ekim +%2,4 (113,43 $), gün içi >117 $"},
+         "sources": [
+           {"url": "https://aljazeera.com/economy/2026/10/30/oil-flows-are-up-as-iran-war-turmoil-eases-why-do-prices-keep-rising", "publisher": "Al Jazeera", "tier": 3, "published": "2026-10-30"},
+           {"url": "https://www.nbcbayarea.com/news/national-international/sell-off-tech-stocks-wall-street/4167436/", "publisher": "AP (NBC Bay Area üzerinden)", "tier": 2, "published": "2026-10-30"},
+           {"url": "https://www.energyconnects.com/news/oil/2026/november/oil-holds-gain-as-trump-says-us-doesn-t-need-a-deal-with-iran/", "publisher": "Bloomberg (Energy Connects üzerinden)", "tier": 2, "published": "2026-11-13"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20261102-katar-arabuluculugu", "date": "2026-11-02", "title": "Katar arabuluculuğunda barış umudu: Brent haftada -%16", "summary": "Katarlı arabulucular Tahran'da İran Dışişleri Bakanı Arakçi ile görüştü; Pezeşkiyan hükümete müzakere yetkisi verildiğini, Trump anlaşmanın 'olabileceğini' söyledi. Brent 2 Kasım'da %7,63 düşüşle 104,77 dolardan kapandı; Reuters'a göre o hafta %16 düşüşle Covid'den beri en sert haftalık kaybını yaşadı.", "planned": false, "category": "jeopolitik", "market_moves_reported": {"BRENT": "2 Kasım -%7,63 (104,77 $); hafta -%16"},
+         "sources": [
+           {"url": "https://www.nationthailand.com/news/world/40073041", "publisher": "Nation Thailand", "tier": 3, "published": "2026-11-03"},
+           {"url": "https://www.nst.com.my/amp/business/economy/2026/11/1574340/oil-falls-over-us7-trump-signals-restraint-on-iran", "publisher": "Reuters (NST üzerinden)", "tier": 2, "published": "2026-11-10"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20261109-trump-yeni-saldiri-olasi-degil", "date": "2026-11-09", "title": "Trump: görüşmeler sürerken yeni saldırı çok olası değil", "summary": "Trump'ın yeni saldırıları olası görmemesi ve Hürmüz akışlarının güçlü seyri ile Brent %5,85 düşüşle 92,57 dolardan kapandı. JPMorgan Ekim'de ~1,4 mb/g küresel arz fazlası tahmin etti.", "planned": false, "category": "jeopolitik", "market_moves_reported": {"BRENT": "-%5,85 (92,57 $)"},
+         "sources": [
+           {"url": "https://www.nst.com.my/amp/business/economy/2026/11/1574340/oil-falls-over-us7-trump-signals-restraint-on-iran", "publisher": "Reuters (NST üzerinden)", "tier": 2, "published": "2026-11-10"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20261112-trump-anlasmaya-gerek-yok", "date": "2026-11-12", "title": "Trump: 'İran ile anlaşmaya ihtiyacımız yok'", "summary": "Trump Truth Social'da İran ile anlaşmaya gerek olmadığını yazdı ve Başkan Yardımcısı Vance'e iç meselelere odaklanmasını söyledi; arka kanal görüşmelerine şüphe düştü. Brent Perşembe günü %3,3 yükseldi, 13 Kasım'da 96 doların altında işlem gördü.", "planned": false, "category": "jeopolitik", "market_moves_reported": {"BRENT": "+%3,3"},
+         "sources": [
+           {"url": "https://www.energyconnects.com/news/oil/2026/november/oil-holds-gain-as-trump-says-us-doesn-t-need-a-deal-with-iran/", "publisher": "Bloomberg (Energy Connects üzerinden)", "tier": 2, "published": "2026-11-13"}
+         ], "confidence": "medium"}
+      ],
+      "causal_claims": [
+        {"cause": "ABD-İran iki haftalık ateşkesi ve Hürmüz'ün açılacak olması", "effect": "Brent açılışta %16'ya kadar düştü", "cause_event_id": "EVT-20260407-iki-haftalik-ateskes", "effect_instrument": "BRENT", "source_url": "https://www.bloomberg.com/news/articles/2026-04-08/brent-slumps-16-at-open-as-us-iran-agree-to-two-week-ceasefire", "publisher": "Bloomberg", "tier": 2, "claim_date": "2026-04-08"},
+        {"cause": "ABD-İsrail saldırıları sonrası İran'ın Hürmüz'ü fiilen kapatması", "effect": "Brent 119,69 dolara, 2022'den beri en yükseğe çıktı", "cause_event_id": "EVT-20260429-brent-savas-zirvesi", "effect_instrument": "BRENT", "source_url": "https://www.dawn.com/news/1996132", "publisher": "AFP (Dawn)", "tier": 2, "claim_date": "2026-04-29"},
+        {"cause": "Trump'ın abluka/koruma ücreti açıklaması ve ABD-İran karşılıklı saldırıları", "effect": "Brent 87 doları aşarak bir ayın zirvesine çıktı", "cause_event_id": "EVT-20260713-abd-saldirilari-yeniden", "effect_instrument": "BRENT", "source_url": "https://www.opb.org/article/2026/07/14/us-attacks-iran-and-tehran-retaliates-across-the-middle-east-threatening-a-return-to-all-out-war/", "publisher": "AP", "tier": 2, "claim_date": "2026-07-14"},
+        {"cause": "Hürmüz'de yeni ABD-İran çatışması", "effect": "Brent ve WTI yükseldi", "cause_event_id": "EVT-20260831-hurmuz-catisma", "effect_instrument": "BRENT", "source_url": "https://www.rigzone.com/news/wire/oil_rallies_on_fresh_usiran_fighting-31-aug-2026-184500-article/", "publisher": "Bloomberg", "tier": 2, "claim_date": "2026-08-31"},
+        {"cause": "Akışlar artsa da savaşın yeniden alevlenme riski, stokların savaş öncesinin 509 mb altına inmesi ve gemi saldırıları/yüksek navlun", "effect": "Brent Nisan'dan beri en yüksek seviyeye (kısa süreli >117 $) çıktı", "cause_event_id": "EVT-20261030-brent-117", "effect_instrument": "BRENT", "source_url": "https://aljazeera.com/economy/2026/10/30/oil-flows-are-up-as-iran-war-turmoil-eases-why-do-prices-keep-rising", "publisher": "Al Jazeera", "tier": 3, "claim_date": "2026-10-30"},
+        {"cause": "Barış beklentileri ve güçlü Hürmüz petrol akışları; Trump'ın yeni saldırıyı olası görmemesi", "effect": "Brent bir önceki hafta %16, 9 Kasım'da %5,85 düştü", "cause_event_id": "EVT-20261109-trump-yeni-saldiri-olasi-degil", "effect_instrument": "BRENT", "source_url": "https://www.nst.com.my/amp/business/economy/2026/11/1574340/oil-falls-over-us7-trump-signals-restraint-on-iran", "publisher": "Reuters", "tier": 2, "claim_date": "2026-11-10"},
+        {"cause": "Trump'ın 'İran ile anlaşmaya ihtiyacımız yok' paylaşımı diplomatik çözüm umudunu azalttı", "effect": "Petrol kazancını korudu (Brent +%3,3)", "cause_event_id": "EVT-20261112-trump-anlasmaya-gerek-yok", "effect_instrument": "BRENT", "source_url": "https://www.energyconnects.com/news/oil/2026/november/oil-holds-gain-as-trump-says-us-doesn-t-need-a-deal-with-iran/", "publisher": "Bloomberg", "tier": 2, "claim_date": "2026-11-13"},
+        {"cause": "Sürdürülen 100 $/varil petrol", "effect": "Küresel enflasyona 0,6-0,7 puan ekleyebilir (Capital Economics tahmini)", "cause_event_id": "EVT-20260228-abd-israil-iran-saldirisi", "effect_instrument": "other", "source_url": "https://www.aljazeera.com/news/2026/3/1/how-us-israel-attacks-on-iran-threaten-the-strait-of-hormuz-oil-markets", "publisher": "Al Jazeera", "tier": 3, "claim_date": "2026-03-01"}
+      ]
+    },
+    {
+      "story_id": "STORY-fed-tightening-2026",
+      "title": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+      "root_cause": "İran savaşının yol açtığı enerji/benzin şoku ABD enflasyonunu yeniden hızlandırdı (TÜFE Ağustos %3,4, Eylül %3,7) ve enflasyon diğer mal-hizmetlere yayıldı; Mayıs'ta göreve gelen Fed Başkanı Kevin Warsh yönetiminde Fed Eylül'de üç yıl sonra ilk kez faiz artırdı.",
+      "start_date": "2026-09-16",
+      "status_as_of_2026-11-27": "Politika faizi %3,75-4,00. Ekim'de sabit tutuldu (2 üye artırım istedi). Ekim tutanaklarında 'neredeyse tüm' katılımcılar ek artırım bekliyor; piyasalar 8-9 Aralık toplantısında 25 bp artırımı ~%95-98 olasılıkla fiyatlıyordu.",
+      "affected": {"BRENT": "mixed", "NAS100": "-", "XAUUSD": "-"},
+      "transmission_channels": [
+        "petrol/benzin → TÜFE → Fed artırım beklentisi → ABD tahvil faizleri ve dolar ↑ → altın ↓",
+        "artırım beklentisi → yüksek faiz → teknoloji hisselerinin değerlemesine baskı"
+      ],
+      "milestones": [
+        {"event_id": "EVT-20260128-fomc-sabit", "date": "2026-01-28", "title": "FOMC faizi %3,50-3,75'te sabit tuttu", "summary": "10-2 oyla sabit; Miran ve Waller 25 bp indirim istedi. (Başkan: Powell)", "planned": true, "category": "merkez_bankasi", "market_moves_reported": {},
+         "sources": [{"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm", "publisher": "Federal Reserve", "tier": 1, "published": "2026-01-28"}], "confidence": "high"},
+        {"event_id": "EVT-20260130-warsh-aday", "date": "2026-01-30", "title": "Trump Kevin Warsh'ı Fed başkanlığına aday gösterdi", "summary": "Adaylık açıklandığı gün altın vadelileri ~%9, gümüş ~%27 düştü (1980'lerden beri en sert günlük düşüşler).", "planned": false, "category": "merkez_bankasi", "market_moves_reported": {"XAUUSD": "vadeli ~-%9 (4.901 $)"},
+         "sources": [
+           {"url": "https://www.axios.com/2026/01/30/kevin-warsh-silver-price-today-gold", "publisher": "Axios", "tier": 3, "published": "2026-01-30"},
+           {"url": "https://www.thenationalnews.com/business/markets/2026/01/30/gold-plummets-and-dollar-strengthens-on-trumps-fed-chair-nomination/", "publisher": "The National (başlık; sayfa açılmadı)", "tier": 3, "published": "2026-01-30"}
+         ], "confidence": "low"},
+        {"event_id": "EVT-20260318-fomc-sabit", "date": "2026-03-18", "title": "FOMC sabit; Orta Doğu belirsizliği metne girdi", "summary": "11-1 oyla %3,50-3,75'te sabit (Miran indirim istedi); açıklamada Orta Doğu gelişmelerinin ABD ekonomisine etkisinin belirsiz olduğu belirtildi.", "planned": true, "category": "merkez_bankasi", "market_moves_reported": {},
+         "sources": [{"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm", "publisher": "Federal Reserve", "tier": 1, "published": "2026-03-18"}], "confidence": "high"},
+        {"event_id": "EVT-20260429-fomc-sabit-4-muhalif", "date": "2026-04-29", "title": "FOMC sabit; 4 muhalif oy, enerji fiyatları enflasyon nedeni olarak anıldı", "summary": "8-4 oyla sabit. Miran indirim istedi; Hammack, Kashkari ve Logan sabit tutmayı destekleyip metindeki gevşeme eğilimine karşı çıktı. Açıklama yüksek enflasyonu kısmen küresel enerji fiyatlarına bağladı.", "planned": true, "category": "merkez_bankasi", "market_moves_reported": {},
+         "sources": [{"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm", "publisher": "Federal Reserve", "tier": 1, "published": "2026-04-29"}], "confidence": "high"},
+        {"event_id": "EVT-20260522-warsh-yemin", "date": "2026-05-22", "title": "Kevin Warsh Fed Başkanı olarak yemin etti", "summary": "Warsh Başkan ve Guvernörler Kurulu üyesi olarak yemin etti; FOMC aynı gün oybirliğiyle onu başkan seçti. Powell guvernör olarak kalacağını açıkladı (Yahoo başlığı, doğrulanmadı).", "planned": true, "category": "merkez_bankasi", "market_moves_reported": {},
+         "sources": [{"url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm", "publisher": "Federal Reserve", "tier": 1, "published": "2026-05-22"}], "confidence": "high"},
+        {"event_id": "EVT-20260617-fomc-warsh-ilk", "date": "2026-06-17", "title": "Warsh'ın ilk FOMC'si: oybirliğiyle sabit", "summary": "12-0 oyla %3,50-3,75'te sabit; açıklama belirsizliği kısmen 'Orta Doğu'daki çatışmaya', enflasyonu kısmen enerji dahil arz şoklarına bağladı.", "planned": true, "category": "merkez_bankasi", "market_moves_reported": {},
+         "sources": [{"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm", "publisher": "Federal Reserve", "tier": 1, "published": "2026-06-17"}], "confidence": "high"},
+        {"event_id": "EVT-20260729-fomc-3-artirim-oyu", "date": "2026-07-29", "title": "FOMC sabit; 3 üye artırım istedi", "summary": "9-3 oyla sabit; Hammack, Kashkari ve Logan 25 bp artırım yönünde muhalif oy kullandı.", "planned": true, "category": "merkez_bankasi", "market_moves_reported": {},
+         "sources": [{"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm", "publisher": "Federal Reserve", "tier": 1, "published": "2026-07-29"}], "confidence": "high"},
+        {"event_id": "EVT-20260916-fomc-artirim", "date": "2026-09-16", "title": "Fed 2023'ten beri ilk kez faiz artırdı (%3,75-4,00)", "summary": "12-0 oyla 25 bp artırım; açıklama enflasyonun yüksek kaldığını ve artırımın enflasyonu %2'ye daha hızlı döndürmeyi amaçladığını belirtti. AP'ye göre Trump'ın indirim çağrılarına rağmen yapıldı.", "planned": true, "category": "merkez_bankasi", "market_moves_reported": {},
+         "sources": [
+           {"url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm", "publisher": "Federal Reserve", "tier": 1, "published": "2026-09-16"},
+           {"url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-briefing-after-latest-interest-rate-decision", "publisher": "AP (PBS üzerinden)", "tier": 2, "published": "2026-10-28"}
+         ], "confidence": "high"},
+        {"event_id": "EVT-20261028-fomc-sabit-2-artirim-oyu", "date": "2026-10-28", "title": "FOMC sabit; Cook ve Hammack artırım istedi", "summary": "10-2 oyla %3,75-4,00'te sabit. Warsh enerji fiyatlarının son haftalarda yeniden arttığını ve politikanın etkisini göstermeye başladığını söyledi.", "planned": true, "category": "merkez_bankasi", "market_moves_reported": {},
+         "sources": [
+           {"url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm", "publisher": "Federal Reserve", "tier": 1, "published": "2026-10-28"},
+           {"url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-briefing-after-latest-interest-rate-decision", "publisher": "AP (PBS üzerinden)", "tier": 2, "published": "2026-10-28"}
+         ], "confidence": "high"},
+        {"event_id": "EVT-20261118-fomc-tutanaklari", "date": "2026-11-18", "title": "Ekim FOMC tutanakları: neredeyse tüm üyeler ek artırım bekliyor", "summary": "Tutanaklar neredeyse tüm yetkililerin Aralık'ta 25 bp artırım beklediğini, ikisinin 50 bp'yi gündeme getirdiğini gösterdi; çekirdek enflasyon son üç ayda yıllık ~%3,5 hızındaydı ve enflasyonun benzin dışına yayılması temel endişeydi.", "planned": true, "category": "merkez_bankasi", "market_moves_reported": {"XAUUSD": "14 ayın dibi (bkz. STORY-gold-cycle-2026)"},
+         "sources": [
+           {"url": "https://www.adn.com/business-economy/2026/11/18/fed-minutes-higher-interest-rates-needed-in-december-as-inflation-worries-mount/", "publisher": "AP (ADN üzerinden)", "tier": 2, "published": "2026-11-18"},
+           {"url": "https://www.nationthailand.com/business/trading-investment/40073658", "publisher": "Nation Thailand", "tier": 3, "published": "2026-11-19"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20261209-fomc-aralik", "date": "2026-12-09", "title": "Planlı: 8-9 Aralık FOMC toplantısı", "summary": "Piyasalar 25 bp artırımı yüksek olasılıkla fiyatlıyor (CME FedWatch ~%85-98, kaynağa göre değişiyor).", "planned": true, "category": "merkez_bankasi", "market_moves_reported": {},
+         "sources": [
+           {"url": "https://www.nst.com.my/amp/business/economy/2026/11/1580594/gold-drops-2pct-over-one-year-low-hawkish-fed-signals-boost-dollar", "publisher": "Reuters (NST üzerinden)", "tier": 2, "published": "2026-11-18"},
+           {"url": "https://www.adn.com/business-economy/2026/11/18/fed-minutes-higher-interest-rates-needed-in-december-as-inflation-worries-mount/", "publisher": "AP (ADN üzerinden)", "tier": 2, "published": "2026-11-18"}
+         ], "confidence": "high"}
+      ],
+      "causal_claims": [
+        {"cause": "Sonbaharda hızlanan enflasyon (başta petrol/benzin ve tarifeler), ardından diğer mal-hizmetlere yayılması", "effect": "Fed yetkilileri Aralık'ta artırımı gerekli gördü", "cause_event_id": "EVT-20261118-fomc-tutanaklari", "effect_instrument": "other", "source_url": "https://www.adn.com/business-economy/2026/11/18/fed-minutes-higher-interest-rates-needed-in-december-as-inflation-worries-mount/", "publisher": "AP", "tier": 2, "claim_date": "2026-11-18"},
+        {"cause": "Eylül TÜFE'nin beklentiden yüksek gelmesi (%3,7)", "effect": "Ekim artırım olasılığı ~%50'ye çıktı, tahvil faizleri yükseldi, hisseler hafif geriledi", "cause_event_id": "EVT-20261014-tufe-eylul", "effect_instrument": "other", "source_url": "https://www.adn.com/business-economy/2026/10/14/inflation-worsened-last-month-to-37-in-sign-that-prices-remain-elevated-as-midterm-elections-near/", "publisher": "AP", "tier": 2, "claim_date": "2026-10-14"},
+        {"cause": "Beklentiden zayıf istihdam verisi Ekim artırım beklentisini %70'ten %24'e düşürdü", "effect": "Nasdaq rekor kapanış yaptı", "cause_event_id": "EVT-20261005-nasdaq-rekor", "effect_instrument": "NAS100", "source_url": "https://www.staradvertiser.com/2026/10/05/breaking-news/nasdaq-notches-record-high-close-as-investors-focus-on-earnings/", "publisher": "Reuters (Star-Advertiser üzerinden)", "tier": 2, "claim_date": "2026-10-05"},
+        {"cause": "Yeni Fed Başkanı Warsh'ın şahin tonu ve ABD faiz artırım beklentileri", "effect": "Dolar 2026 ilk yarısında en iyi performanslı ana para birimi oldu (~+%3)", "cause_event_id": "EVT-20260522-warsh-yemin", "effect_instrument": "other", "source_url": "https://www.khaleejtimes.com/business/economy/dollar-rides-into-second-half-of-2026-on-a-winner-takes-it-all-wave?amp=1", "publisher": "Reuters (Khaleej Times üzerinden)", "tier": 2, "claim_date": "2026-06-26"}
+      ]
+    },
+    {
+      "story_id": "STORY-us-inflation-2026",
+      "title": "ABD enflasyonu 2026: savaş kaynaklı benzin şoku",
+      "root_cause": "Hürmüz şoku benzin fiyatlarını yükseltti (Ekim'de benzin yıllık +%37,4); manşet TÜFE yükselirken çekirdek enflasyon da sonbaharda hızlandı.",
+      "start_date": "2026-03-01",
+      "status_as_of_2026-11-27": "Ekim TÜFE aylık +%0,4 (Eylül +%0,6). Ekim 2025 verisi hükümet kapanması nedeniyle toplanmadığı için BLS Ekim 2026 yıllık değişimlerini yayımlamadı. Son yayımlanan yıllık manşet: Eylül %3,7.",
+      "affected": {"BRENT": "n/a", "NAS100": "-", "XAUUSD": "-"},
+      "transmission_channels": ["Brent → benzin → TÜFE → Fed artırım beklentisi → faiz/dolar"],
+      "milestones": [
+        {"event_id": "EVT-20260911-tufe-agustos", "date": "2026-09-11", "title": "Ağustos TÜFE: yıllık %3,4, benzin yıllık +%27", "summary": "Aylık +%0,4; çekirdek yıllık %2,4. AP benzin artışını İran savaşıyla ilişkilendirdi; ardından Eylül artırım olasılığı >%80'e çıktı.", "planned": true, "category": "makro_veri", "market_moves_reported": {},
+         "sources": [{"url": "https://www.bnnbloomberg.ca/business/economics/2026/09/11/us-inflation-picked-up-last-month-as-gas-prices-jumped-in-wake-of-iran-war/", "publisher": "AP (BNN Bloomberg üzerinden)", "tier": 2, "published": "2026-09-11"}], "confidence": "medium"},
+        {"event_id": "EVT-20261014-tufe-eylul", "date": "2026-10-14", "title": "Eylül TÜFE: yıllık %3,7, aylık +%0,6", "summary": "Benzin aylık +%9,1; çekirdek yıllık %2,6. Ara seçim öncesi enflasyon gündemin merkezinde.", "planned": true, "category": "makro_veri", "market_moves_reported": {},
+         "sources": [
+           {"url": "https://www.adn.com/business-economy/2026/10/14/inflation-worsened-last-month-to-37-in-sign-that-prices-remain-elevated-as-midterm-elections-near/", "publisher": "AP (ADN üzerinden)", "tier": 2, "published": "2026-10-14"},
+           {"url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm", "publisher": "BLS (Eylül aylık +%0,6 ve benzin +%9,1 doğrulaması)", "tier": 1, "published": "2026-11-10"}
+         ], "confidence": "high"},
+        {"event_id": "EVT-20261110-tufe-ekim", "date": "2026-11-10", "title": "Ekim TÜFE: aylık +%0,4; yıllık değişim yayımlanamadı", "summary": "Enerji aylık +%0,7, benzin +%1,0 (yıllık +%37,4), çekirdek aylık +%0,3. Ekim 2025 verisi ödenek kesintisi nedeniyle toplanmadığından çoğu yıllık oran yayımlanmadı. Reuters'a göre 'sıcak' enflasyon verisi altını baskıladı.", "planned": true, "category": "makro_veri", "market_moves_reported": {},
+         "sources": [
+           {"url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm", "publisher": "BLS", "tier": 1, "published": "2026-11-10"},
+           {"url": "https://www.bls.gov/cpi/notices/2026/12m-changes-202610.htm", "publisher": "BLS", "tier": 1, "published": "2026-11"}
+         ], "confidence": "high"}
+      ],
+      "causal_claims": [
+        {"cause": "Orta Doğu'daki yenilenen çatışma ve İran savaşı", "effect": "Benzin fiyatları sıçradı, ABD enflasyonu Ağustos'ta yıllık %3,4'te kaldı", "cause_event_id": "EVT-20260911-tufe-agustos", "effect_instrument": "other", "source_url": "https://www.bnnbloomberg.ca/business/economics/2026/09/11/us-inflation-picked-up-last-month-as-gas-prices-jumped-in-wake-of-iran-war/", "publisher": "AP", "tier": 2, "claim_date": "2026-09-11"}
+      ]
+    },
+    {
+      "story_id": "STORY-gold-cycle-2026",
+      "title": "Altının Ocak zirvesi ve %30'u aşan düşüşü",
+      "root_cause": "Altın Ocak 2026'da zayıf dolar, Fed bağımsızlığı kaygısı (Powell soruşturması), jeopolitik riskler ve merkez bankası alımlarıyla rekor kırdı; ardından Warsh adaylığı, savaşın petrol→enflasyon→faiz kanalı, güçlü dolar ve kaldıraçlı pozisyonların çözülmesiyle sert düştü.",
+      "start_date": "2026-01-29",
+      "status_as_of_2026-11-27": "Spot altın 18-19 Kasım'da 14 ayın en düşüğüne (Eylül 2025'ten beri) indi: 18 Kasım ~3.720 $, 19 Kasım gün içi ~3.667 $. Aralık Fed artırımı beklentisi ve 19 ayın zirvesindeki dolar baskı unsuru. Buna karşın merkez bankası alımları Q3'te güçlüydü.",
+      "affected": {"BRENT": "n/a", "NAS100": "n/a", "XAUUSD": "-"},
+      "transmission_channels": [
+        "Warsh adaylığı → Fed bağımsızlığı kaygısının azalması → spekülatif altın/gümüş pozisyonlarının çözülmesi",
+        "petrol ↑ → enflasyon beklentisi ↑ → Fed indirim beklentisi ↓/artırım ↑ → reel faiz ve dolar ↑ → altın ↓",
+        "marjin çağrıları/likidite ihtiyacı → ETF ve vadeli pozisyon tasfiyesi"
+      ],
+      "milestones": [
+        {"event_id": "EVT-20260129-altin-rekor", "date": "2026-01-29", "title": "Altın rekor: spot 5.591,61 $", "summary": "Reuters'a göre spot altın 5.591,61 dolarla rekor kırdı; zayıf dolar, güvenli liman talebi, Trump'ın İran'a uyarıları, merkez bankası alımları ve Şanghay/Hong Kong talebi destekledi. Euronews tepe değeri 5.602 $ olarak verdi (muhtemelen vadeli).", "planned": false, "category": "piyasa", "market_moves_reported": {"XAUUSD": "rekor 5.591,61 $ (spot)"},
+         "sources": [
+           {"url": "https://www.businessday.co.za/markets/2026-01-29-traders-search-for-safety-pushes-gold-close-to-5600/", "publisher": "Reuters (Business Day üzerinden)", "tier": 2, "published": "2026-01-29"},
+           {"url": "https://www.euronews.com/2026/03/30/gold-and-silver-prices-plunge-why-has-safe-haven-demand-faded-amid-iran-war", "publisher": "Euronews", "tier": 3, "published": "2026-03-30"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20260130-warsh-altin-cokusu", "date": "2026-01-30", "title": "Warsh adaylığıyla altın/gümüş çöküşü", "summary": "Altın vadelileri ~%9, gümüş ~%27 düştü; yatırımcılar sadık bir isim atanacağı korkusuyla değerli metale yığılmıştı, Warsh bu kaygıyı hafifletti.", "planned": false, "category": "merkez_bankasi", "market_moves_reported": {"XAUUSD": "~-%9"},
+         "sources": [{"url": "https://www.axios.com/2026/01/30/kevin-warsh-silver-price-today-gold", "publisher": "Axios", "tier": 3, "published": "2026-01-30"}], "confidence": "low"},
+        {"event_id": "EVT-20260330-altin-savasa-ragmen-dusus", "date": "2026-03-30", "title": "Savaşa rağmen altın ~%25 düştü", "summary": "Altın Mart'ta ~4.100 $'a kadar indi; petrolün enflasyon beklentisini artırması, Fed indirimi beklentisinin silinmesi, yükselen tahvil faizi/dolar ve kaldıraçlı pozisyon tasfiyesi neden gösterildi.", "planned": false, "category": "piyasa", "market_moves_reported": {"XAUUSD": "zirveden ~-%25 (dip ~4.100 $)"},
+         "sources": [{"url": "https://www.euronews.com/2026/03/30/gold-and-silver-prices-plunge-why-has-safe-haven-demand-faded-amid-iran-war", "publisher": "Euronews", "tier": 3, "published": "2026-03-30"}], "confidence": "low"},
+        {"event_id": "EVT-20261103-wgc-q3", "date": "2026-11-03", "title": "WGC Q3 2026: merkez bankası alımları +%42", "summary": "Q3 toplam talep 1.369 ton (-%1 y/y). Merkez bankaları 321 ton (+%42, Q4 2024'ten beri en yüksek), ETF'ler 211 ton giriş (Q2'deki çıkışlardan sonra); külçe-sikke -%19, mücevher -%17. WGC yükselen faizleri olası rüzgâr olarak andı.", "planned": true, "category": "emtia_arz", "market_moves_reported": {},
+         "sources": [{"url": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3/", "publisher": "World Gold Council (sektör kuruluşu, birincil veri)", "tier": 2, "published": "2026-11-03"}], "confidence": "medium"},
+        {"event_id": "EVT-20261118-altin-14-ay-dip", "date": "2026-11-18", "title": "Altın 14 ayın dibinde", "summary": "Reuters: spot altın ~%2 düşüşle 3.772,91 $ (gün içi 3.757 $), Eylül 2025'ten beri en düşük; Nation Thailand günün dibini 3.719,55 $ (-%3,2) olarak verdi. 19 Kasım'da gün içi 3.667,19 $ görüldü. Neden: 19 ayın zirvesindeki dolar, yükselen faizler, Williams/Musalem/Waller'ın şahin mesajları ve FOMC tutanakları.", "planned": false, "category": "piyasa", "market_moves_reported": {"XAUUSD": "18 Kasım -%2 ile -%3,2 arası; 19 Kasım -%1,3"},
+         "sources": [
+           {"url": "https://www.nst.com.my/amp/business/economy/2026/11/1580594/gold-drops-2pct-over-one-year-low-hawkish-fed-signals-boost-dollar", "publisher": "Reuters (NST üzerinden)", "tier": 2, "published": "2026-11-18"},
+           {"url": "https://www.nationthailand.com/business/trading-investment/40073658", "publisher": "Nation Thailand", "tier": 3, "published": "2026-11-19"},
+           {"url": "https://www.koreatimes.co.kr/world/20261120/gold-hits-14-month-low-as-strong-dollar-rate-bets-weigh", "publisher": "Korea Times", "tier": 3, "published": "2026-11-20"}
+         ], "confidence": "medium"}
+      ],
+      "causal_claims": [
+        {"cause": "Fed bağımsızlığı kaygısı (Powell hakkında cezai soruşturma), zayıf dolar, jeopolitik riskler, merkez bankası alımları", "effect": "Altın 5.000 doların üzerinde rekor kırdı", "cause_event_id": null, "effect_instrument": "XAUUSD", "source_url": "https://www.cp24.com/news/money/2026/01/26/gold-just-hit-a-record-5000-whats-driving-the-surge/", "publisher": "CNN (CP24 üzerinden)", "tier": 3, "claim_date": "2026-01-26"},
+        {"cause": "Zayıf dolar, güvenli liman talebi, Trump'ın İran'ı uyarması, merkez bankası alımları", "effect": "Spot altın 5.591,61 dolarla rekor kırdı", "cause_event_id": "EVT-20260129-altin-rekor", "effect_instrument": "XAUUSD", "source_url": "https://www.businessday.co.za/markets/2026-01-29-traders-search-for-safety-pushes-gold-close-to-5600/", "publisher": "Reuters", "tier": 2, "claim_date": "2026-01-29"},
+        {"cause": "Warsh'ın Fed başkanlığına aday gösterilmesi (bağımsızlık kaygısını hafifletti) ve aşırı/kaldıraçlı yükseliş", "effect": "Altın vadelileri ~%9 düştü", "cause_event_id": "EVT-20260130-warsh-altin-cokusu", "effect_instrument": "XAUUSD", "source_url": "https://www.axios.com/2026/01/30/kevin-warsh-silver-price-today-gold", "publisher": "Axios", "tier": 3, "claim_date": "2026-01-30"},
+        {"cause": "Savaşın petrolü yükseltip enflasyon beklentisini artırması, Fed indirim beklentisinin silinmesi, yükselen faiz/dolar, kaldıraçlı pozisyon tasfiyesi", "effect": "Altın savaşa rağmen ~%25 düştü", "cause_event_id": "EVT-20260330-altin-savasa-ragmen-dusus", "effect_instrument": "XAUUSD", "source_url": "https://www.euronews.com/2026/03/30/gold-and-silver-prices-plunge-why-has-safe-haven-demand-faded-amid-iran-war", "publisher": "Euronews", "tier": 3, "claim_date": "2026-03-30"},
+        {"cause": "Güçlü dolar ve Williams/Musalem'in şahin açıklamaları sonrası Fed artırım beklentisi", "effect": "Altın bir yılı aşkın sürenin en düşüğüne indi", "cause_event_id": "EVT-20261118-altin-14-ay-dip", "effect_instrument": "XAUUSD", "source_url": "https://www.nst.com.my/amp/business/economy/2026/11/1580594/gold-drops-2pct-over-one-year-low-hawkish-fed-signals-boost-dollar", "publisher": "Reuters", "tier": 2, "claim_date": "2026-11-18"},
+        {"cause": "19 ayın zirvesindeki dolar, yükselen tahvil faizleri, Fed tutanakları", "effect": "Altın 14 ayın dibine (3.719,55 $) indi", "cause_event_id": "EVT-20261118-fomc-tutanaklari", "effect_instrument": "XAUUSD", "source_url": "https://www.nationthailand.com/business/trading-investment/40073658", "publisher": "Nation Thailand", "tier": 3, "claim_date": "2026-11-19"}
+      ]
+    },
+    {
+      "story_id": "STORY-us-dollar-2026",
+      "title": "Doların 2026 yükselişi",
+      "root_cause": "2025'teki sert düşüşün ardından dolar 2026'da Fed artırım beklentileri, güçlü ABD büyümesi/AI yatırımları ve jeopolitik güvenli liman talebiyle güçlendi.",
+      "start_date": "2026-03-01",
+      "status_as_of_2026-11-27": "Reuters'a göre 18 Kasım'da dolar 19 ayın zirvesine yakın; dolar endeksi Nisan 2025'ten beri en yüksek seviyede.",
+      "affected": {"BRENT": "mixed", "NAS100": "mixed", "XAUUSD": "-"},
+      "transmission_channels": ["Fed artırım beklentisi → dolar ↑ → dolar bazlı altın ↓"],
+      "milestones": [
+        {"event_id": "EVT-20260310-dolar-savas", "date": "2026-03-10", "title": "Savaşla dolar endeksi %2,1'e kadar yükseldi", "summary": "S&P Global'e göre dolar endeksi çatışmanın başından itibaren %2,1'e kadar değer kazandı.", "planned": false, "category": "piyasa", "market_moves_reported": {},
+         "sources": [{"url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/3/us-dollar-rises-with-more-room-to-run-amid-iran-war-surging-oil-prices-99529739", "publisher": "S&P Global Market Intelligence", "tier": 3, "published": "2026-03-10"}], "confidence": "low"},
+        {"event_id": "EVT-20260626-dolar-ilk-yari", "date": "2026-06-26", "title": "Dolar ilk yarının en iyi ana para birimi (~+%3)", "summary": "Reuters: Warsh'ın şahin tonu, artırım beklentileri, güçlü veri ve AI kaynaklı yatırım akışları doları destekledi; yen karşısında 40 yılın zirvesi.", "planned": false, "category": "piyasa", "market_moves_reported": {},
+         "sources": [{"url": "https://www.khaleejtimes.com/business/economy/dollar-rides-into-second-half-of-2026-on-a-winner-takes-it-all-wave?amp=1", "publisher": "Reuters (Khaleej Times üzerinden)", "tier": 2, "published": "2026-06-26"}], "confidence": "medium"}
+      ],
+      "causal_claims": [
+        {"cause": "ABD faiz artırım bahisleri, Warsh'ın şahin tonu, güçlü veri ve AI patlaması", "effect": "Dolar 2026 ilk yarısında ~%3 değer kazandı", "cause_event_id": "EVT-20260626-dolar-ilk-yari", "effect_instrument": "other", "source_url": "https://www.khaleejtimes.com/business/economy/dollar-rides-into-second-half-of-2026-on-a-winner-takes-it-all-wave?amp=1", "publisher": "Reuters", "tier": 2, "claim_date": "2026-06-26"}
+      ]
+    },
+    {
+      "story_id": "STORY-ai-capex-cycle",
+      "title": "Yapay zekâ yatırım (capex) döngüsü ve getiri şüpheleri",
+      "root_cause": "Dört büyük bulut şirketinin 2026 capex'i ~720-740 milyar dolara çıktı; yatırımın serbest nakit akışını eritmesi ve getirisinin belirsizliği, yıl içinde tekrar eden teknoloji satışlarını tetikledi.",
+      "start_date": null,
+      "status_as_of_2026-11-27": "Nvidia rekor çeyrek (115,8 milyar $) ve yükseltilmiş beklenti açıkladı; Anthropic 19 Kasım'da tarihin en büyük halka arzını yaptı. Buna karşın capex-getiri, döngüsel finansman ve veri merkezi regülasyonu kaygıları sürüyor.",
+      "affected": {"BRENT": "n/a", "NAS100": "mixed", "XAUUSD": "n/a"},
+      "transmission_channels": [
+        "capex ↑ → serbest nakit akışı ↓ → yatırımcı tepkisi → mega-cap teknoloji/Nasdaq ↓",
+        "AI talebi → Nvidia/çip gelirleri ↑ → Nasdaq ↑"
+      ],
+      "milestones": [
+        {"event_id": "EVT-20260723-alphabet-capex-satis", "date": "2026-07-23", "title": "Alphabet bilançosu: capex 205 milyar $'a, FCF negatife", "summary": "Alphabet 2026 capex'ini 205 milyar dolara yükseltti, FCF halka arzdan beri ilk kez negatife döndü; Muhteşem Yedi endeksi Nisan 2025'ten beri en kötü gününü yaşadı (-%4,8). SOX Temmuz'da -%17.", "planned": true, "category": "bilanco", "market_moves_reported": {"NAS100": "Mag7 endeksi -%4,8"},
+         "sources": [{"url": "https://fortune.com/2026/07/26/big-tech-earnings-meta-microsoft-apple-amazon-market-revolt-ai-spending/", "publisher": "Fortune", "tier": 3, "published": "2026-07-26"}], "confidence": "low"},
+        {"event_id": "EVT-20261005-nasdaq-rekor", "date": "2026-10-05", "title": "Nasdaq rekor kapanış (27.477,31)", "summary": "Nasdaq Bileşik %1,05 artışla rekor kapandı; Nvidia 5,76 trilyon $ piyasa değeriyle rekor. Zayıf istihdam verisi Ekim artırım olasılığını düşürdü, petrol geriledi. (Bir başka kaynak 6 Ekim'de ikinci ardışık rekordan söz ediyor.)", "planned": false, "category": "piyasa", "market_moves_reported": {"NAS100": "Bileşik +%1,05 rekor"},
+         "sources": [{"url": "https://www.staradvertiser.com/2026/10/05/breaking-news/nasdaq-notches-record-high-close-as-investors-focus-on-earnings/", "publisher": "Reuters (Star-Advertiser üzerinden)", "tier": 2, "published": "2026-10-05"}], "confidence": "medium"},
+        {"event_id": "EVT-20261030-intel-amazon-bilanco", "date": "2026-10-30", "title": "Intel ve Amazon bilançoları teknoloji satışını derinleştirdi", "summary": "Intel zayıf Q4 kâr beklentisiyle %28,6 düştü (1974'ten beri en kötü gün); Amazon'un 12 aylık FCF'si AI ağırlıklı 94,8 milyar $ yatırım nedeniyle -42,4 milyar $ oldu, hisse %1,4 düştü. Nasdaq Bileşik -%2,9, S&P 500 -%1,8 (Haziran'dan beri en kötü gün).", "planned": true, "category": "bilanco", "market_moves_reported": {"NAS100": "Bileşik -%2,9", "BRENT": "+%2,4 (113,43 $)"},
+         "sources": [
+           {"url": "https://www.nbcbayarea.com/news/national-international/sell-off-tech-stocks-wall-street/4167436/", "publisher": "AP (NBC Bay Area üzerinden)", "tier": 2, "published": "2026-10-30"},
+           {"url": "https://fortune.com/2026/10/30/intel-worst-drop-since-1974-sp-500-worst-day-since-june-ai-selloff/", "publisher": "Fortune (başlık; sayfa açılmadı)", "tier": 3, "published": "2026-10-30"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20261117-nvidia-bilanco", "date": "2026-11-17", "title": "Nvidia Q3 bilançosu: rekor 115,8 milyar $ gelir", "summary": "Huang'sız ilk bilanço; gelir yıllık iki katından fazla arttı, mali 2028 büyüme beklentisi ~%75'e yükseltildi. Hisse kapanış sonrası ~%5 yükseldi. Kress döngüsel finansman kaygılarına yanıt verdi.", "planned": true, "category": "bilanco", "market_moves_reported": {"NAS100": "NVDA kapanış sonrası ~+%5"},
+         "sources": [
+           {"url": "https://www.kuow.org/npr-news/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo", "publisher": "NPR", "tier": 3, "published": "2026-11-17"},
+           {"url": "https://siliconangle.com/2026/11/19/what-we-learned-from-nvidias-first-earnings-call-without-jensen-huang/", "publisher": "SiliconANGLE", "tier": 3, "published": "2026-11-19"}
+         ], "confidence": "low"},
+        {"event_id": "EVT-20261119-anthropic-halka-arz", "date": "2026-11-19", "title": "Anthropic Nasdaq'ta işlem görmeye başladı (rekor halka arz)", "summary": "Halka arz fiyatı 83 $ (aralık 70-78 $), ~81,3 milyar $ toplandı, ~2 trilyon $ değerleme; açılış 111,50 $, kapanış 97,17 $. Aynı gün Nasdaq -%2,2, Nvidia -%3,3, AMD -%7,7.", "planned": true, "category": "sirket", "market_moves_reported": {"NAS100": "Nasdaq -%2,2 (aynı gün)"},
+         "sources": [
+           {"url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo", "publisher": "Al Jazeera", "tier": 3, "published": "2026-11-19"},
+           {"url": "https://www.kbtx.com/2026/11/19/anthropic-begins-trading-15-trillion-company-biggest-ipo-record/", "publisher": "AP? (KBTX; başlık; sayfa açılmadı)", "tier": 3, "published": "2026-11-19"}
+         ], "confidence": "low"}
+      ],
+      "causal_claims": [
+        {"cause": "Alphabet'in capex artışı ve negatif serbest nakit akışı", "effect": "Muhteşem Yedi endeksi Nisan 2025'ten beri en kötü gününü yaşadı", "cause_event_id": "EVT-20260723-alphabet-capex-satis", "effect_instrument": "NAS100", "source_url": "https://fortune.com/2026/07/26/big-tech-earnings-meta-microsoft-apple-amazon-market-revolt-ai-spending/", "publisher": "Fortune", "tier": 3, "claim_date": "2026-07-26"},
+        {"cause": "Intel'in zayıf Q4 kâr beklentisi ve Amazon'un AI yatırımı nedeniyle negatif FCF'si", "effect": "Teknoloji satışı derinleşti, Nasdaq -%2,9", "cause_event_id": "EVT-20261030-intel-amazon-bilanco", "effect_instrument": "NAS100", "source_url": "https://www.nbcbayarea.com/news/national-international/sell-off-tech-stocks-wall-street/4167436/", "publisher": "AP", "tier": 2, "claim_date": "2026-10-30"},
+        {"cause": "AI hisselerinin güçlü seyri (Nvidia rekor) ve düşen artırım beklentisi", "effect": "Nasdaq rekor kapanış", "cause_event_id": "EVT-20261005-nasdaq-rekor", "effect_instrument": "NAS100", "source_url": "https://www.staradvertiser.com/2026/10/05/breaking-news/nasdaq-notches-record-high-close-as-investors-focus-on-earnings/", "publisher": "Reuters", "tier": 2, "claim_date": "2026-10-05"},
+        {"cause": "Huang'ın istifası, ara seçimlerde veri merkezi karşıtlığı ve Anthropic'e yönelik güvenlik eleştirileri (AI sektörü huzursuzluğu)", "effect": "Anthropic halka arz günü Nasdaq -%2,2", "cause_event_id": "EVT-20261119-anthropic-halka-arz", "effect_instrument": "NAS100", "source_url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo", "publisher": "Al Jazeera", "tier": 3, "claim_date": "2026-11-19"}
+      ]
+    },
+    {
+      "story_id": "STORY-us-midterms-2026",
+      "title": "2026 ABD ara seçimleri: Demokrat zaferi ve AI/veri merkezi regülasyon korkusu",
+      "root_cause": "Yükselen elektrik faturaları ve veri merkezi karşıtlığı ile İran savaşı/yakıt maliyetlerine tepki, Demokratların iki meclisi de kazanmasını sağladı; piyasa yeni Kongre'nin AI altyapısını yavaşlatacağından korktu.",
+      "start_date": "2026-08-23",
+      "status_as_of_2026-11-27": "Demokratlar Ocak 2027'de iki meclisin kontrolünü alacak. Teksas'ta seçilen Demokrat vali yeni veri merkezi inşasını durdurma sözü verdi; New York valisi hiperölçekli veri merkezi izinlerini dondurdu (Fortune).",
+      "affected": {"BRENT": "- (oilprice başlığı; doğrulanmadı)", "NAS100": "-", "XAUUSD": "n/a"},
+      "transmission_channels": ["Demokrat Kongre → AI/veri merkezi regülasyonu beklentisi → AI capex büyüme beklentisi ↓ → Nasdaq ↓"],
+      "milestones": [
+        {"event_id": "EVT-20261103-ara-secim", "date": "2026-11-03", "title": "Ara seçim: Demokratlar iki meclisi kazandı", "summary": "Reuters: Demokratlar 7 Senato koltuğu kazandı (çoğunluk 56-44'e çıkabilir), Temsilciler Meclisi'nde en az 39 sandalye kazandı, 5 valilik aldı; sonuç Trump'a ve İran savaşının yakıt maliyetine tepkiye bağlandı. Yerel veri merkezi oylamalarının 41'inin 40'ında seçmen sektör aleyhine oy verdi (Fortune).", "planned": true, "category": "siyaset", "market_moves_reported": {"NAS100": "4 Kasım ilk tepki pozitif (AP)"},
+         "sources": [
+           {"url": "https://theprint.in/world/democrats-election-wins-spooks-ai-investors-hammering-stocks/3092005/", "publisher": "Reuters (ThePrint üzerinden)", "tier": 2, "published": "2026-11-05"},
+           {"url": "https://fortune.com/2026/11/17/democrats-ai-data-center-backlash-electricity-costs-regulation-economic-growth/", "publisher": "Fortune", "tier": 3, "published": "2026-11-17"}
+         ], "confidence": "medium"},
+        {"event_id": "EVT-20261105-nasdaq-secim-satisi", "date": "2026-11-05", "title": "AI regülasyon korkusuyla Nasdaq 19 ayın en sert düşüşü", "summary": "Nasdaq Bileşik %5,56 düştü (19 ayın en sert günü), 2 trilyon doların üzerinde değer silindi; AI hisseleri, Tesla ve SpaceX en çok düşenler arasında.", "planned": false, "category": "piyasa", "market_moves_reported": {"NAS100": "Nasdaq Bileşik -%5,56 (NDX -%6,36 iddiası doğrulanmadı)"},
+         "sources": [
+           {"url": "https://theprint.in/world/democrats-election-wins-spooks-ai-investors-hammering-stocks/3092005/", "publisher": "Reuters (ThePrint üzerinden)", "tier": 2, "published": "2026-11-05"},
+           {"url": "https://www.wunc.org/2026-11-05/fears-of-an-ai-crackdown-after-midterms-spark-2-trillion-rout-in-tech-stocks", "publisher": "AP/NPR (WUNC üzerinden)", "tier": 2, "published": "2026-11-05"}
+         ], "confidence": "high"}
+      ],
+      "causal_claims": [
+        {"cause": "Demokrat zaferinin AI altyapı yatırımını yavaşlatacak yeni düzenlemeler getireceği korkusu", "effect": "Nasdaq %5,56 düştü", "cause_event_id": "EVT-20261103-ara-secim", "effect_instrument": "NAS100", "source_url": "https://theprint.in/world/democrats-election-wins-spooks-ai-investors-hammering-stocks/3092005/", "publisher": "Reuters", "tier": 2, "claim_date": "2026-11-05"},
+        {"cause": "Yeni Demokrat Kongre'nin AI'ya yönelik sıkı denetim yapacağı ve veri merkezlerine karşı çıkacağı korkusu, AI harcamalarının getirisine dair önceki şüpheler", "effect": "Teknoloji hisselerinden 2 trilyon dolardan fazla değer silindi, Nasdaq >%5 düştü", "cause_event_id": "EVT-20261103-ara-secim", "effect_instrument": "NAS100", "source_url": "https://www.wunc.org/2026-11-05/fears-of-an-ai-crackdown-after-midterms-spark-2-trillion-rout-in-tech-stocks", "publisher": "NPR/AP (WUNC)", "tier": 2, "claim_date": "2026-11-05"},
+        {"cause": "Trump'a yönelik geniş memnuniyetsizlik, İran savaşı ve yakıt maliyetleri", "effect": "Demokratların ara seçim zaferi", "cause_event_id": "EVT-20260228-abd-israil-iran-saldirisi", "effect_instrument": "other", "source_url": "https://theprint.in/world/democrats-election-wins-spooks-ai-investors-hammering-stocks/3092005/", "publisher": "Reuters", "tier": 2, "claim_date": "2026-11-05"}
+      ]
+    },
+    {
+      "story_id": "STORY-nvidia-leadership",
+      "title": "Nvidia liderlik krizi: Jensen Huang'ın istifası ve geri dönüşü",
+      "root_cause": "Huang, şirket davranış kurallarına aykırı kişisel davranışları (ilişkiler; ABD yetkililerine göre Çin istihbaratınca devşirilmiş bir kadınla bağlantı) nedeniyle 12 Kasım'da istifa etti; yönetim kurulu ulusal güvenlik incelemesinin ardından 23 Kasım'da onu göreve iade etti.",
+      "start_date": "2026-11-12",
+      "status_as_of_2026-11-27": "Huang 23 Kasım'dan itibaren yeniden CEO; Kress CFO görevine döndü; bağımsız komite soruşturması ve yeni Ulusal Güvenlik ve İhracat Kontrol Komitesi kuruldu. Huang ve hukuk müşaviri 1-2 Aralık'ta Kongre üyelerine kapalı oturumda ifade verecek (NPR).",
+      "affected": {"BRENT": "n/a", "NAS100": "-", "XAUUSD": "n/a"},
+      "transmission_channels": ["Nvidia yönetim belirsizliği → NVDA (NDX'in en büyük ağırlıklarından) ↓ → Nasdaq-100 ↓"],
+      "milestones": [
+        {"event_id": "EVT-20261112-huang-istifa", "date": "2026-11-12", "title": "Jensen Huang CEO'luktan ve yönetim kurulundan istifa etti", "summary": "Yönetim kurulu Huang'ın derhal istifa ettiğini, CFO Colette Kress'in geçici CEO, Harvey C. Jones'un ilk Yönetim Kurulu Başkanı olduğunu açıkladı. AP'ye göre hisse açılışta %14 düştü, öğlen ~%4 kayıptaydı.", "planned": false, "category": "sirket", "market_moves_reported": {"NAS100": "NVDA açılışta -%14, öğlen ~-%4"},
+         "sources": [
+           {"url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition", "publisher": "NVIDIA (resmi açıklama; SEC 8-K eki)", "tier": 1, "published": "2026-11-12"},
+           {"url": "https://www.kbtx.com/2026/11/12/nvidia-ceo-jensen-huang-resigns-after-his-affair-raises-national-security-concerns/?outputType=amp", "publisher": "AP (KBTX üzerinden)", "tier": 2, "published": "2026-11-12"}
+         ], "confidence": "high"},
+        {"event_id": "EVT-20261117-nvidia-iade-yok", "date": "2026-11-17", "title": "Yönetim kurulu: Huang'ı iade etme niyeti yok", "summary": "Huang dönmeye hazır olduğunu söylese de kurul iade etmeyeceğini açıkladı; Silikon Vadisi'nde Huang'a destek dilekçesi dolaştı. Hisse, itiraftan sonra ay içinde %16'dan fazla düşmüştü.", "planned": false, "category": "sirket", "market_moves_reported": {"NAS100": "NVDA ay içinde >-%16"},
+         "sources": [{"url": "https://www.kuow.org/npr-news/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo", "publisher": "NPR", "tier": 3, "published": "2026-11-17"}], "confidence": "low"},
+        {"event_id": "EVT-20261123-huang-iade", "date": "2026-11-23", "title": "Nvidia yönetim kurulu Huang'ı oybirliğiyle göreve iade etti", "summary": "Kurul, Huang'ın açık sözlülüğünden ve ABD hükümeti üst düzey yetkililerinden alınan görüşlerden sonra iadenin ulusal güvenlik riski oluşturmadığına kanaat getirdi; Uyum Direktörü aranıyor.", "planned": false, "category": "sirket", "market_moves_reported": {},
+         "sources": [{"url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm", "publisher": "SEC (NVIDIA 8-K)", "tier": 1, "published": "2026-11-23"}], "confidence": "high"}
+      ],
+      "causal_claims": [
+        {"cause": "Huang'ın istifası (ilişki ve Çin casusu iddialarıyla bağlantılı ulusal güvenlik kaygıları)", "effect": "Nvidia hissesi açılışta %14 düştü", "cause_event_id": "EVT-20261112-huang-istifa", "effect_instrument": "NAS100", "source_url": "https://www.kbtx.com/2026/11/12/nvidia-ceo-jensen-huang-resigns-after-his-affair-raises-national-security-concerns/?outputType=amp", "publisher": "AP", "tier": 2, "claim_date": "2026-11-12"}
+      ]
+    },
+    {
+      "story_id": "STORY-russia-ukraine-peace",
+      "title": "Rusya-Ukrayna barış görüşmeleri (Kasım 2026)",
+      "root_cause": "ABD arabuluculuğunda yeniden başlayan üçlü görüşmeler; ancak enerji ateşkesi dahil temel konularda ilerleme yok.",
+      "start_date": "2026-11-10",
+      "status_as_of_2026-11-27": "10-11 Kasım Abu Dabi görüşmeleri büyük bir esir takası anlaşmasıyla sonuçlandı; toprak, güvenlik garantisi ve enerji ateşkesinde atılım yok. Yeni tur kararlaştırıldı. Enerji piyasasına doğrudan etkisi kaynaklarda belirtilmedi.",
+      "affected": {"BRENT": "belirsiz (kaynaklarda doğrudan etki yok)", "NAS100": "n/a", "XAUUSD": "n/a"},
+      "transmission_channels": ["olası barış → Rusya yaptırımlarının gevşemesi → petrol arzı ↑ → Brent ↓ (kaynakta açıkça kurulmadı)"],
+      "milestones": [
+        {"event_id": "EVT-20261110-abu-dabi-gorusmeleri", "date": "2026-11-10", "title": "Abu Dabi'de ABD-Rusya-Ukrayna üçlü görüşmeleri", "summary": "Şubat'tan beri ilk üçlü görüşme; tarihin en büyük esir takasında (1.000-1.200 kişi) ilke anlaşması. Rus heyeti Ukrayna'nın enerji ateşkesi önerisini yetkisi olmadığı gerekçesiyle reddetti. 12 Kasım'da Kushner ve Witkoff Moskova'da Putin, Dublin'de Zelenski ile görüştü.", "planned": true, "category": "jeopolitik", "market_moves_reported": {},
+         "sources": [
+           {"url": "https://oilprice.com/Energy/Energy-General/Ukraine-Peace-Talks-Yield-Prisoner-Deal-but-No-Path-to-Peace.html", "publisher": "RFE/RL (OilPrice üzerinden)", "tier": 3, "published": "2026-11-12"},
+           {"url": "https://meduza.io/en/feature/2026/11/13/three-days-of-ukraine-peace-talks-from-abu-dhabi-to-moscow-to-dublin-who-met-with-whom-and-what-did-they-actually-agree-on", "publisher": "Meduza", "tier": 3, "published": "2026-11-13"}
+         ], "confidence": "medium"}
+      ],
+      "causal_claims": []
+    }
+  ],
+  "open_questions": [
+    "İran savaşının 27 Kasım itibarıyla son durumu (Katar görüşmeleri devam ediyor mu, kalıcı anlaşma/ateşkes var mı) doğrulanamadı.",
+    "Brent'in Haziran sonundaki ~72 $ dibi doğrulanamadı; bulunan en yakın veri 18 Haziran ~77,73 $ (Al Jazeera).",
+    "Brent'in gün içi zirvesi: AFP 29 Nisan 119,69 $; ABC başlığı 'kısa süreli 126 $' diyor (tarih/kontrat doğrulanmadı).",
+    "Nasdaq-100'ün 5 Kasım'da -%6,36 düştüğü doğrulanamadı; Reuters Nasdaq Bileşik için -%5,56 veriyor.",
+    "Nasdaq rekoru: Reuters 5 Ekim'de rekor kapanış veriyor; 6 Ekim'de ikinci ardışık rekor iddiası yalnız tier-3 kaynakta. NDX'in kesin rekor tarihi doğrulanmadı.",
+    "Nvidia bilançosu 17 Kasım (kapanış sonrası) açıklandı; brief'teki 18 Kasım tarihi büyük ihtimalle piyasa tepki günüdür.",
+    "Huang'ın 23 Kasım'daki iadesine hisse/Nasdaq tepkisi bulunamadı.",
+    "Altın dibi kaynaklara göre değişiyor: 18 Kasım 3.719,55 $ (Nation Thailand) / 3.757 $ (Reuters, sabah); 19 Kasım gün içi 3.667,19 $ (Korea Times). Altının %31 düşüşü bu rakamlarla uyumlu ama tek kaynakta hesaplanmamış.",
+    "Ekim 2026 yıllık TÜFE resmi olarak yayımlanmadı (Ekim 2025 verisi yok); yıllık karşılaştırmalarda dikkat.",
+    "Warsh adaylığı (30 Ocak) ve altın çöküşü yalnız tier-3 (Axios) ile açıldı; Reuters/AP ile teyit edilmedi.",
+    "Powell'ın Fed Başkanı görev bitişi ve guvernör olarak kalması yalnız başlıklarda görüldü.",
+    "AI capex Temmuz satışı (Alphabet) yalnız Fortune'dan; Q1-Q2 bilanço tepkileri araştırılmadı.",
+    "Kasım ara seçimlerinin petrole etkisi (OilPrice başlığı 'Demokrat zaferi enerji piyasalarını sarstı') doğrulanmadı.",
+    "Rusya-Ukrayna görüşmelerinin petrol fiyatına etkisini açıkça belirten tier-1/2 kaynak bulunamadı.",
+    "Merkez bankası altın alımlarının ve ETF akışlarının Q4 seyri (Ekim-Kasım) bilinmiyor; WGC Q3 ETF girişi (211 t) fiyat düşüşüyle çelişkili görünüyor."
+  ]
+}

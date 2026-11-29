@@ -158,13 +158,13 @@
       "layer": "şok",
       "source": "NAS100",
       "start": "2026-11-05",
-      "end": "2026-11-09",
-      "days": 2,
+      "end": "2026-11-05",
+      "days": 1,
       "peak_date": "2026-11-05",
       "peak_z": -5.24,
       "peak_window": "1d",
       "direction": "aşağı",
-      "move_pct": -1.86,
+      "move_pct": -6.36,
       "status": "kapandı",
       "persistent": false,
       "peak_move_pct": -6.36,
@@ -180,6 +180,38 @@
           "XAUUSD": "0"
         },
         "pattern": "BRENT▲ NAS100▼ XAUUSD·",
+        "matches": [],
+        "verdict": "Sınıflandırılamadı"
+      }
+    },
+    {
+      "episode_id": "NAS100-SOK-20261109",
+      "instrument": "NAS100",
+      "layer": "şok",
+      "source": "NAS100",
+      "start": "2026-11-09",
+      "end": "2026-11-09",
+      "days": 1,
+      "peak_date": "2026-11-09",
+      "peak_z": 2.56,
+      "peak_window": "1d",
+      "direction": "yukarı",
+      "move_pct": 3.4,
+      "status": "kapandı",
+      "persistent": false,
+      "peak_move_pct": 3.4,
+      "fingerprint": {
+        "z": {
+          "BRENT": -2.13,
+          "NAS100": 2.56,
+          "XAUUSD": 0.63
+        },
+        "signs": {
+          "BRENT": "−",
+          "NAS100": "+",
+          "XAUUSD": "0"
+        },
+        "pattern": "BRENT▼ NAS100▲ XAUUSD·",
         "matches": [],
         "verdict": "Sınıflandırılamadı"
       }
@@ -266,30 +298,36 @@
       "layer": "şok",
       "source": "NAS100",
       "start": "2026-11-20",
-      "end": "2026-11-23",
-      "days": 2,
-      "peak_date": "2026-11-23",
-      "peak_z": 5.15,
+      "end": "2026-11-20",
+      "days": 1,
+      "peak_date": "2026-11-20",
+      "peak_z": -4.61,
       "peak_window": "1d",
-      "direction": "yukarı",
-      "move_pct": 0.86,
+      "direction": "aşağı",
+      "move_pct": -5.61,
       "status": "kapandı",
       "persistent": false,
-      "peak_move_pct": 6.86,
+      "peak_move_pct": -5.61,
       "fingerprint": {
         "z": {
-          "BRENT": -1.24,
-          "NAS100": 5.15,
-          "XAUUSD": 2.47
+          "BRENT": 0.23,
+          "NAS100": -4.61,
+          "XAUUSD": -3.07
         },
         "signs": {
-          "BRENT": "−",
-          "NAS100": "+",
-          "XAUUSD": "+"
+          "BRENT": "0",
+          "NAS100": "−",
+          "XAUUSD": "−"
         },
-        "pattern": "BRENT▼ NAS100▲ XAUUSD▲",
-        "matches": [],
-        "verdict": "Sınıflandırılamadı"
+        "pattern": "BRENT· NAS100▼ XAUUSD▼",
+        "matches": [
+          {
+            "key": "fed_sahin",
+            "name": "Fed şahin / faiz yükselişi",
+            "explanation": "Yüksek faiz beklentisi, gelecekteki kazançları iskontolayan teknoloji hisselerini ve getirisi olmayan altını baskılar."
+          }
+        ],
+        "verdict": "Fed şahin / faiz yükselişi"
       }
     },
     {
@@ -366,6 +404,38 @@
           }
         ],
         "verdict": "Fed şahin / faiz yükselişi"
+      }
+    },
+    {
+      "episode_id": "NAS100-SOK-20261123",
+      "instrument": "NAS100",
+      "layer": "şok",
+      "source": "NAS100",
+      "start": "2026-11-23",
+      "end": "2026-11-23",
+      "days": 1,
+      "peak_date": "2026-11-23",
+      "peak_z": 5.15,
+      "peak_window": "1d",
+      "direction": "yukarı",
+      "move_pct": 6.86,
+      "status": "kapandı",
+      "persistent": false,
+      "peak_move_pct": 6.86,
+      "fingerprint": {
+        "z": {
+          "BRENT": -1.24,
+          "NAS100": 5.15,
+          "XAUUSD": 2.47
+        },
+        "signs": {
+          "BRENT": "−",
+          "NAS100": "+",
+          "XAUUSD": "+"
+        },
+        "pattern": "BRENT▼ NAS100▲ XAUUSD▲",
+        "matches": [],
+        "verdict": "Sınıflandırılamadı"
       }
     }
   ]

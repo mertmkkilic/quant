@@ -1,0 +1,682 @@
+{
+  "generated_on": "2026-11-29",
+  "agent": "Gazeteci B",
+  "period": ["2026-10-01", "2026-11-27"],
+  "confidence_policy": "high = tier-1 kaynak veya birbirinden bağımsız iki tier-2 kaynakla doğrulandı; medium = yalnızca tek bir tier-2 kaynak (kural gereği 'doğrulanmış' sayılmaz); low = yalnızca tier-3 kaynak(lar). Yeniden yayımlanan ajans haberleri (ör. AJC/ITV'de AP, Devdiscourse/GV Wire/Star-Advertiser'da Reuters, Swissinfo'da Bloomberg) asıl ajansın tier'ı ile işaretlendi; ajansın adı metinde açıkça yazmıyorsa tier-3 sayıldı. La Nación'daki 'How major US stock indexes fared' tabloları AP formatında ama metinde yalnızca 'News Services' yazdığından tier-3 kabul edildi.",
+  "events": [
+    {
+      "event_id": "EVT-20261014-cpi-eylul",
+      "date": "2026-10-14",
+      "time_et": "08:30",
+      "title": "Eylül TÜFE beklentinin üzerinde (%3,7 yıllık)",
+      "summary": "Eylül tüketici fiyatları yıllık %3,7 arttı (Ağustos %3,4, beklenti %3,6). Benzin fiyatlarındaki sıçrama ve yayılan fiyat baskısı Fed'in faiz artırma ihtimalini yükseltti; AI hisseleri ve Nasdaq Temmuz'dan beri en kötü gününü yaşadı.",
+      "planned": true,
+      "category": "makro_veri",
+      "story_hint": "STORY-fed-tightening-2026",
+      "consensus_vs_actual": "Manşet TÜFE yıllık: beklenti %3,6, gerçekleşen %3,7 (aylık %0,6). Çekirdek yıllık %2,6 (NPR). CME FedWatch Ekim artış olasılığı %22'den %37'ye (Reuters).",
+      "market_moves_reported": {"BRENT": "+%0,4, 106,06 $ (AP)", "NAS100": "Nasdaq Composite -%1,88, Temmuz 23'ten beri en büyük düşüş (Reuters/AP)", "XAUUSD": "kaynaklarda yok"},
+      "sources": [
+        {"url": "https://www.opb.org/article/2026/10/14/us-stocks-drop-to-their-worst-day-since-july-as-inflation-worsens/", "publisher": "AP (OPB üzerinden)", "tier": 2, "published": "2026-10-14"},
+        {"url": "https://www.staradvertiser.com/2026/10/14/breaking-news/nasdaq-suffers-biggest-daily-drop-since-july-as-inflation-heats-up/", "publisher": "Reuters (Honolulu Star-Advertiser üzerinden; ajans adı fotoğraf kredisinden çıkarıldı)", "tier": 2, "published": "2026-10-14"},
+        {"url": "https://www.opb.org/article/2026/10/14/inflation-sizzled-and-social-security-benefits-get-boost/", "publisher": "NPR (OPB üzerinden)", "tier": 3, "published": "2026-10-14"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261016-ai-borc-endisesi",
+      "date": "2026-10-16",
+      "time_et": null,
+      "title": "AI altyapı şirketlerinin borç endişesi ve petrol yükselişi Wall Street'i düşürdü",
+      "summary": "Reuters'a göre borçlu AI altyapı şirketlerinin (CoreWeave vb.) yükselen borçlanma maliyetleri karşısında zamanında kâra geçemeyeceği endişesi teknolojiyi sattırdı; çip endeksi üst üste sekizinci gün düştü. Anthropic halka arzında daha düşük değerleme tartışması ve sıcak TÜFE/ÜFE verileri de etkili oldu; petrol Orta Doğu arz endişesiyle %3'ün üzerinde yükseldi.",
+      "planned": false,
+      "category": "piyasa",
+      "story_hint": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "petrol +%3'ün üzerinde (seviye verilmedi)", "NAS100": "Nasdaq Composite -%2,15 (26.137,85)", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://www.devdiscourse.com/article/international/3993897-us-stocks-wall-street-ends-down-sharply-worries-about-ai-trade-and-high-oil-prices-weigh", "publisher": "Reuters (Devdiscourse üzerinden)", "tier": 2, "published": "2026-10-16"},
+        {"url": "https://www.devdiscourse.com/article/international/3993844-us-stocks-sp-500-nasdaq-set-for-steep-weekly-losses-as-ai-jitters-rattle-investors", "publisher": "Reuters (Devdiscourse üzerinden)", "tier": 2, "published": "2026-10-16"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261023-hurmuz-tanker-brent-zirve",
+      "date": "2026-10-23",
+      "time_et": null,
+      "title": "Hürmüz'de tanker saldırısı; Brent Mart'tan beri en yüksek seviyede",
+      "summary": "Hürmüz Boğazı'nda bir tankerin vurulmasının ardından Brent 23 Ekim (Cuma) kapanışında yaklaşık 117,4 $ ile 19 Mart'tan beri en yüksek seviyeye çıktı. Ekim ayında Brent toplam %13,6 yükseldi.",
+      "planned": false,
+      "category": "jeopolitik",
+      "story_hint": "STORY-iran-war",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "Cuma kapanışı ~117,4 $ (Mart 19'dan beri en yüksek)", "NAS100": "kaynakta yok", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://euronews.com/2026/10/26/oil-plunges-more-than-6-from-near-wartime-highs-as-diplomacy-over-iran-seemingly-gathers", "publisher": "Euronews", "tier": 3, "published": "2026-10-26"},
+        {"url": "https://gulfnews.com/business/energy/oil-plunges-8-as-us-iran-peace-hopes-ease-hormuz-fears-1.500733408", "publisher": "Gulf News", "tier": 3, "published": "2026-11-03"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261026-katar-tahran-diplomasi",
+      "date": "2026-10-26",
+      "time_et": null,
+      "title": "Katarlı arabulucular Tahran'da; Brent %6'dan fazla düştü",
+      "summary": "Katarlı arabulucuların Washington ile koordineli şekilde Tahran'a gitmesi ve Trump'ın anlaşma seçeneğini tartması üzerine Brent 117,4 $'dan ~110 $'a geriledi. Husi saldırıları arz riskini canlı tutuyordu.",
+      "planned": false,
+      "category": "jeopolitik",
+      "story_hint": "STORY-iran-war",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "-%6'dan fazla, ~110 $ (gün içi)", "NAS100": "vadeli +%0,3 (gün içi)", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://euronews.com/2026/10/26/oil-plunges-more-than-6-from-near-wartime-highs-as-diplomacy-over-iran-seemingly-gathers", "publisher": "Euronews", "tier": 3, "published": "2026-10-26"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261028-fomc-sabit",
+      "date": "2026-10-28",
+      "time_et": "14:00",
+      "title": "FOMC faizi %3,75–4,00'te sabit tuttu; Cook ve Hammack artış yönünde muhalif",
+      "summary": "Fed politika faizini 10'a 2 oyla sabit bıraktı; Lisa Cook ve Beth Hammack 25 baz puan artış istedi. Açıklamada ekonominin güçlü büyüdüğü ve enflasyonun yüksek kaldığı vurgulandı; piyasalar Aralık artışını fiyatlamaya devam etti.",
+      "planned": true,
+      "category": "merkez_bankasi",
+      "story_hint": "STORY-fed-tightening-2026",
+      "consensus_vs_actual": "Karar: sabit (3,75–4,00). Ekim 16 itibarıyla piyasa 'bu ay sabit' bekliyordu (Reuters); Barclays Aralık ve Ocak'ta 25'er bp artış bekliyordu.",
+      "market_moves_reported": {"BRENT": "kaynakta yok", "NAS100": "kaynakta yok", "XAUUSD": "ertesi gün -%1,03 (Kitco, GDP ile birlikte)"},
+      "sources": [
+        {"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm", "publisher": "Federal Reserve", "tier": 1, "published": "2026-10-28"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261029-gsyh-3c-oncu-ve-pce",
+      "date": "2026-10-29",
+      "time_et": "08:30",
+      "title": "3. çeyrek GSYH öncü tahmini %3,4; Eylül PCE yıllık %3,6",
+      "summary": "BEA'ya göre reel GSYH 3. çeyrekte yıllık %3,4 büyüdü (2. çeyrek %2,2). Kitco'ya göre aynı gün açıklanan Eylül PCE fiyat endeksi aylık %0,5, yıllık %3,6; çekirdek yıllık %3,1 oldu. Güçlü büyüme ve yapışkan enflasyon Fed artış beklentisini destekledi, altın geriledi.",
+      "planned": true,
+      "category": "makro_veri",
+      "story_hint": "STORY-fed-tightening-2026",
+      "consensus_vs_actual": "GSYH: beklenti ~%3,2, gerçekleşen %3,4 (Kitco). Eylül PCE yıllık %3,6 (Ağustos %3,4); çekirdek %3,1 (Ağustos %3,0).",
+      "market_moves_reported": {"BRENT": "kaynakta yok (Kitco: ham petrol fiyatları düşük)", "NAS100": "teknoloji ağırlıklı satış (Kitco)", "XAUUSD": "-%1,03, ~4.024,60 $"},
+      "sources": [
+        {"url": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026/", "publisher": "BEA", "tier": 1, "published": "2026-10-29"},
+        {"url": "https://kitco.com/news/article/2026-10-29/gold-silver-fall-strong-us-gdp-inflation-support-fed-tightening-bets-kitco", "publisher": "Kitco", "tier": 3, "published": "2026-10-29"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261029-bigtech-3c-bilancolar",
+      "date": "2026-10-29",
+      "time_et": null,
+      "title": "Big Tech 3. çeyrek bilançoları: Alphabet sert düştü, Amazon serbest nakit akışı negatif",
+      "summary": "Trustnet derlemesine göre o hafta Meta, Alphabet, Amazon ve Microsoft bilanço açıkladı (kesin günler belirtilmedi). Alphabet beklentileri kaçırıp ~%12 düştü; Amazon 220 milyar $ yıllık capex rehberi ve negatif serbest nakit akışıyla mesai sonrası ~%6 düştü; Microsoft beklentileri aştı. Ortak tema: AI harcamalarının kârlılığı yemeye başlaması.",
+      "planned": true,
+      "category": "bilanco",
+      "story_hint": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": "Alphabet gelir ve EPS beklentiyi kaçırdı; Microsoft Azure +%48 ile beklentiyi aştı; Amazon gelirde hafif, EPS'te belirgin ıska.",
+      "market_moves_reported": {"BRENT": "kaynakta yok", "NAS100": "kaynakta yok", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://www.trustnet.com/news/13487548/tech-giants-earnings-round-up-markets-disappointed-as-ai-spend-starts-to-bite", "publisher": "Trustnet", "tier": 3, "published": "2026-10-30"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261030-intel-amazon-ai-capex",
+      "date": "2026-10-30",
+      "time_et": null,
+      "title": "Intel ve Amazon bilançoları AI harcama korkusunu körükledi; altın 4.000 $ altına indi",
+      "summary": "Intel'in Perşembe akşamı açıkladığı hayal kırıklığı yaratan sonuçlar hisseyi %28,6 düşürdü, Amazon da zayıf sonuçlarla baskı yarattı; yarı iletken endeksi %7,2 geriledi. Nasdaq 5 Haziran'dan beri en büyük günlük düşüşünü yaşadı. Aynı gün altın Fed artış beklentileri ve teknoloji satışının yarattığı likidite ihtiyacıyla %3 düştü.",
+      "planned": true,
+      "category": "bilanco",
+      "story_hint": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "kaynakta yok", "NAS100": "Nasdaq Composite -%2,86 (25.437,00), 6 Ekim rekorunun %7,8 altında", "XAUUSD": "spot -%3,08, 3.897,48 $ (USAGOLD)"},
+      "sources": [
+        {"url": "https://www.staradvertiser.com/2026/10/30/breaking-news/tech-stocks-tumble-as-amazon-intel-fuel-ai-spending-fears/", "publisher": "Reuters (Honolulu Star-Advertiser üzerinden; ajans adı fotoğraf kredisinden çıkarıldı)", "tier": 2, "published": "2026-10-30"},
+        {"url": "https://www.usagold.com/daily-precious-metals-market-report-october-30-2026/", "publisher": "USAGOLD", "tier": 3, "published": "2026-10-30"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261102-katar-arabuluculuk-petrol-cokusu",
+      "date": "2026-11-02",
+      "time_et": null,
+      "title": "İran–Katar arabuluculuğu barış umudu yarattı; Brent %8 düştü",
+      "summary": "Hafta sonu İran ile Katar arasındaki arabuluculuk görüşmeleri ve Hürmüz Boğazı'nın yeniden açılmasını merkeze alan taslak öneri, askeri tırmanma olmaması ile birleşince petrol çöktü. Analistler bunun 'anlaşma değil umut' olduğunu vurguladı; OPEC+ Aralık 2026 hedeflerini değiştirmedi.",
+      "planned": false,
+      "category": "jeopolitik",
+      "story_hint": "STORY-iran-war",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "-9,32 $ (-%8,22), 104,10 $ (21:38 GMT)", "NAS100": "kaynakta yok", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://gulfnews.com/business/energy/oil-plunges-8-as-us-iran-peace-hopes-ease-hormuz-fears-1.500733408", "publisher": "Gulf News", "tier": 3, "published": "2026-11-03"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261102-apple-bilanco",
+      "date": "2026-11-02",
+      "time_et": null,
+      "title": "Apple mali 4. çeyrek sonuçları: rekor gelir 114,5 milyar $",
+      "summary": "Apple Eylül çeyreğinde 114,5 milyar $ gelir (+%12) ve 2,10 $ hisse başı kâr (+%14) açıkladı; gelir, iPhone ve EPS rekor kırdı. Piyasa üzerinde belirgin bir etki raporlanmadı.",
+      "planned": true,
+      "category": "bilanco",
+      "story_hint": "other",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": null, "NAS100": "kaynakta yok", "XAUUSD": null},
+      "sources": [
+        {"url": "https://apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results", "publisher": "Apple Newsroom (şirket IR)", "tier": 1, "published": "2026-11-02"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261103-ara-secim",
+      "date": "2026-11-03",
+      "time_et": null,
+      "title": "ABD ara seçimleri: Demokratlar Kongre'nin iki kanadını kazandı",
+      "summary": "Demokratlar Temsilciler Meclisi ve Senato'nun kontrolünü aldı; Trump İran savaşının sonuçta rol oynadığını kabul etti. Veri merkezi karşıtlığının arttığı eyaletlerde de kazanımlar oldu (Teksas vali seçilen Gina Hinojosa geçici veri merkezi moratoryumu vaadiyle kampanya yaptı).",
+      "planned": true,
+      "category": "siyaset",
+      "story_hint": "STORY-us-midterms-2026",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "4 Kasım'da -%8,9 (Reuters)", "NAS100": "4 Kasım seçim sonrası yükseliş, 5 Kasım çöküş (Wealth Professional)", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://www.staradvertiser.com/2026/11/04/breaking-news/oil-tumbles-9-as-investors-eye-possible-end-to-iran-war/", "publisher": "Reuters (Honolulu Star-Advertiser üzerinden)", "tier": 2, "published": "2026-11-04"},
+        {"url": "https://www.wealthprofessional.ca/investments/equity-markets/wall-street-sheds-us3-trillion-in-worst-session-since-april-2025/393958", "publisher": "Wealth Professional (Reuters/CNBC/AP/CNN'e atıfla)", "tier": 3, "published": "2026-11-06"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261104-petrol-iran-savas-sonu-beklentisi",
+      "date": "2026-11-04",
+      "time_et": null,
+      "title": "Brent %9 düştü: Trump 'yakın vadede İran'a saldırı planı yok' dedi",
+      "summary": "Yatırımcılar Washington'un İran'daki bir sonraki adımını beklerken Trump FT'ye ABD'nin İran'ı vurmak için acil planı olmadığını söyledi. Körfez ham petrol ihracatı Ekim'de arttı; Katar arabuluculuğu yoğunlaştı, ancak İranlı yetkili anlaşmadan uzak olunduğunu belirtti.",
+      "planned": false,
+      "category": "jeopolitik",
+      "story_hint": "STORY-iran-war",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "-9,27 $ (-%8,9), 94,29 $ (gün ortası), 4 Eylül'den beri en düşük", "NAS100": "kaynakta yok", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://www.staradvertiser.com/2026/11/04/breaking-news/oil-tumbles-9-as-investors-eye-possible-end-to-iran-war/", "publisher": "Reuters (Honolulu Star-Advertiser üzerinden)", "tier": 2, "published": "2026-11-04"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261104-amd-bilanco",
+      "date": "2026-11-04",
+      "time_et": null,
+      "title": "AMD 3. çeyrek: beklenti üstü sonuç ve güçlü rehber",
+      "summary": "AMD 13,38 milyar $ gelir ve 2,09 $ düzeltilmiş EPS ile beklentileri aştı; veri merkezi geliri neredeyse ikiye katlandı, 4. çeyrek rehberi ~17 milyar $. Hisse işlem öncesi ~%8 yükseldi; ancak ertesi gün (5 Kasım) %17,3 çöktü.",
+      "planned": true,
+      "category": "bilanco",
+      "story_hint": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": "EPS 2,09 $ vs 1,94 $ beklenti; gelir 13,38 milyar $ vs 13,06 milyar $.",
+      "market_moves_reported": {"BRENT": null, "NAS100": "kaynakta yok", "XAUUSD": null},
+      "sources": [
+        {"url": "https://finviz.com/news/415163/amd-shares-surge-nearly-8-as-q3-earnings-beat-forecasts-and-revenue-outlook-exceeds-expectations", "publisher": "Finviz", "tier": 3, "published": "2026-11-04"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261105-ai-cokusu-secim-sonrasi",
+      "date": "2026-11-05",
+      "time_et": null,
+      "title": "Seçim sonrası AI çöküşü: S&P 500 %4,4, Nasdaq %5,5 düştü",
+      "summary": "Demokratların zaferi veri merkezi inşaatına kısıtlama/moratoryum ihtimalini gündeme getirdi; yükselen borçlanma maliyetleri ve AI balonu eleştirileriyle birleşince çip ve AI hisseleri çöktü (Nvidia -%9,3, AMD -%17,3). Tüm üç endeks Nisan 2025'ten beri en kötü gününü yaşadı; Reuters'a göre S&P 500'den 3 trilyon $ silindi. Kaldıraçlı ETF satışları ve hedge fon pozisyon kapamaları düşüşü derinleştirdi.",
+      "planned": false,
+      "category": "piyasa",
+      "story_hint": "STORY-us-midterms-2026",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "+%3,9, 98,29 $ (önceki günkü ~%9 düşüşün bir kısmını geri aldı)", "NAS100": "Nasdaq Composite -%5,5 (24.315,00), düzeltme bölgesinde", "XAUUSD": "kaynaklarda yok"},
+      "sources": [
+        {"url": "https://www.ajc.com/news/2026/11/a-wipeout-for-ai-stocks-sends-wall-street-reeling-and-the-sp-500-tumbles-more-than-35/", "publisher": "AP (AJC üzerinden)", "tier": 2, "published": "2026-11-05"},
+        {"url": "https://www.wealthprofessional.ca/investments/equity-markets/wall-street-sheds-us3-trillion-in-worst-session-since-april-2025/393958", "publisher": "Wealth Professional (Reuters verisine atıfla)", "tier": 3, "published": "2026-11-06"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261106-istihdam-ekim",
+      "date": "2026-11-06",
+      "time_et": "08:30",
+      "title": "Ekim istihdam raporu: tarım dışı +165 bin, işsizlik %4,1",
+      "summary": "Tarım dışı istihdam Ekim'de 165 bin arttı (önceki 12 ay ortalaması 48 bin); işsizlik %4,1'e indi, saatlik ücretler aylık %0,4 arttı. Ağustos ve Eylül toplam 84 bin yukarı revize edildi. Reuters'a göre güçlü rapor Aralık faiz artışı beklentisini (>%80) destekledi.",
+      "planned": true,
+      "category": "makro_veri",
+      "story_hint": "STORY-fed-tightening-2026",
+      "consensus_vs_actual": "Gerçekleşen +165 bin; beklenti rakamı açılan kaynaklarda yok (haberlerde 'beklentileri aştı').",
+      "market_moves_reported": {"BRENT": "kaynakta yok", "NAS100": "kaynakta yok", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://www.bls.gov/news.release/empsit.nr0.htm", "publisher": "BLS", "tier": 1, "published": "2026-11-06"},
+        {"url": "https://www.nst.com.my/amp/business/corporate/2026/11/1574335/wall-street-jumps-oil-slide-cools-inflation-worries-nvidia", "publisher": "Reuters (NST üzerinden)", "tier": 2, "published": "2026-11-10"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261108-huang-skandal",
+      "date": "2026-11-08",
+      "time_et": null,
+      "title": "Jensen Huang skandalı: ABD'nin Çin casusu saydığı kişiyle ilişki iddiası",
+      "summary": "NYT'nin, Huang'ın ABD yetkililerince Çin casusu olduğu değerlendirilen eski Megaspeed yöneticisi Alice Huang ile ilişkisi olduğunu bildirmesi ve evlilik dışı ilişki iddiaları üzerine Nvidia yönetim kurulu Pazar günü soruşturma başlattı (başta Huang'ı desteklediğini açıkladı).",
+      "planned": false,
+      "category": "sirket",
+      "story_hint": "STORY-nvidia-leadership",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": null, "NAS100": "Nvidia 9 Kasım'da -%4,2, 7 Nisan'dan beri en düşük kapanış (Reuters)", "XAUUSD": null},
+      "sources": [
+        {"url": "https://www.valleynewslive.com/2026/11/12/nvidia-ceo-jensen-huang-resigns-after-his-affair-raises-national-security-concerns/", "publisher": "AP (Valley News Live üzerinden)", "tier": 2, "published": "2026-11-12"},
+        {"url": "https://www.latintimes.com/wall-streets-ai-bet-faces-reckoning-nasdaq-correction-deepens-after-nvidia-fallout-601517", "publisher": "Latin Times", "tier": 3, "published": "2026-11-18"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261109-toparlanma-petrol-dususu",
+      "date": "2026-11-09",
+      "time_et": null,
+      "title": "Wall Street toparlandı: petrol düşüşü enflasyon endişesini yatıştırdı, Nvidia ayrıştı",
+      "summary": "Reuters'a göre petrol fiyatlarındaki sert düşüş (Trump'ın İran'a yeni saldırı ihtimalini küçümsemesi) enflasyon endişelerini hafifletti; seçim sonrası satılan çip hisseleri geri döndü. Nvidia ise Huang'ın geleceğine dair sorularla %4,2 düştü. Haber NST'de 10 Kasım tarihli; seans 9 Kasım Pazartesi (Star-Advertiser başlığıyla tutarlı).",
+      "planned": false,
+      "category": "piyasa",
+      "story_hint": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "sert düşüş (Reuters; rakam yok)", "NAS100": "Nasdaq Composite +%2,74 (25.253,14)", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://www.nst.com.my/amp/business/corporate/2026/11/1574335/wall-street-jumps-oil-slide-cools-inflation-worries-nvidia", "publisher": "Reuters (NST üzerinden)", "tier": 2, "published": "2026-11-10"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261110-cpi-ekim-ve-waller",
+      "date": "2026-11-10",
+      "time_et": "08:30",
+      "title": "Ekim TÜFE aylık %0,4 (beklenti üstü); Waller Aralık'ta 50 bp artışı masaya koydu",
+      "summary": "BLS'ye göre Ekim TÜFE aylık %0,4, çekirdek %0,3 arttı (hükümet kapanması nedeniyle yıllık oranlar yayımlanamadı). Fed Guvernörü Waller, çekirdek aylık %0,3 veya üzeri gelirse 50 bp artış yönünde oy vereceğini söylemişti; veri bu eşiği karşıladı ve altın geriledi.",
+      "planned": true,
+      "category": "makro_veri",
+      "story_hint": "STORY-fed-tightening-2026",
+      "consensus_vs_actual": "Manşet aylık %0,4 (haberlerde 'beklentinin üzerinde'); çekirdek aylık %0,3; enerji +%0,7. Yıllık oranlar yayımlanmadı.",
+      "market_moves_reported": {"BRENT": "kaynakta yok", "NAS100": "kaynakta yok", "XAUUSD": "düşüş, 4.040 destek bölgesine (yüzde verilmedi)"},
+      "sources": [
+        {"url": "https://www.bls.gov/news.release/cpi.nr0.htm", "publisher": "BLS", "tier": 1, "published": "2026-11-10"},
+        {"url": "https://investinglive.com/commodities/gold-dips-after-fed-s-waller-drops-the-50-bps-hike-bomb-and-us-cpi-comes-above-expectations/", "publisher": "investingLive", "tier": 3, "published": "2026-11-11"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261112-huang-istifa",
+      "date": "2026-11-12",
+      "time_et": null,
+      "title": "Jensen Huang Nvidia CEO'luğundan istifa etti; Colette Kress geçici CEO",
+      "summary": "Nvidia yönetim kurulu Huang'ın CEO, başkan ve yönetim kurulu üyeliğinden derhal geçerli istifasını kabul etti; CFO Colette Kress geçici CEO oldu, Harvey C. Jones ilk yönetim kurulu başkanı atandı. Resmi gerekçe verilmedi; AP istifayı ilişki skandalı ve ulusal güvenlik kaygılarına bağladı. Hisse açılışta ~%14 düştü, gün ortasında kayıp ~%4'e indi.",
+      "planned": false,
+      "category": "sirket",
+      "story_hint": "STORY-nvidia-leadership",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "kaynakta yok", "NAS100": "Nvidia açılışta ~-%14, gün ortası ~-%4 (AP)", "XAUUSD": "aynı gün altın ~-%3, 1 yılı aşkın en düşük (Nation Thailand)"},
+      "sources": [
+        {"url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm", "publisher": "NVIDIA / SEC EDGAR 8-K", "tier": 1, "published": "2026-11-12"},
+        {"url": "https://www.valleynewslive.com/2026/11/12/nvidia-ceo-jensen-huang-resigns-after-his-affair-raises-national-security-concerns/", "publisher": "AP (Valley News Live üzerinden)", "tier": 2, "published": "2026-11-12"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261112-altin-bir-yillik-dip",
+      "date": "2026-11-12",
+      "time_et": null,
+      "title": "Altın %3 düşüşle bir yılı aşkın en düşük seviyeye indi",
+      "summary": "Yükselen petrol fiyatları ve 10 Kasım'daki sıcak enflasyon verisi, Aralık'ta Fed artışı olasılığını %87'ye çıkardı; dolar 19 ayın zirvesine yakındı. Trump'ın 'İran ile anlaşmaya ihtiyacımız yok' paylaşımı barış umutlarını zayıflattı, stop-loss emirleri tetiklendi.",
+      "planned": false,
+      "category": "piyasa",
+      "story_hint": "STORY-gold-cycle-2026",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "yükseliş (rakam yok)", "NAS100": "kaynakta yok", "XAUUSD": "spot -%2,7, 3.880,93 $; Aralık vadeli -%2,9, 3.885,30 $"},
+      "sources": [
+        {"url": "https://www.nationthailand.com/business/trading-investment/40073439", "publisher": "The Nation Thailand", "tier": 3, "published": "2026-11-13"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261115-huang-geri-donus-gorusmeleri",
+      "date": "2026-11-15",
+      "time_et": null,
+      "title": "FT: Huang CEO olarak dönüş için müttefikleriyle görüştü",
+      "summary": "Financial Times'ın haberine göre Huang geri dönüş için görüşmeler yaptı; Altimeter, Atreides ve Elon Musk destek verdi, 'Stand with Jensen' imza kampanyası 164 bini aştı. Hazine Bakanı Bessent ise Nvidia'dan 'dramatik' bir yönetim değişikliği istiyordu. Nasdaq 100 vadelileri kısa süre yükselip geri verdi.",
+      "planned": false,
+      "category": "sirket",
+      "story_hint": "STORY-nvidia-leadership",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": null, "NAS100": "vadeliler kısa süre yükselip geri verdi", "XAUUSD": null},
+      "sources": [
+        {"url": "https://gulfnews.com/business/huang-comeback-talk-lifts-nvidia-stock-after-bruising-week-1.500748649", "publisher": "Gulf News (FT ve Bloomberg'e atıfla)", "tier": 3, "published": "2026-11-16"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261116-uzaktan-erisim-cip-kurali",
+      "date": "2026-11-16",
+      "time_et": null,
+      "title": "ABD yönetimi gelişmiş AI çiplerine uzaktan erişim açığını kapatan kurallar çıkardı",
+      "summary": "Trump yönetimi (Ticaret Bakanlığı) Çin'in gelişmiş ABD çiplerine ve sunucularına uzaktan erişimini kısıtlayan ara kurallar yayımladı; aynı gün Adalet Bakanlığı Singapur merkezli Nvidia müşterisi Megaspeed hakkında cezai soruşturmayı doğruladı (NPR). Kurallar AI ve çip satışının nedenlerinden biri olarak raporlandı.",
+      "planned": false,
+      "category": "siyaset",
+      "story_hint": "STORY-nvidia-leadership",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": null, "NAS100": "Philadelphia yarı iletken endeksi gün içi -%4 (Reuters)", "XAUUSD": null},
+      "sources": [
+        {"url": "https://www.itv.com/news/2026-11-16/stocks-tumble-on-wall-street-as-nvidia-leads-another-sell-off-in-technology-companies", "publisher": "AP (ITV üzerinden)", "tier": 2, "published": "2026-11-16"},
+        {"url": "https://gvwire.com/?p=278137", "publisher": "Reuters (GV Wire üzerinden)", "tier": 2, "published": "2026-11-16"},
+        {"url": "https://www.kuow.org/npr-news/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo", "publisher": "NPR (KUOW üzerinden)", "tier": 3, "published": "2026-11-17"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261116-capraz-varlik-satisi",
+      "date": "2026-11-16",
+      "time_et": null,
+      "title": "Nvidia liderliğindeki teknoloji satışı: Nasdaq -%2,5, küresel ~2,2 trilyon $ kayıp",
+      "summary": "Nvidia, Huang'ın istifasıyla başlayan skandalın ardından %4,1 daha düştü (skandal başından beri 735 milyar $ piyasa değeri kaybı) ve endeksin en büyük yükü oldu; Broadcom ve AMD de geriledi. AP ve Reuters nedenleri AI balonu endişeleri, Demokrat zaferi sonrası veri merkezi kısıtlaması riski, yeni çip erişim kuralları ve önceki haftanın sıcak enflasyonu olarak sıraladı. Aynı gün altın ve Asya hisseleri de düştü (toplam ~2,2 trilyon $, tier-3).",
+      "planned": false,
+      "category": "piyasa",
+      "story_hint": "STORY-nvidia-leadership",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "-%3,5, 92,44 $ (AP)", "NAS100": "Nasdaq Composite -%2,5 (24.509,76)", "XAUUSD": "Aralık vadeli -%0,8, 3.847,40 $; gün içinde 52 haftalık dip (Finviz)"},
+      "sources": [
+        {"url": "https://www.itv.com/news/2026-11-16/stocks-tumble-on-wall-street-as-nvidia-leads-another-sell-off-in-technology-companies", "publisher": "AP (ITV üzerinden)", "tier": 2, "published": "2026-11-16"},
+        {"url": "https://www.ajc.com/news/2026/11/more-drops-for-nvidia-and-other-ai-stocks-drag-the-us-market-lower/", "publisher": "AP (AJC üzerinden)", "tier": 2, "published": "2026-11-16"},
+        {"url": "https://gvwire.com/?p=278137", "publisher": "Reuters (GV Wire üzerinden)", "tier": 2, "published": "2026-11-16"},
+        {"url": "https://finviz.com/news/423574/sp-500-nasdaq-log-3rd-straight-loss-as-nvidia-tanks-tech", "publisher": "Finviz", "tier": 3, "published": "2026-11-16"},
+        {"url": "https://en.coinotag.com/gold-slides-markets-shed-2-2-trillion-selloff", "publisher": "Coinotag", "tier": 3, "published": "2026-11-17"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261116-iea-fazla-arz",
+      "date": "2026-11-16",
+      "time_et": null,
+      "title": "IEA açık tahminini tersine çevirdi: Orta Doğu ihracatı hızla toparlanıyor",
+      "summary": "IEA, Orta Doğu ihracatının küresel talepten hızlı toparlandığını belirterek önceki arz açığı tahminini geri çekti; WTI %3,2 düştü. Reuters 17 Kasım'da IEA'nın 4. çeyrekte fazla arza dönüş öngördüğünü aktardı. IEA raporunun kendisi açılmadı.",
+      "planned": true,
+      "category": "emtia_arz",
+      "story_hint": "STORY-iran-war",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "-%3,5, 92,44 $ (AP)", "NAS100": null, "XAUUSD": null},
+      "sources": [
+        {"url": "https://finviz.com/news/423574/sp-500-nasdaq-log-3rd-straight-loss-as-nvidia-tanks-tech", "publisher": "Finviz", "tier": 3, "published": "2026-11-16"},
+        {"url": "https://gvwire.com/?p=278419", "publisher": "Reuters (GV Wire üzerinden)", "tier": 2, "published": "2026-11-17"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261117-nvidia-bilanco",
+      "date": "2026-11-17",
+      "time_et": "16:00",
+      "title": "Nvidia rekor çeyrek: satışlar 115,8 milyar $; yönetim kurulu Huang'ı geri almayacağını söyledi",
+      "summary": "Nvidia çeyreklik satışlarını ikiye katlayarak 115,8 milyar $ (kâr 65,3 milyar $) açıkladı ve gelecek yıl büyüme tahminini yükseltti; hisse mesai sonrası ~%5 yükseldi. Yönetim kurulu başkanı Harvey Jones, Huang'ın gönüllü istifa ettiğini ve kurulun onu geri getirmeyi düşünmediğini açıkladı. Aynı gün WSJ, SEC'in Nvidia açıklamalarının yatırımcıları yanıltıp yanıltmadığına dair sivil soruşturma yürüttüğünü bildirdi.",
+      "planned": true,
+      "category": "bilanco",
+      "story_hint": "STORY-nvidia-leadership",
+      "consensus_vs_actual": "AP'ye göre sonuçlar analist beklentilerini aştı; konsensüs rakamı açılan kaynaklarda yok.",
+      "market_moves_reported": {"BRENT": "+%0,8, 93,14 $ (AP, seans)", "NAS100": "seans: Nasdaq Composite -%0,7 (24.328,38); Nvidia -%0,4, mesai sonrası ~+%5", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://www.ajc.com/news/2026/11/wall-street-shakes-again-as-nvidia-and-other-jittery-ai-stocks-swing-lower/", "publisher": "AP (AJC üzerinden)", "tier": 2, "published": "2026-11-17"},
+        {"url": "https://www.kuow.org/npr-news/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo", "publisher": "NPR (KUOW üzerinden)", "tier": 3, "published": "2026-11-17"},
+        {"url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-mulls-action/269054", "publisher": "InvestmentNews (WSJ'ye atıfla)", "tier": 3, "published": "2026-11-17"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261118-fomc-tutanaklari",
+      "date": "2026-11-18",
+      "time_et": "14:00",
+      "title": "Ekim FOMC tutanakları: neredeyse tüm üyeler önümüzdeki aylarda artış gerekeceğinde hemfikir",
+      "summary": "Bloomberg'e göre tutanaklar, neredeyse tüm yetkililerin enflasyonu zamanında %2'ye indirmek için faizleri 'önümüzdeki aylarda' artırmak zorunda kalacaklarını düşündüğünü gösterdi. Aynı gün Nvidia'nın bilanço sonrası rallisi söndü; bakır AI bağlantılı pozisyonlardan çıkışla geniş çaplı düştü, spot altın %3,2 geriledi, düşük petrol tahvilleri destekledi.",
+      "planned": true,
+      "category": "merkez_bankasi",
+      "story_hint": "STORY-fed-tightening-2026",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "WTI -%3,7, 82,80 $", "NAS100": "Nasdaq 100 +%0,4; Nvidia ~-%3", "XAUUSD": "spot -%3,2, 3.724,75 $"},
+      "sources": [
+        {"url": "https://www.swissinfo.ch/eng/stocks-fall-on-nvidia-selloff-before-anthropic-ipo%3a-markets-wrap/92397458", "publisher": "Bloomberg (Swissinfo üzerinden)", "tier": 2, "published": "2026-11-18"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261119-anthropic-halka-arz",
+      "date": "2026-11-19",
+      "time_et": null,
+      "title": "Anthropic rekor halka arzla işlem görmeye başladı; AI satışı yine de sürdü",
+      "summary": "Anthropic 83 $'dan fiyatlandı, 111,50 $'dan açıldı, 115 $'ı gördü ve %17,1 primle 97,17 $'dan kapattı. S&P 500 ilk anda %1,3'e kadar yükselse de AI patlamasının bittiği endişesi, Huang istifası, yüksek faizler ve düzenleme kaygıları ağır bastı; S&P 500 üst üste altıncı gün düştü. Zayıf işsizlik başvuruları ve Philadelphia imalat verileri de açıklandı.",
+      "planned": true,
+      "category": "piyasa",
+      "story_hint": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": "Halka arz fiyatı 83 $ (ilk aralık 70–78 $). Aralık'ta 25 bp artış olasılığı %96,4 (The Edge).",
+      "market_moves_reported": {"BRENT": "kaynakta yok", "NAS100": "Nasdaq Composite -%2,3 (23.879,20); Nvidia -%3,3", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://www.ajc.com/news/2026/11/wall-street-tumbles-to-its-longest-losing-streak-since-2024-as-the-dow-drops-1100-points/", "publisher": "AP (AJC üzerinden)", "tier": 2, "published": "2026-11-19"},
+        {"url": "https://www.boston25news.com/news/business/asian-stocks-are/OTXY7GBBJE66FJIFLLV7Q4FJS4/", "publisher": "AP (Boston 25 üzerinden)", "tier": 2, "published": "2026-11-19"},
+        {"url": "https://theedgemalaysia.com/node/826581", "publisher": "The Edge Malaysia (muhtemelen Reuters; ajans adı metinde yok)", "tier": 3, "published": "2026-11-20"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261120-ai-cokusu-duzeltme",
+      "date": "2026-11-20",
+      "time_et": null,
+      "title": "Kara Cuma öncesi AI çöküşü: Nasdaq -%5,3, S&P 500 düzeltmede, altın da sert düştü",
+      "summary": "Nvidia ~%14, Anthropic ikinci işlem gününde ~%8,5–9 düştü; yarı iletken endeksi ~%10,7 geriledi. S&P 500 ve Dow düzeltme bölgesine girdi, Nasdaq yıllık kazancını sildi; S&P 500 Nisan 2025'ten beri en kötü haftasını, üst üste yedinci düşüşünü yaşadı ve VIX 2026 zirvesi olan 40'ı gördü. Kaynaklar nedenleri AI değerleme/harcama endişesi, Nvidia muhasebesine ilişkin SEC haberi, Broadcom TPU kesintisi iddiası, Anthropic arzının likidite çekmesi ve şahin Fed yorumları olarak sıraladı; yalnızca tier-3 kaynaklar açılabildi (CNN ve CNBC erişilemedi).",
+      "planned": false,
+      "category": "piyasa",
+      "story_hint": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "+%0,6, 92,57 $ (Hürmüz yakınında tanker yangını; mostlymarkets)", "NAS100": "Nasdaq Composite -%5,28 (22.617,73); haftalık -%10", "XAUUSD": "Kitco spot -%2,38, 3.537,90 $ (17:00 ET); vadeli -%3,98, 3.539 $; haftalık ~-%9, Mart 2020'den beri en kötü hafta. Not: Fox Business 'altın yükseldi' yazdı — diğer kaynaklarla çelişiyor"},
+      "sources": [
+        {"url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-11202026-nid20112026/", "publisher": "La Nación ('News Services', AP fotoğrafı)", "tier": 3, "published": "2026-11-20"},
+        {"url": "https://www.foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory", "publisher": "Fox Business", "tier": 3, "published": "2026-11-20"},
+        {"url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html", "publisher": "Yahoo Finance", "tier": 3, "published": "2026-11-20"},
+        {"url": "https://www.kitco.com/news/article/2026-11-20/gold-falls-toward-3500-silver-slides-stock-markets-enter-correction", "publisher": "Kitco", "tier": 3, "published": "2026-11-20"},
+        {"url": "https://mostlymarkets.substack.com/p/stock-market-today-the-s-and-p-500", "publisher": "Mostly Markets (Substack)", "tier": 3, "published": "2026-11-21"},
+        {"url": "https://stockmarketwatch.com/digest/2026-11-20", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "published": "2026-11-20"},
+        {"url": "https://eurasiabusinessnews.com/2026/11/20/stock-market-today-november-20-2026-tech-rout-deepens-as-anthropic-stocks-slide/", "publisher": "Eurasia Business News", "tier": 3, "published": "2026-11-20"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261120-nvidia-sec-muhasebe-haberi",
+      "date": "2026-11-20",
+      "time_et": null,
+      "title": "Reuters: SEC icra birimi Nvidia'da olası muhasebe sorunlarını inceliyor",
+      "summary": "Mostly Markets'ın aktardığına göre Reuters, iki kaynağa dayanarak SEC icra personelinin Nvidia'daki potansiyel muhasebe sorunlarını incelediğini bildirdi; SEC yorum yapmadı. Bu, WSJ'nin 17 Kasım'da duyurduğu açıklama/ifşa soruşturmasının üzerine geldi; Nvidia çeyreklik SEC raporunu da geciktirmişti. Reuters haberinin kendisi açılamadı.",
+      "planned": false,
+      "category": "sirket",
+      "story_hint": "STORY-nvidia-leadership",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": null, "NAS100": "Nvidia ~-%13/-%14", "XAUUSD": null},
+      "sources": [
+        {"url": "https://mostlymarkets.substack.com/p/stock-market-today-the-s-and-p-500", "publisher": "Mostly Markets (Reuters'a atıfla)", "tier": 3, "published": "2026-11-21"},
+        {"url": "https://stockmarketwatch.com/digest/2026-11-20", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "published": "2026-11-20"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261120-fed-cook-waller-sahin",
+      "date": "2026-11-20",
+      "time_et": null,
+      "title": "Fed Guvernörleri Cook ve Waller'dan şahin mesajlar; Aralık artışı ~%92–97 fiyatlandı",
+      "summary": "Cook beklemenin 'geride kalma' riski taşıdığını söyledi, Waller Aralık'ta 50 bp artışı savundu. Kitco altındaki satışı Fed'in ek artış beklentilerine ve hisse satışıyla birlikte emtia pozisyonlarının azaltılmasına bağladı; Treasury getirileri ise düştü (10 yıllık ~%4,91).",
+      "planned": false,
+      "category": "merkez_bankasi",
+      "story_hint": "STORY-fed-tightening-2026",
+      "consensus_vs_actual": "CME FedWatch: 9 Aralık'ta 25 bp artış olasılığı ~%92–97,5.",
+      "market_moves_reported": {"BRENT": null, "NAS100": null, "XAUUSD": "bkz. EVT-20261120-ai-cokusu-duzeltme"},
+      "sources": [
+        {"url": "https://mostlymarkets.substack.com/p/stock-market-today-the-s-and-p-500", "publisher": "Mostly Markets", "tier": 3, "published": "2026-11-21"},
+        {"url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html", "publisher": "Yahoo Finance", "tier": 3, "published": "2026-11-20"},
+        {"url": "https://www.kitco.com/news/article/2026-11-20/gold-falls-toward-3500-silver-slides-stock-markets-enter-correction", "publisher": "Kitco", "tier": 3, "published": "2026-11-20"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261123-huang-yeniden-ceo",
+      "date": "2026-11-23",
+      "time_et": null,
+      "title": "Nvidia Jensen Huang'ı yeniden CEO yaptı; hisse %31,5 yükseldi",
+      "summary": "Nvidia, ABD hükümeti üst düzey yetkililerinin görüşünü alarak Huang'ın dönüşünün 'ulusal güvenlik riski oluşturmadığına' karar verdi ve onu derhal geçerli olarak CEO'luğa geri getirdi; Kress CFO görevine döndü, yeni bir Ulusal Güvenlik ve İhracat Kontrol Komitesi kuruldu. Reuters'a göre dönüş Trump'ın güçlü baskısıyla gerçekleşti; hisse %31,5 yükselerek ~1 trilyon $ değer kazandı ve Wall Street'i taşıdı. İç soruşturma sürüyor; Huang 3 Aralık'ta Senato Bankacılık Komitesi'nde ifade verecek.",
+      "planned": false,
+      "category": "sirket",
+      "story_hint": "STORY-nvidia-leadership",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "düştü (La Nación); WTI -%3,62, 80,39 $ (Stock Market Watch)", "NAS100": "Nasdaq Composite +%6,5 (24.089,56); S&P 500 +%4,7, yedi günlük düşüş serisi bitti", "XAUUSD": "+%3,33, 3.632,30 (Stock Market Watch); neden belirtilmedi"},
+      "sources": [
+        {"url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm", "publisher": "NVIDIA / SEC EDGAR 8-K (basın bülteni)", "tier": 1, "published": "2026-11-23"},
+        {"url": "https://au.investing.com/news/stock-market-news/huang-returns-as-nvidia-ceo-after-trump-intervention-in-abrupt-board-reversal-4794532", "publisher": "Reuters (Investing.com üzerinden)", "tier": 2, "published": "2026-11-23"},
+        {"url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-11232026-nid23112026/", "publisher": "La Nación ('News Services', AP fotoğrafı)", "tier": 3, "published": "2026-11-23"},
+        {"url": "https://stockmarketwatch.com/digest/2026-11-23", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "published": "2026-11-23"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261123-flash-pmi",
+      "date": "2026-11-23",
+      "time_et": "09:45",
+      "title": "S&P Global öncü hizmet PMI beklentinin altında (54,7)",
+      "summary": "Öncü hizmet PMI 54,7 ile 55,6 beklentisinin altında kaldı; uzun vadeli Treasury getirilerinin düşmesine ve faize duyarlı teknoloji hisselerinin desteklenmesine katkı yaptığı belirtildi (yalnızca otomatik tier-3 özet).",
+      "planned": true,
+      "category": "makro_veri",
+      "story_hint": "STORY-fed-tightening-2026",
+      "consensus_vs_actual": "Beklenti 55,6; gerçekleşen 54,7.",
+      "market_moves_reported": {"BRENT": null, "NAS100": "bkz. EVT-20261123-huang-yeniden-ceo", "XAUUSD": null},
+      "sources": [
+        {"url": "https://stockmarketwatch.com/digest/2026-11-23", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "published": "2026-11-23"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261123-iran-diplomasi-petrol",
+      "date": "2026-11-23",
+      "time_et": null,
+      "title": "Trump yönetimi İran ile diplomatik hamle sinyali verdi; petrol düştü",
+      "summary": "Otomatik özete göre ham petrol, Trump yönetiminin İran ile diplomatik bir girişim sinyali vermesi ve Körfez ihracatının toparlanmasıyla düştü. Tier-2 teyit bulunamadı.",
+      "planned": false,
+      "category": "jeopolitik",
+      "story_hint": "STORY-iran-war",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "düşüş (WTI -%3,62)", "NAS100": null, "XAUUSD": null},
+      "sources": [
+        {"url": "https://stockmarketwatch.com/digest/2026-11-23", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "published": "2026-11-23"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261124-ai-rallisi-sondu",
+      "date": "2026-11-24",
+      "time_et": null,
+      "title": "AI rallisi bir günde söndü; Anthropic halka arz fiyatının altına indi",
+      "summary": "Önceki günün sıçramasının ardından AI hisseleri piyasayı aşağı çekti, Anthropic halka arz fiyatının altına düştü; teknoloji dışı hisseler yükseldiği için Dow arttı. Petrol yükseldi; S&P 500 son dokuz günün sekizinde düştü.",
+      "planned": false,
+      "category": "piyasa",
+      "story_hint": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": "Conference Board tüketici güveni bu gün açıklanacaktı; sonuç bulunamadı.",
+      "market_moves_reported": {"BRENT": "yükseldi (rakam yok)", "NAS100": "Nasdaq Composite -%1,5 (23.733,54)", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-11242026-nid24112026/", "publisher": "La Nación ('News Services')", "tier": 3, "published": "2026-11-24"}
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261125-gsyh-revizyon-pce",
+      "date": "2026-11-25",
+      "time_et": "08:30",
+      "title": "3. çeyrek GSYH %4,3'e revize edildi; Ekim PCE yüksek enflasyon endişesini canlandırdı",
+      "summary": "BEA ikinci tahmininde 3. çeyrek büyümesini %3,4'ten %4,3'e yükseltti. Aynı gün açıklanan enflasyon raporu yüksek enflasyon kaygısını tazeledi ve Trump'ın büyük ticaret ortaklarıyla ticaret savaşını tırmandırma planları da baskı yarattı; S&P 500 gün içinde %3,2'ye kadar düşüp kayıplarının çoğunu geri aldı, Treasury getirileri düştü.",
+      "planned": true,
+      "category": "makro_veri",
+      "story_hint": "STORY-fed-tightening-2026",
+      "consensus_vs_actual": "GSYH: beklenti %3,4 (Stock Market Watch ön izleme), gerçekleşen %4,3 (BEA). PCE: beklenti çekirdek aylık %0,3 / yıllık %3,2; gerçekleşen manşet ~%3,3 (yalnızca tier-3; BEA PCE sayfası açılmadı).",
+      "market_moves_reported": {"BRENT": "kaynakta yok", "NAS100": "Nasdaq Composite -%0,6 (23.585,80); gün içi derin düşüşten toparlanma", "XAUUSD": "kaynakta yok"},
+      "sources": [
+        {"url": "https://www.bea.gov/taxonomy/term/456", "publisher": "BEA", "tier": 1, "published": "2026-11-25"},
+        {"url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-11252026-nid25112026/", "publisher": "La Nación ('News Services')", "tier": 3, "published": "2026-11-25"},
+        {"url": "https://stockmarketwatch.com/digest/2026-11-27", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "published": "2026-11-27"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261127-bellek-cipi-kisaligi-rallisi",
+      "date": "2026-11-27",
+      "time_et": "13:00",
+      "title": "Kısaltılmış seansta teknoloji toparlandı; altın Orta Doğu gerilimiyle yükseldi",
+      "summary": "Otomatik özete göre 2027'ye kadar sürecek küresel bellek çipi kıtlığı uyarıları depolama ve yarı iletken hisselerini yükseltti, risk iştahı geniş çapta geri döndü. Altının Orta Doğu gerilimleri ve zayıf dolarla yükseldiği belirtildi; petrol düşüşü için neden verilmedi. Tier-2 teyit bulunamadı.",
+      "planned": false,
+      "category": "piyasa",
+      "story_hint": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {"BRENT": "WTI -%0,72, 83,08 (neden yok)", "NAS100": "Nasdaq +%2,31 (24.129,50)", "XAUUSD": "+%2,91, 3.668,50"},
+      "sources": [
+        {"url": "https://stockmarketwatch.com/digest/2026-11-27", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "published": "2026-11-27"}
+      ],
+      "confidence": "low"
+    }
+  ],
+  "causal_claims": [
+    {"cause": "Beklentiden sıcak Eylül TÜFE'si (%3,7) Fed artış bahislerini yükseltti", "effect": "AI ve faize duyarlı hisseler düştü; Nasdaq Temmuz'dan beri en büyük günlük düşüş", "cause_event_id": "EVT-20261014-cpi-eylul", "effect_instrument": "NAS100", "effect_date": "2026-10-14", "source_url": "https://www.staradvertiser.com/2026/10/14/breaking-news/nasdaq-suffers-biggest-daily-drop-since-july-as-inflation-heats-up/", "publisher": "Reuters (Star-Advertiser üzerinden)", "tier": 2, "claim_date": "2026-10-14"},
+    {"cause": "Enflasyon raporu ve yükselen getiriler AI şirketlerinin veri merkezi finansmanını zorlaştırma kaygısı", "effect": "ABD hisseleri Temmuz'dan beri en kötü gün; Nasdaq -%1,9", "cause_event_id": "EVT-20261014-cpi-eylul", "effect_instrument": "NAS100", "effect_date": "2026-10-14", "source_url": "https://www.opb.org/article/2026/10/14/us-stocks-drop-to-their-worst-day-since-july-as-inflation-worsens/", "publisher": "AP (OPB üzerinden)", "tier": 2, "claim_date": "2026-10-14"},
+    {"cause": "Borçlu AI altyapı şirketlerinin borcu ödeyecek kârı zamanında üretememe endişesi, Anthropic değerleme tartışması, sıcak TÜFE/ÜFE", "effect": "Wall Street sert düştü; Nasdaq -%2,15", "cause_event_id": "EVT-20261016-ai-borc-endisesi", "effect_instrument": "NAS100", "effect_date": "2026-10-16", "source_url": "https://www.devdiscourse.com/article/international/3993897-us-stocks-wall-street-ends-down-sharply-worries-about-ai-trade-and-high-oil-prices-weigh", "publisher": "Reuters (Devdiscourse üzerinden)", "tier": 2, "claim_date": "2026-10-16"},
+    {"cause": "Orta Doğu arz endişeleri", "effect": "Petrol %3'ün üzerinde yükseldi", "cause_event_id": "EVT-20261016-ai-borc-endisesi", "effect_instrument": "BRENT", "effect_date": "2026-10-16", "source_url": "https://www.devdiscourse.com/article/international/3993897-us-stocks-wall-street-ends-down-sharply-worries-about-ai-trade-and-high-oil-prices-weigh", "publisher": "Reuters (Devdiscourse üzerinden)", "tier": 2, "claim_date": "2026-10-16"},
+    {"cause": "Katarlı arabulucuların Tahran ziyareti ve Trump'ın anlaşma seçeneğini tartması", "effect": "Brent %6'dan fazla düştü", "cause_event_id": "EVT-20261026-katar-tahran-diplomasi", "effect_instrument": "BRENT", "effect_date": "2026-10-26", "source_url": "https://euronews.com/2026/10/26/oil-plunges-more-than-6-from-near-wartime-highs-as-diplomacy-over-iran-seemingly-gathers", "publisher": "Euronews", "tier": 3, "claim_date": "2026-10-26"},
+    {"cause": "Güçlü 3. çeyrek GSYH ve yapışkan enflasyon (PCE) Fed sıkılaştırma beklentisini destekledi", "effect": "Altın %1 düştü", "cause_event_id": "EVT-20261029-gsyh-3c-oncu-ve-pce", "effect_instrument": "XAUUSD", "effect_date": "2026-10-29", "source_url": "https://kitco.com/news/article/2026-10-29/gold-silver-fall-strong-us-gdp-inflation-support-fed-tightening-bets-kitco", "publisher": "Kitco", "tier": 3, "claim_date": "2026-10-29"},
+    {"cause": "Intel ve Amazon'un hayal kırıklığı yaratan sonuçları AI harcama endişesini artırdı", "effect": "Teknoloji hisseleri düştü; Nasdaq 5 Haziran'dan beri en büyük günlük düşüş (-%2,86)", "cause_event_id": "EVT-20261030-intel-amazon-ai-capex", "effect_instrument": "NAS100", "effect_date": "2026-10-30", "source_url": "https://www.staradvertiser.com/2026/10/30/breaking-news/tech-stocks-tumble-as-amazon-intel-fuel-ai-spending-fears/", "publisher": "Reuters (Star-Advertiser üzerinden)", "tier": 2, "claim_date": "2026-10-30"},
+    {"cause": "Fed artış bahisleri (iki muhalif oy, GSYH/PCE) ve teknoloji satışının yarattığı likidite kaynaklı altın satışı", "effect": "Altın %3 düşüşle 4.000 $ altına indi", "cause_event_id": "EVT-20261030-intel-amazon-ai-capex", "effect_instrument": "XAUUSD", "effect_date": "2026-10-30", "source_url": "https://www.usagold.com/daily-precious-metals-market-report-october-30-2026/", "publisher": "USAGOLD", "tier": 3, "claim_date": "2026-10-30"},
+    {"cause": "Hafta sonu İran–Katar arabuluculuk görüşmeleri ve Hürmüz'ü yeniden açmaya odaklı taslak öneri", "effect": "Brent %8 düştü", "cause_event_id": "EVT-20261102-katar-arabuluculuk-petrol-cokusu", "effect_instrument": "BRENT", "effect_date": "2026-11-02", "source_url": "https://gulfnews.com/business/energy/oil-plunges-8-as-us-iran-peace-hopes-ease-hormuz-fears-1.500733408", "publisher": "Gulf News", "tier": 3, "claim_date": "2026-11-03"},
+    {"cause": "Trump'ın İran'a yakın vadede saldırı planı olmadığını söylemesi, ara seçim sonuçları, Körfez ihracatındaki artış ve Katar arabuluculuğu", "effect": "Brent %8,9 düştü", "cause_event_id": "EVT-20261104-petrol-iran-savas-sonu-beklentisi", "effect_instrument": "BRENT", "effect_date": "2026-11-04", "source_url": "https://www.staradvertiser.com/2026/11/04/breaking-news/oil-tumbles-9-as-investors-eye-possible-end-to-iran-war/", "publisher": "Reuters (Star-Advertiser üzerinden)", "tier": 2, "claim_date": "2026-11-04"},
+    {"cause": "Demokratların ara seçim kazanımları veri merkezi inşaatına hükümet duraklaması ihtimalini doğurdu; yükselen borçlanma maliyetleri", "effect": "AI hisselerinde çöküş; Nasdaq -%5,5, S&P 500 -%4,4", "cause_event_id": "EVT-20261103-ara-secim", "effect_instrument": "NAS100", "effect_date": "2026-11-05", "source_url": "https://www.ajc.com/news/2026/11/a-wipeout-for-ai-stocks-sends-wall-street-reeling-and-the-sp-500-tumbles-more-than-35/", "publisher": "AP (AJC üzerinden)", "tier": 2, "claim_date": "2026-11-05"},
+    {"cause": "Kaldıraçlı ETF satışları (~47 milyar $, Nomura tahmini) ve AI'ya yüklü hedge fonların pozisyon kapaması; perakende alımın kaybolması", "effect": "5 Kasım satışının derinleşmesi", "cause_event_id": "EVT-20261105-ai-cokusu-secim-sonrasi", "effect_instrument": "NAS100", "effect_date": "2026-11-05", "source_url": "https://www.wealthprofessional.ca/investments/equity-markets/wall-street-sheds-us3-trillion-in-worst-session-since-april-2025/393958", "publisher": "Wealth Professional (Reuters'a atıfla)", "tier": 3, "claim_date": "2026-11-06"},
+    {"cause": "İran savaşı belirsizliği; önceki günkü ~%9 düşüşün kısmen geri alınması", "effect": "Brent %3,9 yükseldi", "cause_event_id": "EVT-20261104-petrol-iran-savas-sonu-beklentisi", "effect_instrument": "BRENT", "effect_date": "2026-11-05", "source_url": "https://www.ajc.com/news/2026/11/a-wipeout-for-ai-stocks-sends-wall-street-reeling-and-the-sp-500-tumbles-more-than-35/", "publisher": "AP (AJC üzerinden)", "tier": 2, "claim_date": "2026-11-05"},
+    {"cause": "Petrol fiyatlarındaki düşüş enflasyon endişelerini hafifletti; analistler önceki haftanın düşüşünü aşırı tepki olarak gördü", "effect": "Nasdaq +%2,74 toparlandı", "cause_event_id": "EVT-20261109-toparlanma-petrol-dususu", "effect_instrument": "NAS100", "effect_date": "2026-11-09", "source_url": "https://www.nst.com.my/amp/business/corporate/2026/11/1574335/wall-street-jumps-oil-slide-cools-inflation-worries-nvidia", "publisher": "Reuters (NST üzerinden)", "tier": 2, "claim_date": "2026-11-10"},
+    {"cause": "Huang'ın yabancı istihbarat hedefi olup olmadığına dair iç soruşturma ve CEO'nun geleceğine ilişkin sorular", "effect": "Nvidia -%4,2", "cause_event_id": "EVT-20261108-huang-skandal", "effect_instrument": "other", "effect_date": "2026-11-09", "source_url": "https://www.nst.com.my/amp/business/corporate/2026/11/1574335/wall-street-jumps-oil-slide-cools-inflation-worries-nvidia", "publisher": "Reuters (NST üzerinden)", "tier": 2, "claim_date": "2026-11-10"},
+    {"cause": "Waller'ın 50 bp artış sinyali ve beklentiyi aşan çekirdek TÜFE; yükselen reel getiriler ve dolar", "effect": "Altın satıldı", "cause_event_id": "EVT-20261110-cpi-ekim-ve-waller", "effect_instrument": "XAUUSD", "effect_date": "2026-11-10", "source_url": "https://investinglive.com/commodities/gold-dips-after-fed-s-waller-drops-the-50-bps-hike-bomb-and-us-cpi-comes-above-expectations/", "publisher": "investingLive", "tier": 3, "claim_date": "2026-11-11"},
+    {"cause": "Yükselen petrol, 10 Kasım'daki sıcak enflasyon, %87'lik Aralık artış olasılığı, güçlü dolar ve Trump'ın 'İran ile anlaşmaya ihtiyacımız yok' sözleri; stop-loss tetiklenmesi", "effect": "Altın ~%3 düşüşle bir yılı aşkın en düşük seviye", "cause_event_id": "EVT-20261112-altin-bir-yillik-dip", "effect_instrument": "XAUUSD", "effect_date": "2026-11-12", "source_url": "https://www.nationthailand.com/business/trading-investment/40073439", "publisher": "The Nation Thailand", "tier": 3, "claim_date": "2026-11-13"},
+    {"cause": "Huang'ın istifası (skandal ve ulusal güvenlik kaygıları)", "effect": "Nvidia açılışta ~%14 düştü, sonra kaybı ~%4'e indi", "cause_event_id": "EVT-20261112-huang-istifa", "effect_instrument": "other", "effect_date": "2026-11-12", "source_url": "https://www.valleynewslive.com/2026/11/12/nvidia-ceo-jensen-huang-resigns-after-his-affair-raises-national-security-concerns/", "publisher": "AP (Valley News Live üzerinden)", "tier": 2, "claim_date": "2026-11-12"},
+    {"cause": "Huang skandalı sonrası Nvidia'nın düşüşü, AI balonu endişeleri, Demokrat zaferi sonrası veri merkezi kısıtlama riski ve yeni uzaktan erişim çip kuralları", "effect": "Nasdaq -%2,5, S&P 500 -%1,9", "cause_event_id": "EVT-20261116-capraz-varlik-satisi", "effect_instrument": "NAS100", "effect_date": "2026-11-16", "source_url": "https://www.itv.com/news/2026-11-16/stocks-tumble-on-wall-street-as-nvidia-leads-another-sell-off-in-technology-companies", "publisher": "AP (ITV üzerinden)", "tier": 2, "claim_date": "2026-11-16"},
+    {"cause": "Nvidia bilançosu öncesi AI hisselerinde satış, Çin'in gelişmiş çiplere erişimini sıkılaştıran ara kurallar, Anthropic arzı beklentisi, yüksek borçlanma maliyetleri ve önceki haftanın sıcak enflasyonu", "effect": "Nasdaq gün içinde -%1,3, çip endeksi -%4", "cause_event_id": "EVT-20261116-uzaktan-erisim-cip-kurali", "effect_instrument": "NAS100", "effect_date": "2026-11-16", "source_url": "https://gvwire.com/?p=278137", "publisher": "Reuters (GV Wire üzerinden)", "tier": 2, "claim_date": "2026-11-16"},
+    {"cause": "IEA'nın Orta Doğu ihracatının hızlı toparlanmasını gerekçe göstererek arz açığı tahminini tersine çevirmesi", "effect": "WTI %3,2 düştü", "cause_event_id": "EVT-20261116-iea-fazla-arz", "effect_instrument": "BRENT", "effect_date": "2026-11-16", "source_url": "https://finviz.com/news/423574/sp-500-nasdaq-log-3rd-straight-loss-as-nvidia-tanks-tech", "publisher": "Finviz", "tier": 3, "claim_date": "2026-11-16"},
+    {"cause": "İran savaşı belirsizliği", "effect": "Brent %3,5 düşüşle 92,44 $", "cause_event_id": null, "effect_instrument": "BRENT", "effect_date": "2026-11-16", "source_url": "https://www.itv.com/news/2026-11-16/stocks-tumble-on-wall-street-as-nvidia-leads-another-sell-off-in-technology-companies", "publisher": "AP (ITV üzerinden)", "tier": 2, "claim_date": "2026-11-16"},
+    {"cause": "AI harcamalarında geri çekilmenin ekonomiye zarar vereceği endişesi; Nvidia liderlik belirsizliği", "effect": "Banka hisseleri ve geniş piyasa düştü; Nasdaq -%0,7", "cause_event_id": "EVT-20261117-nvidia-bilanco", "effect_instrument": "NAS100", "effect_date": "2026-11-17", "source_url": "https://www.ajc.com/news/2026/11/wall-street-shakes-again-as-nvidia-and-other-jittery-ai-stocks-swing-lower/", "publisher": "AP (AJC üzerinden)", "tier": 2, "claim_date": "2026-11-17"},
+    {"cause": "Hürmüz'de süren tanker saldırıları ve beklenen ABD stok düşüşü (fazla arz beklentisi kazancı sınırladı)", "effect": "Brent %1,15 yükseldi", "cause_event_id": null, "effect_instrument": "BRENT", "effect_date": "2026-11-17", "source_url": "https://gvwire.com/?p=278419", "publisher": "Reuters (GV Wire üzerinden)", "tier": 2, "claim_date": "2026-11-17"},
+    {"cause": "Nvidia'nın bilanço sonrası rallisinin sönmesi; Huang'ın çıkışı ve AI harcamalarının yavaşlayacağı korkusu", "effect": "Nvidia ~-%3; S&P 500 beşinci gün düştü (Nasdaq 100 +%0,4)", "cause_event_id": "EVT-20261117-nvidia-bilanco", "effect_instrument": "NAS100", "effect_date": "2026-11-18", "source_url": "https://www.swissinfo.ch/eng/stocks-fall-on-nvidia-selloff-before-anthropic-ipo%3a-markets-wrap/92397458", "publisher": "Bloomberg (Swissinfo üzerinden)", "tier": 2, "claim_date": "2026-11-18"},
+    {"cause": "Düşen petrol fiyatları", "effect": "Tahviller yükseldi (10 yıllık getiri 5,06%'ya indi)", "cause_event_id": "EVT-20261118-fomc-tutanaklari", "effect_instrument": "other", "effect_date": "2026-11-18", "source_url": "https://www.swissinfo.ch/eng/stocks-fall-on-nvidia-selloff-before-anthropic-ipo%3a-markets-wrap/92397458", "publisher": "Bloomberg (Swissinfo üzerinden)", "tier": 2, "claim_date": "2026-11-18"},
+    {"cause": "AI patlamasının bittiği endişesi, Huang'ın ani istifası, yüksek faizler ve Demokrat zaferi sonrası düzenleme kaygısı (Anthropic'in güçlü çıkışına rağmen)", "effect": "S&P 500 altıncı gün düştü; Nasdaq -%2,3", "cause_event_id": "EVT-20261119-anthropic-halka-arz", "effect_instrument": "NAS100", "effect_date": "2026-11-19", "source_url": "https://www.ajc.com/news/2026/11/wall-street-tumbles-to-its-longest-losing-streak-since-2024-as-the-dow-drops-1100-points/", "publisher": "AP (AJC üzerinden)", "tier": 2, "claim_date": "2026-11-19"},
+    {"cause": "Reuters'ın SEC'in Nvidia'daki potansiyel muhasebe sorunlarını incelediği haberi", "effect": "Nvidia %14 düştü; S&P 500 düzeltmeye girdi", "cause_event_id": "EVT-20261120-nvidia-sec-muhasebe-haberi", "effect_instrument": "NAS100", "effect_date": "2026-11-20", "source_url": "https://mostlymarkets.substack.com/p/stock-market-today-the-s-and-p-500", "publisher": "Mostly Markets", "tier": 3, "claim_date": "2026-11-21"},
+    {"cause": "Ming-Chi Kuo'nun Google'ın 2027 Broadcom TPU sevkiyatlarını ~%20 kısabileceği iddiası", "effect": "Broadcom -%12,2", "cause_event_id": "EVT-20261120-ai-cokusu-duzeltme", "effect_instrument": "other", "effect_date": "2026-11-20", "source_url": "https://mostlymarkets.substack.com/p/stock-market-today-the-s-and-p-500", "publisher": "Mostly Markets", "tier": 3, "claim_date": "2026-11-21"},
+    {"cause": "Anthropic halka arzının AI güvenliği/finansmanı belirsizliğini giderememesi ve diğer teknoloji hisselerinden likidite çekmesi (Dan Ives)", "effect": "Nasdaq -%5,3, yıllık kazancını sildi", "cause_event_id": "EVT-20261120-ai-cokusu-duzeltme", "effect_instrument": "NAS100", "effect_date": "2026-11-20", "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html", "publisher": "Yahoo Finance", "tier": 3, "claim_date": "2026-11-20"},
+    {"cause": "Yüksek AI değerlemeleri ve harcamaları; Nvidia'nın güçlü bilançosu ve Anthropic arzının endişeleri gidermemesi", "effect": "Dow ve S&P 500 düzeltmeye girdi, Nasdaq -%5,28", "cause_event_id": "EVT-20261120-ai-cokusu-duzeltme", "effect_instrument": "NAS100", "effect_date": "2026-11-20", "source_url": "https://www.foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory", "publisher": "Fox Business", "tier": 3, "claim_date": "2026-11-20"},
+    {"cause": "Fed'in ek faiz artışı beklentisi ve yatırımcıların hisselerle birlikte emtia pozisyonlarını azaltması (getiriler düşse de)", "effect": "Altın -%2,4, Eylül 2025'ten beri en düşük gün içi seviye", "cause_event_id": "EVT-20261120-fed-cook-waller-sahin", "effect_instrument": "XAUUSD", "effect_date": "2026-11-20", "source_url": "https://www.kitco.com/news/article/2026-11-20/gold-falls-toward-3500-silver-slides-stock-markets-enter-correction", "publisher": "Kitco", "tier": 3, "claim_date": "2026-11-20"},
+    {"cause": "Faiz artışı bahisleri ve zorunlu pozisyon tasfiyeleri", "effect": "Altın vadeli -%3,98; haftalık ~-%9, Mart 2020'den beri en kötü hafta", "cause_event_id": "EVT-20261120-fed-cook-waller-sahin", "effect_instrument": "XAUUSD", "effect_date": "2026-11-20", "source_url": "https://mostlymarkets.substack.com/p/stock-market-today-the-s-and-p-500", "publisher": "Mostly Markets", "tier": 3, "claim_date": "2026-11-21"},
+    {"cause": "VIX sıçramasının tetiklediği marjin çağrısı tasfiyeleri", "effect": "Altın -%4,14", "cause_event_id": "EVT-20261120-ai-cokusu-duzeltme", "effect_instrument": "XAUUSD", "effect_date": "2026-11-20", "source_url": "https://stockmarketwatch.com/digest/2026-11-20", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "claim_date": "2026-11-20"},
+    {"cause": "Hürmüz Boğazı yakınındaki tanker yangını", "effect": "Brent %0,6 yükselişle 92,57 $'dan kapandı (yatay)", "cause_event_id": null, "effect_instrument": "BRENT", "effect_date": "2026-11-20", "source_url": "https://mostlymarkets.substack.com/p/stock-market-today-the-s-and-p-500", "publisher": "Mostly Markets", "tier": 3, "claim_date": "2026-11-21"},
+    {"cause": "Huang'ın Nvidia CEO'luğuna geri dönüşü (Trump'ın baskısıyla)", "effect": "Nvidia %31,5 yükseldi, ~1 trilyon $ değer kazandı ve Wall Street'i yükseltti", "cause_event_id": "EVT-20261123-huang-yeniden-ceo", "effect_instrument": "NAS100", "effect_date": "2026-11-23", "source_url": "https://au.investing.com/news/stock-market-news/huang-returns-as-nvidia-ceo-after-trump-intervention-in-abrupt-board-reversal-4794532", "publisher": "Reuters (Investing.com üzerinden)", "tier": 2, "claim_date": "2026-11-23"},
+    {"cause": "Huang'ın beklenmedik dönüşü Nvidia'yı ve dövülmüş AI hisselerini uçurdu", "effect": "Nasdaq +%6,5, S&P 500 +%4,7; yedi günlük düşüş serisi bitti", "cause_event_id": "EVT-20261123-huang-yeniden-ceo", "effect_instrument": "NAS100", "effect_date": "2026-11-23", "source_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-11232026-nid23112026/", "publisher": "La Nación ('News Services')", "tier": 3, "claim_date": "2026-11-23"},
+    {"cause": "Beklenti altı öncü hizmet PMI'sı uzun vadeli getirileri düşürdü", "effect": "Faize duyarlı teknoloji hisseleri desteklendi", "cause_event_id": "EVT-20261123-flash-pmi", "effect_instrument": "NAS100", "effect_date": "2026-11-23", "source_url": "https://stockmarketwatch.com/digest/2026-11-23", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "claim_date": "2026-11-23"},
+    {"cause": "Trump yönetiminin İran ile diplomatik hamle sinyali ve Körfez ihracatının toparlanması", "effect": "Ham petrol düştü (WTI -%3,62)", "cause_event_id": "EVT-20261123-iran-diplomasi-petrol", "effect_instrument": "BRENT", "effect_date": "2026-11-23", "source_url": "https://stockmarketwatch.com/digest/2026-11-23", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "claim_date": "2026-11-23"},
+    {"cause": "Önceki günkü AI sıçramasının hızla sönmesi; Anthropic'in halka arz fiyatının altına inmesi", "effect": "Nasdaq -%1,5", "cause_event_id": "EVT-20261124-ai-rallisi-sondu", "effect_instrument": "NAS100", "effect_date": "2026-11-24", "source_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-11242026-nid24112026/", "publisher": "La Nación ('News Services')", "tier": 3, "claim_date": "2026-11-24"},
+    {"cause": "Yüksek enflasyon kaygısını tazeleyen rapor ve Trump'ın ticaret savaşını tırmandırma planları; Huang rallisi sonrası AI'da ikinci gün geri çekilme", "effect": "S&P 500 gün içinde %3,2'ye kadar düştü, Nasdaq -%0,6 kapandı", "cause_event_id": "EVT-20261125-gsyh-revizyon-pce", "effect_instrument": "NAS100", "effect_date": "2026-11-25", "source_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-11252026-nid25112026/", "publisher": "La Nación ('News Services')", "tier": 3, "claim_date": "2026-11-25"},
+    {"cause": "2027'ye kadar küresel bellek çipi kıtlığı uyarıları", "effect": "Yarı iletken ve depolama hisseleri yükseldi; Nasdaq +%2,31", "cause_event_id": "EVT-20261127-bellek-cipi-kisaligi-rallisi", "effect_instrument": "NAS100", "effect_date": "2026-11-27", "source_url": "https://stockmarketwatch.com/digest/2026-11-27", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "claim_date": "2026-11-27"},
+    {"cause": "Orta Doğu gerilimleri ve zayıf dolar", "effect": "Altın +%2,91", "cause_event_id": "EVT-20261127-bellek-cipi-kisaligi-rallisi", "effect_instrument": "XAUUSD", "effect_date": "2026-11-27", "source_url": "https://stockmarketwatch.com/digest/2026-11-27", "publisher": "Stock Market Watch (otomatik özet)", "tier": 3, "claim_date": "2026-11-27"}
+  ],
+  "unexplained_days": [
+    {"date": "2026-11-20", "instrument": "XAUUSD", "note": "Neden yalnızca tier-3 kaynaklarda (Fed artış bahisleri, zorunlu tasfiye/marjin çağrısı). Tier-2 teyit yok; Fox Business altının yükseldiğini yazarak çelişti. CNBC (cnbc.com/2026/11/20/gold-federal-reserve-price-dollar-metals.html) ve CNN sayfaları açılamadı."},
+    {"date": "2026-11-20", "instrument": "NAS100", "note": "Piyasa hareketi tutarlı ama nedenler (SEC muhasebe haberi, Broadcom/TPU, Anthropic likiditesi, Cook/Waller) yalnızca tier-3; Reuters/AP orijinal metinleri bulunamadı."},
+    {"date": "2026-11-23", "instrument": "XAUUSD", "note": "+%3,9 yükseliş için hiçbir kaynakta açık neden bulunamadı (yalnızca PMI sonrası düşen getiriler dolaylı aday)."},
+    {"date": "2026-11-23", "instrument": "BRENT", "note": "-%3,5 için yalnızca otomatik tier-3 özet (İran diplomasisi sinyali, Körfez ihracatı). Tier-2 bulunamadı."},
+    {"date": "2026-11-18", "instrument": "XAUUSD", "note": "Bloomberg -%3,2 düşüşü raporladı ama altına özgü neden belirtmedi; aday: şahin FOMC tutanakları ve AI bağlantılı emtia pozisyonlarından çıkış."},
+    {"date": "2026-11-19", "instrument": "XAUUSD", "note": "-%1,5 düşüş için kaynak bulunamadı."},
+    {"date": "2026-11-24", "instrument": "XAUUSD", "note": "-%2,5 düşüş için kaynak bulunamadı; Conference Board tüketici güveni sonucu da bulunamadı."},
+    {"date": "2026-11-25", "instrument": "BRENT", "note": "+%3,5 yükseliş için kaynak bulunamadı."},
+    {"date": "2026-11-27", "instrument": "BRENT", "note": "-%4,0 düşüş için kaynak bulunamadı (yalnızca WTI -%0,72 rakamı)."},
+    {"date": "2026-11-27", "instrument": "XAUUSD", "note": "+%3,8 için yalnızca otomatik tier-3 özet (Orta Doğu gerilimi, zayıf dolar)."},
+    {"date": "2026-11-13", "instrument": "XAUUSD", "note": "ÜFE (Ekim) açıklaması ve altının 13 aylık dipten dönüşü arandı; açılmış kaynak yok (Kitco başlığı sadece arama sonucunda görüldü)."},
+    {"date": "2026-10-01/2026-10-13", "instrument": "NAS100/XAUUSD/BRENT", "note": "Eylül istihdam raporu (muhtemelen 2 Ekim), 6 Ekim Nasdaq rekoru ve Ekim başı hareketler araştırılamadı (bütçe). Ekim günlük fiyat verisi bize iletilmediği için 1,5%/2,5% eşik taraması Ekim için eksik."},
+    {"date": "2026-10-21", "instrument": "NAS100", "note": "Tesla 3. çeyrek bilançosu (Electrek'e göre 21 Ekim) açılmadı; piyasa etkisi bilinmiyor."},
+    {"date": "2026-11-01", "instrument": "BRENT", "note": "OPEC+ toplantısı: Gulf News yalnızca Aralık 2026 hedeflerinin değiştirilmediğini aktardı; toplantı tarihi ve opec.org teyidi yok."}
+  ]
+}

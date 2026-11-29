@@ -130,6 +130,23 @@ def _group_flagged(dates: list[pd.Timestamp], all_dates: pd.DatetimeIndex, gap: 
     return groups
 
 
+def _day_direction(day: pd.Timestamp, shocks: pd.DataFrame, zcols: list[str]) -> int:
+    row = shocks.loc[day, zcols]
+    z = row[row.abs().idxmax()]
+    return 1 if z > 0 else -1
+
+
+def _split_on_direction_change(group: list, shocks: pd.DataFrame, zcols: list[str]) -> list[list]:
+    """Çöküşün hemen ardından gelen toparlanma ayrı bir olaydır: yön değişince epizodu böl."""
+    parts: list[list] = [[group[0]]]
+    for day in group[1:]:
+        if _day_direction(day, shocks, zcols) != _day_direction(parts[-1][-1], shocks, zcols):
+            parts.append([day])
+        else:
+            parts[-1].append(day)
+    return parts
+
+
 def shock_episodes(instrument: str, shocks: pd.DataFrame, gap: int = EPISODE_GAP_DAYS) -> list[Episode]:
     flagged = list(shocks.index[shocks["shock"]])
     if not flagged:
@@ -138,7 +155,10 @@ def shock_episodes(instrument: str, shocks: pd.DataFrame, gap: int = EPISODE_GAP
     last_date = shocks.index[-1]
     pos = {d: i for i, d in enumerate(shocks.index)}
     episodes: list[Episode] = []
+    groups = []
     for group in _group_flagged(flagged, shocks.index, gap):
+        groups += _split_on_direction_change(group, shocks, zcols)
+    for group in groups:
         block = shocks.loc[group, zcols]
         abs_block = block.abs()
         peak_date = abs_block.max(axis=1).idxmax()
