@@ -67,6 +67,7 @@ def _claim_node(g: CausalGraph, recap_id: str, claim: dict, i: int) -> str:
 def build_graph(stories_file: Path | None, events_files: list[Path], episodes: list[dict]) -> CausalGraph:
     g = CausalGraph()
     claims: list[dict] = []
+    links: list[dict] = []
 
     # 1) Hikâyeler ve kilometre taşları
     if stories_file and stories_file.exists():
@@ -90,13 +91,28 @@ def build_graph(stories_file: Path | None, events_files: list[Path], episodes: l
         if not f.exists():
             continue
         data = json.loads(f.read_text(encoding="utf-8"))
+        for st in data.get("new_stories", []):  # Gazeteci'nin günlük dosyasında açılan yeni hikâyeler
+            if st.get("story_id") and st.get("start_date") and st["story_id"] not in g.nodes:
+                g.add_node(Node(st["story_id"], "hikâye", st["start_date"], st.get("title", st["story_id"]),
+                                {"root_cause": st.get("root_cause")}))
         for ev in data.get("events", []):
             if ev["event_id"] not in g.nodes:
                 g.add_node(_event_node(ev))
-            hint = ev.get("story_hint")
+            hint = ev.get("story_id") or ev.get("story_hint")
+            if hint and hint.startswith("NEW:"):
+                hint = "STORY-" + hint[4:]
             if hint in g.nodes and g.nodes[hint].date <= ev["date"]:
                 g.add_edge(Edge(hint, ev["event_id"], STORY_HINT_CONFIDENCE, "hikâye"))
         claims += data.get("causal_claims", [])
+        links += data.get("event_links", [])
+
+    # 2b) Olay → olay bağlantıları: çok halkalı kanallar (savaş → petrol → enflasyon → Fed → altın)
+    for ln in links:
+        a, b = ln.get("from_event_id"), ln.get("to_event_id")
+        if a in g.nodes and b in g.nodes and g.nodes[a].date <= g.nodes[b].date:
+            conf = TIER_CONFIDENCE.get(int(ln.get("tier", 3)), 0.3)
+            g.add_edge(Edge(a, b, conf, "kaynak",
+                            [{"url": ln.get("source_url"), "relation": ln.get("relation"), "why": ln.get("explanation")}]))
 
     # 3) Fiyat hareketleri (şok epizodları)
     moves = [ep for ep in episodes if ep["layer"] == "şok"]

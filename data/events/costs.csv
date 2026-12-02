@@ -1,0 +1,2 @@
+run_at_utc,day,agent,model,input_tokens,output_tokens,web_search_requests,web_fetch_requests,cost_usd
+2026-12-02T20:01:36Z,2026-12-01,Gazeteci,claude-sonnet-5-5,277823,17997,12,10,0.8556

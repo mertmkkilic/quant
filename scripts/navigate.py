@@ -24,7 +24,7 @@ def main() -> int:
     a = p.parse_args()
 
     episodes = json.loads(Path(a.episodes).read_text(encoding="utf-8"))["episodes"]
-    graph = build_graph(EVENTS_DIR / "stories_2026.json", sorted(EVENTS_DIR.glob("events_*.json")), episodes)
+    graph = build_graph(EVENTS_DIR / "stories_2026.json", sorted(EVENTS_DIR.glob("events_*.json")) + sorted((EVENTS_DIR / "daily").glob("*.json")), episodes)
     kinds = {}
     for n in graph.nodes.values():
         kinds[n.kind] = kinds.get(n.kind, 0) + 1

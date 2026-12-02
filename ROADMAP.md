@@ -26,6 +26,8 @@ Son teslim: **31 Mart 2027**
   - [ ] Claude API ile günlük otomatik Gazeteci, Baş Analist, Denetçi (API anahtarı gerekli)
   - [ ] 2 Ocak: Q1 2027 tahmini dondurulur
 - [ ] **Faz 5 · Geçmiş testi** (26 Ocak – 15 Şubat): 2015–2026 çeyreklik test, bant kalibrasyonu (opsiyon oynaklık primi), bulgular
+  - [ ] **İleri seviye ek (Mert'e bu aşamada HATIRLAT):** GARCH oynaklık modeli ve Kalman filtresi, lise modelleriyle aynı geçmiş testinde. Soru: "Üniversite matematiği lise matematiğinden ne kadar daha iyi tahmin ediyor?"
+  - [ ] Eksik lise matematiği: bant kalibrasyonu (kapsama oranı), tahmin karnesi (v0 / v1 / insan), 60 günlük korelasyon, olay pencereleri, sinüs döngüsü, türev ile trend kırılması, Sürpriz Ölçer
 - [ ] **Faz 6 · Arayüz ve rapor** (16 Şubat – 1 Mart): final arayüz, PDF rapor motoru
 - [ ] **Faz 7 · Sağlamlaştırma** (2–15 Mart): GitHub Actions, günlük fiyat arşivi, dokümantasyon, metodoloji belgesi
 - [ ] **Tampon** (16–31 Mart)
