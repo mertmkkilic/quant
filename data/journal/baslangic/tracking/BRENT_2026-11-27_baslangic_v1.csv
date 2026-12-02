@@ -1,0 +1,3 @@
+date,step,forecast,lower1,upper1,lower,upper,actual,dev_pct,z_cum,zone,outside_streak,persistent
+2026-11-30,1,95.5857,92.8638,98.3873,90.2194,101.2711,95.66,0.0778,0.0269,normal,0,False
+2026-12-01,2,95.7313,91.899,99.7235,88.2201,103.8821,94.79,-0.9833,-0.2419,normal,0,False

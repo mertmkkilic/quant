@@ -47,3 +47,11 @@ def test_no_secret_patterns_in_tracked_files():
             if pattern.search(text):
                 leaks.append(f"{path.relative_to(ROOT)} → {pattern.pattern[:20]}…")
     assert not leaks, "Olası gizli anahtar bulundu:\n" + "\n".join(leaks)
+
+
+def test_masked_never_reveals_key():
+    from quant.keys import masked
+
+    key = "sk-" + "ant-api03-" + "x" * 40 + "AB"
+    shown = masked(key)
+    assert shown.startswith("sk-ant-") and shown.endswith("AB") and "x" * 5 not in shown

@@ -14,7 +14,8 @@ boş cevap döndürür; aynı anda 1 yıllık istek çalışabilir. Bu yüzden v
 from __future__ import annotations
 
 import time
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import pandas as pd
@@ -34,6 +35,25 @@ def _cache_path(ticker: str, cache_dir: Path) -> Path:
     return cache_dir / f"{safe}.csv"
 
 
+NEW_YORK = ZoneInfo("America/New_York")
+SESSION_FINAL_HOUR_ET = 17  # 17:00 New York: hisse kapanışı (16:00) ve vadeli uzlaşma fiyatları kesinleşmiş olur
+
+
+def drop_unfinished_session(closes: pd.Series, now: datetime | None = None) -> pd.Series:
+    """Seansı henüz bitmemiş günün satırını atar.
+
+    Yahoo, açık seans sırasında o günün CANLI fiyatını son satır olarak verir.
+    Bu bir kapanış değildir; tahminle karşılaştırılırsa sahte sapma üretir.
+    """
+    if closes.empty:
+        return closes
+    now_et = (now or datetime.now(NEW_YORK)).astimezone(NEW_YORK)
+    last = closes.index[-1]
+    if last.date() >= now_et.date() and now_et.hour < SESSION_FINAL_HOUR_ET:
+        return closes.iloc[:-1]
+    return closes
+
+
 def _clean(history: pd.DataFrame, ticker: str) -> pd.Series:
     closes = history["Close"].dropna()
     index = pd.DatetimeIndex(closes.index)
@@ -49,6 +69,7 @@ def _write_cache(closes: pd.Series, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     old = _read_cache(path)
     if old is not None:  # eski ve yeni veriyi birleştir, yeni olan kazanır
+        old = old[old.index <= closes.index[-1]]  # yeni verinin sonrasındaki eski satırlar bitmemiş seans kalıntısıdır
         closes = pd.concat([old[~old.index.isin(closes.index)], closes]).sort_index()
     closes.rename("close").to_frame().to_csv(path, index_label="date")
 
@@ -79,6 +100,7 @@ def fetch_closes(
     cache_dir: Path = CACHE_DIR,
     retry_waits: tuple[float, ...] = RETRY_WAITS,
     today: date | None = None,
+    now: datetime | None = None,
 ) -> pd.Series:
     """Bir sembolün günlük kapanış fiyatlarını döndürür.
 
@@ -96,7 +118,7 @@ def fetch_closes(
     def done(history: pd.DataFrame, how: str) -> pd.Series:
         if len(tried) > 1:
             print(f"  ({ticker}: {len(tried)}. denemede {how} ile alındı)")
-        closes = _clean(history, ticker)
+        closes = drop_unfinished_session(_clean(history, ticker), now)
         _write_cache(closes, cache_file)
         return closes
 

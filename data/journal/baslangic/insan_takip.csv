@@ -1,0 +1,4 @@
+instrument,date,actual,target,progress_pct,in_range
+BRENT,2026-12-01,94.79,120.0,-2.6,False
+NAS100,2026-12-01,27523.77,30000.0,24.4,False
+XAUUSD,2026-12-01,3627.7,4000.0,-3.3,False

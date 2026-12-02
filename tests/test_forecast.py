@@ -175,3 +175,21 @@ def test_fetch_raises_when_everything_empty_and_no_cache(fake_yahoo, tmp_path):
     with pytest.raises(RuntimeError, match="Denenenler"):
         fetch_closes("BZ=F", period="5y", cache_dir=tmp_path, retry_waits=(), today=TODAY)
     assert fake_yahoo.calls == ["5y", "start", "chunk", "2y", "1y"]
+
+
+@pytest.mark.parametrize(
+    "now_utc, keeps_last",
+    [
+        ("2026-12-02T19:30:00+00:00", False),  # New York 14:30, seans açık → bugünkü satır canlı fiyat
+        ("2026-12-02T22:30:00+00:00", True),  # New York 17:30, seans bitti
+        ("2026-12-03T03:00:00+00:00", True),  # ertesi gün Türkiye sabahı
+    ],
+)
+def test_unfinished_session_is_dropped(now_utc, keeps_last):
+    from datetime import datetime
+
+    from quant.data.prices import drop_unfinished_session
+
+    closes = pd.Series([1.0, 2.0, 3.0], index=pd.to_datetime(["2026-11-30", "2026-12-01", "2026-12-02"]))
+    out = drop_unfinished_session(closes, datetime.fromisoformat(now_utc))
+    assert (out.index[-1] == pd.Timestamp("2026-12-02")) is keeps_last

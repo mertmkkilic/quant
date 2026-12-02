@@ -9,6 +9,7 @@ dependencies = [
     "pandas>=2.2",
     "yfinance>=0.2.50",
     "matplotlib>=3.9",
+    "anthropic>=2.16.0",
 ]
 
 [dependency-groups]
