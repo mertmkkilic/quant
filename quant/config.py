@@ -12,6 +12,10 @@ FORECAST_DIR = DATA_DIR / "forecasts"
 HUMAN_DIR = FORECAST_DIR / "human"
 CHART_DIR = DATA_DIR / "charts"
 CACHE_DIR = DATA_DIR / "cache"
+LABEL_DIR = DATA_DIR / "labels"
+# TÜBİTAK raporuna giren her şekil ve sayı bu iki klasörden gelir
+FIGURE_DIR = DATA_DIR / "report_figures"
+TABLE_DIR = DATA_DIR / "report_tables"
 
 
 @dataclass(frozen=True)

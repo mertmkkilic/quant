@@ -10,6 +10,7 @@ matplotlib.use("Agg")  # ekran açmadan dosyaya çiz
 import matplotlib.dates as mdates
 import matplotlib.pyplot as plt
 import pandas as pd
+from matplotlib.ticker import FuncFormatter
 
 NAVY = "#1F3A5F"
 INK = "#2B2B2B"
@@ -20,7 +21,16 @@ MUTED = "#6B7280"
 SLATE = "#8A94A3"
 BURGUNDY = "#7A2E3A"
 
+AYLAR = ("Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara")
+REPORT_DPI = 300  # rapora girecek şekiller
+
 MODEL_TR = {"linear": "Doğrusal", "exponential": "Üstel", "flat": "Yatay (trend yok)"}
+
+
+def tr_month(x: float, _pos=None) -> str:
+    """Tarih ekseni etiketi, Türkçe ay adıyla (ör. "Ara 2026")."""
+    d = mdates.num2date(x)
+    return f"{AYLAR[d.month - 1]} {d.year}"
 
 
 def _style(ax, unit: str) -> None:
@@ -31,7 +41,7 @@ def _style(ax, unit: str) -> None:
     for side in ("left", "bottom"):
         ax.spines[side].set_color(GRID)
     ax.tick_params(colors=MUTED)
-    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %Y"))
+    ax.xaxis.set_major_formatter(FuncFormatter(tr_month))
 
 
 def _legend_below(ax) -> None:
@@ -95,10 +105,16 @@ def plot_comparison(
     v1: dict | None,
     human: dict | None,
     path: Path,
+    live: bool = False,
+    dpi: int = 150,
 ) -> Path:
-    """Aynı grafikte: gerçekleşen fiyat, v0, v1 (çift bant) ve insan tahmini."""
-    history = closes.dropna().iloc[-252:]
-    fig, ax = plt.subplots(figsize=(11, 5.6), dpi=150)
+    """Aynı grafikte: gerçekleşen fiyat, v0, v1 (çift bant) ve insan tahmini.
+
+    live=True: tahmin gününden sonra gerçekleşen kapanışlar kalın çizilir, son kapanış
+    işaretlenir ve o kısım okunabilsin diye geçmişin yalnızca son 126 günü gösterilir.
+    """
+    history = closes.dropna().iloc[-126 if live else -252:]
+    fig, ax = plt.subplots(figsize=(11, 5.6), dpi=dpi)
 
     if v1:
         fc1 = v1["forecast"]
@@ -128,9 +144,15 @@ def plot_comparison(
                     label=f"{h['author']} · hedef {h['target']:,.0f} (%{int(h['confidence'] * 100)} aralık)")
 
     ref = v1 or v0
+    if live and ref:
+        after = history[history.index >= pd.Timestamp(ref["forecast"]["anchor_date"])]
+        ax.plot(after.index, after.values, color=INK, linewidth=2.6, label="Tahminden sonra gerçekleşen")
+        ax.plot([after.index[-1]], [after.iloc[-1]], "o", color=INK, markersize=6,
+                label=f"Son kapanış {after.iloc[-1]:,.2f} ({after.index[-1]:%d.%m.%Y})")
     if ref:
         ax.axvline(pd.Timestamp(ref["forecast"]["anchor_date"]), color=MUTED, linewidth=0.8, linestyle="--")
-    ax.set_title(f"{name} · 31 Mart 2027 tahminleri: model ve insan", loc="left",
+    suffix = " (canlı ara sonuç)" if live else ""
+    ax.set_title(f"{name} · 31 Mart 2027 tahminleri: model ve insan{suffix}", loc="left",
                  fontsize=12, color=INK, fontweight="bold")
     _style(ax, unit)
     _legend_below(ax)

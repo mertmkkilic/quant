@@ -1,0 +1,53 @@
+# Baş Analist → Yazılım Ajanı iş listesi
+
+Her madde bittiğinde `[x]` yap ve altına bir satır not düş: hangi komut, hangi çıktı dosyası, öne çıkan sayı.
+Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (300 dpi) olarak, tablolar
+`data/report_tables/` altına CSV olarak yazılır. Sayılar elle değil, bu dosyalardan rapora geçer.
+
+## Öncelik 1 (24 Aralık)
+
+- [x] **Tahmin karnesi (canlı ara sonuç).** v0, v1 ve Mert'in tahminleri için bugünkü durum: son kapanış,
+      tahmin edilen yol üzerindeki değer, yüzde sapma, kümülatif z, iç/dış bant içinde mi; Mert için hedefe
+      ilerleme ve %90 aralıkta mı. Komut: `scripts/scorecard.py --label baslangic`.
+      Çıktı: `data/report_tables/tablo_karne_canli.csv` + `data/report_figures/sekil_canli_<ENST>.png`
+      (compare grafiğinin bugüne kadar gerçekleşenle güncellenmiş hali, 3 adet).
+      > **Not (23 Aralık):** `scripts/scorecard.py --label baslangic` → `tablo_karne_canli.csv`, `sekil_canli_{BRENT,NAS100,XAUUSD}.png`.
+      > v0 ve v1 üç enstrümanda da iç bantta (en büyük |z| 0.51, Nasdaq). Mert: Nasdaq hedefe %35.8, Brent −%6.3, Altın −%9.0;
+      > fiyat şu an üç %90 aralığın da dışında (aralık 31 Mart 2027 için, bu henüz "yanlış" demek değil).
+      > **Veri eksiği:** Yahoo, Nasdaq için 22 Aralık satırını vermiyor (QQQ ve VXN'de de yok); Nasdaq satırı 21 Aralık kapanışıdır.
+      > Rapor basılmadan önce komut yeniden çalıştırılmalı.
+- [ ] **Geriye dönük denemeyi yeni kontrat düzeltmesiyle yeniden çalıştır** (replay + navigate) ve
+      `data/labels/replay_2026-08-31.json` ile karşılaştıran otomatik karne tablosu üret:
+      parmak izi doğru mu, navigasyon rota-1 doğru mu, doğru neden ilk 2 rotada mı.
+      Çıktı: `data/report_tables/tablo_parmakizi_navigasyon.csv`. Epizod kimlikleri değişirse eşleştirmeyi tarih+enstrümanla yap.
+- [ ] **Rapor şekilleri (geçmiş testi):** mevcut `data/backtest/*.png` grafiklerini 300 dpi ve numaralı adlarla
+      `data/report_figures/` altına üret; ayrıca çeyrek bazında kalibre ve ham kapsamayı gösteren tablo:
+      `data/report_tables/tablo_backtest_ozet.csv`.
+
+- [ ] **Kalibrasyon duyarlılık analizi.** Ortanca k ile kalibre bant fazla daralıyor: ±1σ kapsama
+      59/64/70 (hedef 68), ±2σ 89/89/97 (hedef 95). İki alternatifi aynı yürüyen testte karşılaştır:
+      (a) yarı yol k = (1 + ortanca)/2, (b) k'yı yalnızca ±2σ kapsamasını %95'e getirecek alt sınırla kırp.
+      Sonucu tabloya yaz, seçimi YAPMA: karar Mert'in. Raporda "aynı veride seçim yapmanın aşırı uyum
+      riski" sınırlılık olarak yazılacak. Çıktı: `data/report_tables/tablo_kalibrasyon_duyarlilik.csv`.
+
+## Öncelik 2 (25 Aralık)
+
+- [ ] **60 günlük kayan korelasyon** (lise: iki değişkenli istatistik, Pearson): Brent–Nasdaq, Brent–Altın,
+      Nasdaq–Altın, 2020–2026, düzeltilmiş getirilerle. `quant/mathlib/stats.py` içine elle `pearson()` + test.
+      Şekil: `sekil_korelasyon.png`. Bulgu: korelasyonun kriz dönemlerinde değişip değişmediği.
+- [ ] **Olay pencereleri (olay merkezli analiz):** `data/events/` arşivindeki yüksek/orta güvenli olaylar için,
+      ilgili enstrümanda olay öncesi (−10…−1 gün), olay günü (0) ve sonrası (+1…+5) günlük şok z'lerinin
+      toplamı. Olay kategorisine göre ortalama (bilanço, merkez bankası, jeopolitik, siyaset, makro veri).
+      Soru: "Piyasa olayı önceden mi fiyatlıyor?" Çıktı: `tablo_olay_pencereleri.csv` + `sekil_olay_pencereleri.png`.
+- [ ] **Kontrat geçişi örnek şekli:** Brent ham ve düzeltilmiş seri, 20 Ekim – 10 Aralık 2026, 2 Kasım ve
+      1 Aralık işaretli; altında ham/ikizden/sıçrama değerleri. `sekil_kontrat_gecisi.png`.
+
+## Öncelik 3 (zaman kalırsa; 26 Aralık sabahı Mert'le karar)
+
+- [ ] **İleri seviye ek: GARCH(1,1)** oynaklık tahmini, aynı yürüyen testte kapsama karşılaştırması
+      (lise modeli vs üniversite modeli). Yalnızca tek tablo + tek şekil.
+- [ ] Gazeteci akıllı mod (|z| ≥ 1.5 ya da takvimde büyük olay → tam tarama; değilse hafif).
+
+## Notlar
+- Her işten sonra: `uv run pytest -q` → commit → push.
+- Bir sonuç beklenmedik görünürse (ör. %682 bant genişliği) durma, nedenini bul, düzelt ve buraya not düş.
