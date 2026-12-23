@@ -63,10 +63,16 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
 
 ## Öncelik 1b (Baş analistten, 23 Aralık akşamı)
 
-- [ ] **Canlı takip ile geriye dönük deneme tutarsızlığı.** Canlı takip (27 Kasım tahminleri) 27 Kasım–22 Aralık arasında **0 şok**
+- [x] **Canlı takip ile geriye dönük deneme tutarsızlığı.** Canlı takip (27 Kasım tahminleri) 27 Kasım–22 Aralık arasında **0 şok**
       diyor; geriye dönük deneme (31 Ağustos) aynı dönemde **3 Nasdaq şoku** buluyor (30 Kasım, 10 ve 17 Aralık). Nedeni büyük olasılıkla
       iki çalışmanın σ kaynağının farklı olması (çapa tarihindeki ima edilen oynaklık). Neden bunu tek tabloyla göster:
       tarih, getiri, σ_canlı, σ_replay, z_canlı, z_replay. Kod değiştirme, sadece açıkla ve not düş. Raporda iki sayı yan yana duracak.
+      > **Not (23 Aralık):** `scripts/shock_compare.py` (yalnızca okur; hesaplama kodu değişmedi) → `tablo_sok_canli_replay.csv`. İki neden var:
+      > 1. **σ farkı (10 ve 17 Aralık):** günlük σ canlıda %2.10 (27 Kasım, VXN 33.3), replay'de %1.27 (31 Ağustos, VXN 20.2). Aynı −%3.25
+      >    canlıda z −1.57, replay'de −2.67; aynı +%4.39 canlıda +2.05, replay'de +3.31.
+      > 2. **Pencere farkı (30 Kasım):** replay'in şoku 5 günlük getiriden (z +2.59) geliyor; o günkü getiri yalnızca +%1.27. Canlı takip
+      >    27 Kasım'da başladığı için o gün 5 günlük z henüz yok. Yani bu gün için tek açıklama σ değil.
+      > Küçük ek fark: replay modeli günde %0.09 artış bekliyor, canlı model yatay.
 - [ ] **Gazeteci: 3 canlı Nasdaq şoku** (30 Kasım, 10 Aralık, 17 Aralık). `scripts/gazeteci.py --date ...` her gün için yaklaşık 0.86 USD,
       toplam ~2.6 USD. **Mert onay vermeden çalıştırma.** Sonra navigasyonu bu üç epizod için yeniden çalıştır.
 - [x] `.gitignore` dosyasına `*.docx` ve `*.pdf` ekle (TÜBİTAK şablonu ve rapor taslakları public repoya girmesin).
