@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 from scipy import stats as sps
 
-from quant.mathlib.stats import log_returns, mean, mean_absolute_error, std
+from quant.mathlib.stats import log_returns, mean, mean_absolute_error, median, std
 from quant.mathlib.trend import fit_exponential, fit_linear
 
 RNG = np.random.default_rng(42)
@@ -59,3 +59,9 @@ def test_exponential_fit_recovers_growth():
 def test_exponential_rejects_non_positive():
     with pytest.raises(ValueError):
         fit_exponential([0, 1, 2], [1.0, 0.0, 2.0])
+
+
+def test_median_matches_numpy_and_resists_outlier():
+    values = RNG.normal(1.0, 0.2, 31).tolist()
+    assert median(values) == pytest.approx(np.median(values))
+    assert median([0.6, 0.9, 1.0, 3.0]) == pytest.approx(0.95)  # tek aşırı değer ortancayı bozmaz

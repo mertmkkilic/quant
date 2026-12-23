@@ -16,6 +16,7 @@ import sys
 import pandas as pd
 
 from quant.config import INSTRUMENTS, REPLAY_DIR
+from quant.data.adjusted import fetch_adjusted
 from quant.data.prices import fetch_closes
 from quant.deviation.chart import plot_deviation
 from quant.deviation.journal import build_journal, record_stem, write_outputs
@@ -38,9 +39,10 @@ def main() -> int:
     print(f"\nGeriye dönük deneme · tahmin günü {anchor:%Y-%m-%d} · ufuk {horizon:%Y-%m-%d}\n")
 
     shock_records, model_records, actual_by_inst, history_by_inst = {}, [], {}, {}
+    shock_actual_by_inst = {}
     for code, inst in INSTRUMENTS.items():
         try:
-            closes = fetch_closes(inst.ticker, period="2y")
+            closes, adjusted, _ = fetch_adjusted(inst.ticker, period="2y", anchor=anchor)
             train = closes[closes.index <= anchor]
             try:
                 vol = fetch_closes(inst.vol_ticker, period="1y")
@@ -59,6 +61,7 @@ def main() -> int:
                 json.dumps(rec, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
             )
         actual_by_inst[code] = closes[closes.index > train.index[-1]]
+        shock_actual_by_inst[code] = adjusted[adjusted.index > train.index[-1]]
         history_by_inst[code] = closes
         shock_records[code] = v1
         model_records += [v0, v1]
@@ -73,7 +76,7 @@ def main() -> int:
         print("Hiçbir enstrüman için veri alınamadı.")
         return 1
 
-    episodes, shocks, tracked = build_journal(shock_records, model_records, actual_by_inst)
+    episodes, shocks, tracked = build_journal(shock_records, model_records, actual_by_inst, shock_actual_by_inst)
     write_outputs(out_dir, episodes, shocks, tracked)
     print_episodes(episodes)
 

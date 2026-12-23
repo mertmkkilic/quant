@@ -20,6 +20,19 @@ def mean(values: Sequence[float]) -> float:
     return total / n
 
 
+def median(values: Sequence[float]) -> float:
+    """Ortanca: sıralanmış değerlerin ortasındaki değer (çift sayıda değer varsa ortadaki ikisinin ortalaması).
+
+    Ortalamadan farkı: tek bir aşırı değer (ör. COVID çeyreği) ortancayı neredeyse hiç etkilemez.
+    """
+    n = len(values)
+    if n == 0:
+        raise ValueError("Boş listenin ortancası alınamaz.")
+    ordered = sorted(values)
+    mid = n // 2
+    return ordered[mid] if n % 2 else (ordered[mid - 1] + ordered[mid]) / 2
+
+
 def std(values: Sequence[float]) -> float:
     """Örneklem standart sapması: s = √( Σ(xi − x̄)² / (n − 1) )
 

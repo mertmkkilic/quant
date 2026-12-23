@@ -41,12 +41,17 @@ def build_journal(
     shock_records: dict[str, dict],
     model_records: list[dict],
     actual_by_inst: dict[str, pd.Series],
+    shock_actual_by_inst: dict[str, pd.Series] | None = None,
 ) -> tuple[list[Episode], dict[str, pd.DataFrame], dict[str, pd.DataFrame]]:
     """
     shock_records: enstrüman → şok katmanında kullanılacak tahmin kaydı (genelde v1)
     model_records: kümülatif katmanda izlenecek tüm model kayıtları (v0, v1, ...)
+    actual_by_inst: piyasada kote edilen fiyatlar (kümülatif katman: tahminler bu fiyat üzerinedir)
+    shock_actual_by_inst: kontrat geçişlerinden arındırılmış fiyatlar (şok katmanı: geçiş günü
+        sıçraması sahte şok üretmesin). Verilmezse actual_by_inst kullanılır.
     """
-    shocks = {code: shock_table(rec, actual_by_inst[code]) for code, rec in shock_records.items()}
+    shock_src = shock_actual_by_inst or actual_by_inst
+    shocks = {code: shock_table(rec, shock_src[code]) for code, rec in shock_records.items()}
     tracked = {record_stem(r): track_model_record(r, actual_by_inst[r["instrument"]]) for r in model_records}
 
     episodes: list[Episode] = []

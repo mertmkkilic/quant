@@ -14,7 +14,7 @@ import sys
 import pandas as pd
 
 from quant.config import FORECAST_DIR, HUMAN_DIR, INSTRUMENTS, JOURNAL_DIR
-from quant.data.prices import fetch_closes
+from quant.data.adjusted import fetch_adjusted
 from quant.deviation.chart import plot_deviation
 from quant.deviation.engine import track_human_record
 from quant.deviation.journal import build_journal, record_stem, write_outputs
@@ -34,13 +34,20 @@ def main() -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
 
     shock_records, model_records, actual_by_inst, history_by_inst = {}, [], {}, {}
+    shock_actual_by_inst = {}
     human_rows = []
     for code, inst in INSTRUMENTS.items():
         records = [_load(f) for f in sorted(FORECAST_DIR.glob(f"{code}_*_{a.label}*.json"))]
         if not records:
             continue
-        closes = fetch_closes(inst.ticker, period="1y")
         anchor = pd.Timestamp(records[0]["forecast"]["anchor_date"])
+        closes, adjusted, res = fetch_adjusted(inst.ticker, period="1y", anchor=anchor)
+        shock_actual_by_inst[code] = adjusted[adjusted.index > anchor]
+        if res is not None:
+            after = res.rolls[res.rolls["date"] > anchor]
+            for _, r in after.iterrows():
+                print(f"  {inst.name}: {r['date']:%Y-%m-%d} kontrat geçişi düzeltildi "
+                      f"(ham %{r['raw_pct']:+.2f} → ikizden %{r['proxy_pct']:+.2f})")
         actual = closes[closes.index > anchor]
         actual_by_inst[code], history_by_inst[code] = actual, closes
         model_records += records
@@ -64,7 +71,7 @@ def main() -> int:
         print("Tahmin gününden bu yana yeni kapanış yok. İlk işlem gününden sonra tekrar çalıştır.")
         return 0
 
-    episodes, shocks, tracked = build_journal(shock_records, model_records, actual_by_inst)
+    episodes, shocks, tracked = build_journal(shock_records, model_records, actual_by_inst, shock_actual_by_inst)
     write_outputs(out_dir, episodes, shocks, tracked)
     print_episodes(episodes)
 

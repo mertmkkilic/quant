@@ -1,0 +1,4 @@
+instrument,quarters,coverage_1s,coverage_2s,coverage_1s_cal,coverage_2s_cal,k_mean,width_1s_pct,width_1s_cal_pct,mae_v1_pct,mae_v0_pct,mae_flat_pct,annual_sigma_implied_pct,annual_sigma_realized_pct
+BRENT,28,66.874,94.938,58.825,88.855,0.935,68.006,41.449,23.243,24.034,21.071,45.951,39.215
+NAS100,28,73.126,95.618,63.686,89.006,1.010,29.124,21.145,9.543,9.485,10.083,24.911,23.777
+XAUUSD,28,77.876,98.917,69.753,97.209,0.994,21.488,18.331,6.933,6.952,7.632,19.094,18.461
