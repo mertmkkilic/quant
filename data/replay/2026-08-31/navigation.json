@@ -58,37 +58,20 @@
     "verdict": "Güçlü açıklama"
   },
   {
-    "target": "BRENT-SOK-20261102",
-    "noise_probability": 4.1315013825093576e-05,
+    "target": "BRENT-SOK-20261104",
+    "noise_probability": 0.001374275875831697,
     "routes": [
       {
-        "confidence": 0.49,
+        "confidence": 0.564,
         "root_cause": "ABD-İsrail'in İran ile savaşı ve Hürmüz Boğazı arz şoku",
         "channel": [],
-        "trigger": "Katar arabuluculuğunda barış umudu: Brent haftada -%16",
-        "trigger_date": "2026-11-02",
+        "trigger": "Brent %9 düştü: Trump 'yakın vadede İran'a saldırı planı yok' dedi",
+        "trigger_date": "2026-11-04",
         "lead_days": 0,
         "nodes": [
           "STORY-iran-war",
-          "EVT-20261102-katar-arabuluculugu",
-          "BRENT-SOK-20261102"
-        ],
-        "bases": [
-          "hikâye",
-          "piyasa"
-        ]
-      },
-      {
-        "confidence": 0.3696,
-        "root_cause": "ABD-İsrail'in İran ile savaşı ve Hürmüz Boğazı arz şoku",
-        "channel": [],
-        "trigger": "İran–Katar arabuluculuğu barış umudu yarattı; Brent %8 düştü",
-        "trigger_date": "2026-11-02",
-        "lead_days": 0,
-        "nodes": [
-          "STORY-iran-war",
-          "EVT-20261102-katar-arabuluculuk-petrol-cokusu",
-          "BRENT-SOK-20261102"
+          "EVT-20261104-petrol-iran-savas-sonu-beklentisi",
+          "BRENT-SOK-20261104"
         ],
         "bases": [
           "hikâye",
@@ -96,16 +79,33 @@
         ]
       },
       {
-        "confidence": 0.13,
+        "confidence": 0.1436,
         "root_cause": "ABD-İsrail'in İran ile savaşı ve Hürmüz Boğazı arz şoku",
         "channel": [],
-        "trigger": "Ekim: gemi saldırılarında rekor ay, Brent 117 doları gördü",
-        "trigger_date": "2026-10-30",
-        "lead_days": 3,
+        "trigger": "Katar arabuluculuğunda barış umudu: Brent haftada -%16",
+        "trigger_date": "2026-11-02",
+        "lead_days": 2,
         "nodes": [
           "STORY-iran-war",
-          "EVT-20261030-brent-117",
-          "BRENT-SOK-20261102"
+          "EVT-20261102-katar-arabuluculugu",
+          "BRENT-SOK-20261104"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      },
+      {
+        "confidence": 0.1231,
+        "root_cause": "ABD-İsrail'in İran ile savaşı ve Hürmüz Boğazı arz şoku",
+        "channel": [],
+        "trigger": "İran–Katar arabuluculuğu barış umudu yarattı; Brent %8 düştü",
+        "trigger_date": "2026-11-02",
+        "lead_days": 2,
+        "nodes": [
+          "STORY-iran-war",
+          "EVT-20261102-katar-arabuluculuk-petrol-cokusu",
+          "BRENT-SOK-20261104"
         ],
         "bases": [
           "hikâye",
@@ -113,7 +113,7 @@
         ]
       }
     ],
-    "verdict": "Orta güvenli açıklama"
+    "verdict": "Güçlü açıklama"
   },
   {
     "target": "NAS100-SOK-20261105",
@@ -398,5 +398,175 @@
       }
     ],
     "verdict": "Güçlü açıklama"
+  },
+  {
+    "target": "NAS100-SOK-20261130",
+    "noise_probability": 0.009597593194252374,
+    "routes": [
+      {
+        "confidence": 0.0914,
+        "root_cause": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+        "channel": [],
+        "trigger": "3. çeyrek GSYH %4,3'e revize edildi; Ekim PCE yüksek enflasyon endişesini canlandırdı",
+        "trigger_date": "2026-11-25",
+        "lead_days": 5,
+        "nodes": [
+          "STORY-fed-tightening-2026",
+          "EVT-20261125-gsyh-revizyon-pce",
+          "NAS100-SOK-20261130"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      },
+      {
+        "confidence": 0.075,
+        "root_cause": "Nvidia liderlik krizi: Jensen Huang'ın istifası ve geri dönüşü",
+        "channel": [],
+        "trigger": "Nvidia Jensen Huang'ı yeniden CEO yaptı; hisse %31,5 yükseldi",
+        "trigger_date": "2026-11-23",
+        "lead_days": 7,
+        "nodes": [
+          "STORY-nvidia-leadership",
+          "EVT-20261123-huang-yeniden-ceo",
+          "NAS100-SOK-20261130"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      },
+      {
+        "confidence": 0.075,
+        "root_cause": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+        "channel": [],
+        "trigger": "S&P Global öncü hizmet PMI beklentinin altında (54,7)",
+        "trigger_date": "2026-11-23",
+        "lead_days": 7,
+        "nodes": [
+          "STORY-fed-tightening-2026",
+          "EVT-20261123-flash-pmi",
+          "NAS100-SOK-20261130"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      }
+    ],
+    "verdict": "Zayıf açıklama"
+  },
+  {
+    "target": "NAS100-SOK-20261210",
+    "noise_probability": 0.00758512469537098,
+    "routes": [
+      {
+        "confidence": 0.1025,
+        "root_cause": "Warren Buffett 96 yaşında hayatını kaybetti (seans sonuna doğru duyuruldu)",
+        "channel": [],
+        "trigger": "Warren Buffett 96 yaşında hayatını kaybetti (seans sonuna doğru duyuruldu)",
+        "trigger_date": "2026-12-01",
+        "lead_days": 9,
+        "nodes": [
+          "EVT-20261201-buffett-vefat",
+          "NAS100-SOK-20261210"
+        ],
+        "bases": [
+          "zaman"
+        ]
+      },
+      {
+        "confidence": 0.0615,
+        "root_cause": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+        "channel": [],
+        "trigger": "Kasım ISM imalat PMI: 55,4 (beklenti 55,0); ödenen fiyatlar endeksi 70,2'ye geriledi",
+        "trigger_date": "2026-12-01",
+        "lead_days": 9,
+        "nodes": [
+          "STORY-fed-tightening-2026",
+          "EVT-20261201-ism-imalat-kasim",
+          "NAS100-SOK-20261210"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      },
+      {
+        "confidence": 0.0615,
+        "root_cause": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+        "channel": [],
+        "trigger": "Ekim JOLTS: açık iş sayısı 7,7 milyon, beklentinin üzerinde",
+        "trigger_date": "2026-12-01",
+        "lead_days": 9,
+        "nodes": [
+          "STORY-fed-tightening-2026",
+          "EVT-20261201-jolts-ekim",
+          "NAS100-SOK-20261210"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      }
+    ],
+    "verdict": "Zayıf açıklama"
+  },
+  {
+    "target": "NAS100-SOK-20261217",
+    "noise_probability": 0.0009329597122150984,
+    "routes": [
+      {
+        "confidence": 0.0513,
+        "root_cause": "Warren Buffett 96 yaşında hayatını kaybetti (seans sonuna doğru duyuruldu)",
+        "channel": [],
+        "trigger": "Warren Buffett 96 yaşında hayatını kaybetti (seans sonuna doğru duyuruldu)",
+        "trigger_date": "2026-12-01",
+        "lead_days": 16,
+        "nodes": [
+          "EVT-20261201-buffett-vefat",
+          "NAS100-SOK-20261217"
+        ],
+        "bases": [
+          "zaman"
+        ]
+      },
+      {
+        "confidence": 0.0308,
+        "root_cause": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+        "channel": [],
+        "trigger": "Kasım ISM imalat PMI: 55,4 (beklenti 55,0); ödenen fiyatlar endeksi 70,2'ye geriledi",
+        "trigger_date": "2026-12-01",
+        "lead_days": 16,
+        "nodes": [
+          "STORY-fed-tightening-2026",
+          "EVT-20261201-ism-imalat-kasim",
+          "NAS100-SOK-20261217"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      },
+      {
+        "confidence": 0.0308,
+        "root_cause": "Fed'in 2026'da indirim beklentisinden faiz artırımına dönüşü",
+        "channel": [],
+        "trigger": "Ekim JOLTS: açık iş sayısı 7,7 milyon, beklentinin üzerinde",
+        "trigger_date": "2026-12-01",
+        "lead_days": 16,
+        "nodes": [
+          "STORY-fed-tightening-2026",
+          "EVT-20261201-jolts-ekim",
+          "NAS100-SOK-20261217"
+        ],
+        "bases": [
+          "hikâye",
+          "zaman"
+        ]
+      }
+    ],
+    "verdict": "Zayıf açıklama"
   }
 ]

@@ -1,0 +1,13 @@
+{
+  "description": "Navigasyon karnesi için her vakanın kabul edilen kök hikâyeleri. Yeni bir yorum değildir: Denetçi'nin data/events/audit_replay_2026-08-31.json içindeki kararının ve düzeltilmiş açıklamasının hikâye kimliğine çevrilmiş halidir.",
+  "derived_by": "Yazılım ajanı (23 Aralık 2026); Mert'in onayı bekleniyor",
+  "roots": [
+    {"instrument": "NAS100", "date": "2026-10-30", "accepted": ["STORY-ai-capex-cycle"], "basis": "Denetçi rota 1: ONAY"},
+    {"instrument": "BRENT", "date": "2026-11-02", "accepted": ["STORY-iran-war"], "basis": "Denetçi rota 1: 'Yön ve neden doğru'; ŞÜPHELİ kararı yalnızca büyüklük (kontrat geçişi) ve kaynak eşleşmesi yüzünden"},
+    {"instrument": "NAS100", "date": "2026-11-05", "accepted": ["STORY-us-midterms-2026"], "basis": "Denetçi rota 1: ONAY"},
+    {"instrument": "NAS100", "date": "2026-11-09", "accepted": ["STORY-us-midterms-2026", "STORY-iran-war"], "basis": "Denetçi: kök STORY-us-midterms-2026 (geri dönüş) olmalı, petrol kanalı için STORY-iran-war"},
+    {"instrument": "NAS100", "date": "2026-11-20", "accepted": ["STORY-ai-capex-cycle"], "basis": "Denetçi: 'Kök: STORY-ai-capex-cycle. Nvidia krizi ikincil kanal.'"},
+    {"instrument": "XAUUSD", "date": "2026-11-20", "accepted": ["STORY-ai-capex-cycle"], "basis": "Denetçi: 'Kök: AI çöküşü kaynaklı tasfiye (route #2'nin kanalı)'"},
+    {"instrument": "NAS100", "date": "2026-11-23", "accepted": ["STORY-nvidia-leadership"], "basis": "Denetçi rota 1: ONAY"}
+  ]
+}

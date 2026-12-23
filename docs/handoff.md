@@ -16,10 +16,20 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
       > fiyat şu an üç %90 aralığın da dışında (aralık 31 Mart 2027 için, bu henüz "yanlış" demek değil).
       > **Veri eksiği:** Yahoo, Nasdaq için 22 Aralık satırını vermiyor (QQQ ve VXN'de de yok); Nasdaq satırı 21 Aralık kapanışıdır.
       > Rapor basılmadan önce komut yeniden çalıştırılmalı.
-- [ ] **Geriye dönük denemeyi yeni kontrat düzeltmesiyle yeniden çalıştır** (replay + navigate) ve
+- [x] **Geriye dönük denemeyi yeni kontrat düzeltmesiyle yeniden çalıştır** (replay + navigate) ve
       `data/labels/replay_2026-08-31.json` ile karşılaştıran otomatik karne tablosu üret:
       parmak izi doğru mu, navigasyon rota-1 doğru mu, doğru neden ilk 2 rotada mı.
       Çıktı: `data/report_tables/tablo_parmakizi_navigasyon.csv`. Epizod kimlikleri değişirse eşleştirmeyi tarih+enstrümanla yap.
+      > **Not (23 Aralık):** `replay.py` + `navigate.py` yeniden çalıştı; yeni betik `scripts/replay_scorecard.py --anchor 2026-08-31`
+      > → `tablo_parmakizi_navigasyon.csv` (vaka vaka) ve `tablo_parmakizi_navigasyon_ozet.csv`.
+      > Parmak izi **0/7**, rota-1 kökü doğru **4/7**, doğru kök ilk 2 rotada **6/7**.
+      > - **2 Kasım Brent artık şok değil** (düzeltilmiş −%6.57, z −2.40; eşik 2.5). Yerine 4 Kasım (−%8.67, z −3.20) çıktı. Etiket bu
+      >   epizoda "yakın tarih" diye eşlendi; kök neden (İran) aynı ama tetikleyici farklı (Trump röportajı) ve Denetçi bu rotayı incelemedi.
+      >   Bu vaka sayılmazsa: 0/6, 3/6, 5/6.
+      > - Etiket dosyasındaki elle sayım "ilk iki rotada 5/7" diyor, otomatik kural 6/7 buluyor. Kural: rotanın kök hikâyesi, Denetçi'nin
+      >   düzeltilmiş açıklamasındaki hikâye mi (`data/labels/navigasyon_kokleri_2026-08-31.json`). **Mert bu dosyayı onaylamalı.**
+      > - Aralık'ta 3 yeni Nasdaq şoku var (30 Kasım, 10 ve 17 Aralık), **etiketsiz** ve orana katılmadı. Navigasyon güveni ≤ 0.10, çünkü
+      >   olay arşivinde 1 Aralık'tan sonrası yok.
 - [ ] **Rapor şekilleri (geçmiş testi):** mevcut `data/backtest/*.png` grafiklerini 300 dpi ve numaralı adlarla
       `data/report_figures/` altına üret; ayrıca çeyrek bazında kalibre ve ham kapsamayı gösteren tablo:
       `data/report_tables/tablo_backtest_ozet.csv`.
