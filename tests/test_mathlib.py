@@ -75,3 +75,16 @@ def test_median_matches_numpy_and_resists_outlier():
     values = RNG.normal(1.0, 0.2, 31).tolist()
     assert median(values) == pytest.approx(np.median(values))
     assert median([0.6, 0.9, 1.0, 3.0]) == pytest.approx(0.95)  # tek aşırı değer ortancayı bozmaz
+
+
+def test_pearson_matches_numpy_and_limits():
+    from quant.mathlib.stats import pearson
+
+    rng = np.random.default_rng(9)
+    x = rng.normal(size=60)
+    y = 0.4 * x + rng.normal(size=60)
+    assert pearson(list(x), list(y)) == pytest.approx(np.corrcoef(x, y)[0, 1])
+    assert pearson([1, 2, 3], [2, 4, 6]) == pytest.approx(1)
+    assert pearson([1, 2, 3], [6, 4, 2]) == pytest.approx(-1)
+    with pytest.raises(ValueError):
+        pearson([1, 1, 1], [1, 2, 3])

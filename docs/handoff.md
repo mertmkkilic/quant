@@ -82,9 +82,17 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
 
 ## Öncelik 2 (25 Aralık)
 
-- [ ] **60 günlük kayan korelasyon** (lise: iki değişkenli istatistik, Pearson): Brent–Nasdaq, Brent–Altın,
+- [x] **60 günlük kayan korelasyon** (lise: iki değişkenli istatistik, Pearson): Brent–Nasdaq, Brent–Altın,
       Nasdaq–Altın, 2020–2026, düzeltilmiş getirilerle. `quant/mathlib/stats.py` içine elle `pearson()` + test.
       Şekil: `sekil_korelasyon.png`. Bulgu: korelasyonun kriz dönemlerinde değişip değişmediği.
+      > **Not (23 Aralık):** `scripts/correlation.py` (`--onbellek` ile hızlı) → `sekil_korelasyon.png`, `tablo_korelasyon.csv`,
+      > `tablo_korelasyon_gunluk.csv`. **Evet, krizlerde değişiyor, ama yönü krizin türüne bağlı** (kriz dışı → kriz, r):
+      > - COVID: Brent–Nasdaq 0.07 → 0.42 (talep çöküşü, birlikte düşüş).
+      > - Rusya–Ukrayna: Brent–Altın 0.04 → 0.51; Nasdaq–Altın 0.15 → −0.21.
+      > - İran savaşı: Brent–Nasdaq → −0.29, Brent–Altın → −0.31, Nasdaq–Altın → 0.39. Petrol diğer ikisinden ayrışıyor.
+      > - 9 karşılaştırmanın 6'sı 2 standart hatayı aşıyor. **Sınırlılıklar:** korelasyon kriz dışında da çok oynuyor (2025'te Brent–Nasdaq +0.64,
+      >   Nasdaq–Altın −0.58), yani her değişim kriz demek değil; dönem bitişlerini (30 Haziran) ben seçtim, İran savaşının etkisi sonrasında da
+      >   sürüyor; kapanış saatleri farklı olduğu için r'ler sıfıra doğru küçülebilir.
 - [ ] **Olay pencereleri (olay merkezli analiz):** `data/events/` arşivindeki yüksek/orta güvenli olaylar için,
       ilgili enstrümanda olay öncesi (−10…−1 gün), olay günü (0) ve sonrası (+1…+5) günlük şok z'lerinin
       toplamı. Olay kategorisine göre ortalama (bilanço, merkez bankası, jeopolitik, siyaset, makro veri).

@@ -114,3 +114,26 @@ def log_returns(prices: Sequence[float]) -> list[float]:
             raise ValueError("Fiyatlar pozitif olmalı.")
         out.append(math.log(prices[i] / prices[i - 1]))
     return out
+
+
+def pearson(xs: Sequence[float], ys: Sequence[float]) -> float:
+    """Pearson korelasyon katsayısı: iki değişken birlikte mi hareket ediyor?
+
+        r = Σ(xi − x̄)(yi − ȳ) / √( Σ(xi − x̄)² · Σ(yi − ȳ)² )
+
+    r = +1: tam aynı yönde, r = −1: tam ters yönde, r = 0: doğrusal ilişki yok.
+    Lise karşılığı: iki değişkenli veri, saçılım grafiği ve doğrusal ilişkinin gücü.
+    """
+    if len(xs) != len(ys):
+        raise ValueError("İki liste aynı uzunlukta olmalı.")
+    if len(xs) < 2:
+        raise ValueError("Korelasyon için en az 2 çift gerekir.")
+    mx, my = mean(xs), mean(ys)
+    sxy = sxx = syy = 0.0
+    for x, y in zip(xs, ys):
+        sxy += (x - mx) * (y - my)
+        sxx += (x - mx) ** 2
+        syy += (y - my) ** 2
+    if sxx == 0 or syy == 0:
+        raise ValueError("Hiç değişmeyen bir değişkenle korelasyon tanımsızdır.")
+    return sxy / math.sqrt(sxx * syy)
