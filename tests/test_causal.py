@@ -160,3 +160,13 @@ def test_market_recap_events_cannot_explain_themselves(tmp_path):
     roots = [r["root_cause"] for r in g.explain("M", z=-4.6)["routes"]]
     assert roots == ["SEC soruşturması"]
     assert g.explain("M")["routes"][0]["confidence"] == pytest.approx(0.40 * 0.9)
+
+
+def test_no_effect_text_is_not_market_evidence():
+    from quant.causal.build import _reports_move
+
+    for text in ("İlgisiz.", "Haberde yok", "Etkisi yok", "Etki bildirilmedi (haber seans sonuna doğru geldi)",
+                 "Veriye özgü hareket bildirilmedi; faiz yükselişi altına baskı yaptı", "", None):
+        assert not _reports_move(text), text
+    for text in ("-%3,25 (kapanış)", "+%3,33, 3.632,30; neden belirtilmedi", "Sert düştü.", "AVGO genel satışa karşı yükseldi."):
+        assert _reports_move(text), text

@@ -75,6 +75,15 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
       > Küçük ek fark: replay modeli günde %0.09 artış bekliyor, canlı model yatay.
 - [ ] **Gazeteci: 3 canlı Nasdaq şoku** (30 Kasım, 10 Aralık, 17 Aralık). `scripts/gazeteci.py --date ...` her gün için yaklaşık 0.86 USD,
       toplam ~2.6 USD. **Mert onay vermeden çalıştırma.** Sonra navigasyonu bu üç epizod için yeniden çalıştır.
+      > **Not (23 Aralık), YARIM:** 30 Kasım ve 10 Aralık tamam; **17 Aralık çalışmadı, Anthropic API kredisi bitti.** Kredi yüklenince:
+      > `gazeteci.py --date 2026-12-17` → `navigate.py` → `replay_scorecard.py` → `event_windows.py`.
+      > - **Maliyet tahminin iki katı:** 1.94 + 1.85 = 3.79 USD (gün başı 0.86 bekleniyordu; girdi 278 bin yerine ~790 bin token). Deftere göre
+      >   bu ay 4.64 / 15 USD; yarıda kalan çağrının olası ücreti defterde yok.
+      > - 10 Aralık (−%3.25): rota 1 Kasım TÜFE'si (0.55), rota 2 AI capex / Nscale (0.37).
+      > - 30 Kasım: rota 1 siber güvenlik rallisi (0.62), ama yalnızca kademe 3 kaynaklara dayanıyor. Bu şok 5 günlük (+%8.1) ve büyük kısmı
+      >   23 Kasım'ın +%6.9'u (Huang'ın dönüşü); tek günün haberi onu açıklayamaz. "Güçlü açıklama" etiketi bu vakada ihtiyatla okunmalı.
+      > - **Hata düzeltildi (`quant/causal/build.py`):** "İlgisiz.", "Haberde yok" gibi metinler hareket kanıtı sayılıyordu (OPEC+ → Nasdaq 0.51).
+      >   Etiketli 7 vakanın sonucu değişmedi: 0/7, 4/7, 6/7. Üç yeni şok hâlâ etiketsiz.
 - [x] `.gitignore` dosyasına `*.docx` ve `*.pdf` ekle (TÜBİTAK şablonu ve rapor taslakları public repoya girmesin).
       > **Not (23 Aralık):** eklendi.
 - [x] CLAUDE.md "Mevcut durum" bölümündeki eski "%30–40 daralma" ifadesini senin düzelttiğin aynı-24-çeyrek sayılarıyla değiştir.

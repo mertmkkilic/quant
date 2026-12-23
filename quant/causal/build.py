@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import date
 from pathlib import Path
 
@@ -28,6 +29,20 @@ def _days(a: str, b: str) -> int:
 
 def _tiers(sources: list[dict]) -> list[int]:
     return [int(s.get("tier", 3)) for s in sources if s.get("url")]
+
+
+_NO_MOVE = re.compile(r"\b(yok|ilgisiz|bildirilmedi|aktarılmadı|belirtilmedi)$", re.IGNORECASE)
+
+
+def _reports_move(text: str | None) -> bool:
+    """Metin gerçekten bir hareket mi anlatıyor? "İlgisiz.", "Haberde yok", "Etki bildirilmedi (…)" hareket DEĞİLDİR.
+
+    Yalnızca ilk cümlecik okunur ve rakam içermiyorsa bakılır: "+%3,33; neden belirtilmedi" bir hareket bildirir.
+    """
+    if not text or not text.strip():
+        return False
+    first = re.split(r"[;.(]", text.strip().replace("İ", "i"), maxsplit=1)[0].strip()
+    return bool(re.search(r"\d", first)) or not _NO_MOVE.search(first)
 
 
 def _event_node(ev: dict) -> Node:
@@ -146,12 +161,14 @@ def build_graph(stories_file: Path | None, events_files: list[Path], episodes: l
                 continue
             gap = _days(node.date, ep["peak_date"])
             reported = (node.meta.get("moves") or {}).get(code)
-            if reported and ep["start"] <= node.date <= ep["end"]:
+            if not _reports_move(reported):
+                continue
+            if ep["start"] <= node.date <= ep["end"]:
                 conf = combine_sources(_tiers(node.meta.get("sources", []))) * SAME_DAY_MARKET_FACTOR
                 conf = min(conf, EVENT_CONFIDENCE.get(node.meta.get("confidence"), 0.4))
                 g.add_edge(Edge(node.node_id, ep["episode_id"], max(conf, 0.05), "piyasa",
                                 [{"reported_move": reported}]))
-            elif reported:
+            else:
                 conf = proximity_confidence(gap)
                 if conf >= MIN_EDGE_CONFIDENCE:
                     g.add_edge(Edge(node.node_id, ep["episode_id"], conf, "zaman"))

@@ -1,0 +1,426 @@
+{
+  "date": "2026-11-30",
+  "events": [
+    {
+      "event_id": "EVT-20261130-brent-ocak-vade-bitisi",
+      "date": "2026-11-30",
+      "time_et": "14:30",
+      "title": "Brent ocak vadelisi bitiş gününde +%0,23 kapattı; şubat kontratı -%0,44; Kasım'da aylık yaklaşık %19 düşüş",
+      "summary": "Reuters'a göre ocak Brent vadelisi, vade sonu günü 22 sent (%0,23) artıp 95,66 $'dan kapandı. Daha aktif olan şubat kontratı yaklaşık 40 sent düşüşle 90,44 $'dan kapandı. WTI 82,40 $ (-%0,82) oldu. Orta Doğu üreticilerinin Hürmüz'deki tanker saldırılarına rağmen ihracatı sürdürmesi fiyatları aşağı çekti. Brent Kasım'da yaklaşık %19 düştü ve Haziran'dan beri ilk aylık kaybını verdi. BZ=F serisindeki +%0,23, ocak kontratının bitiş günü kapanışını yansıtıyor; fiyat bu gün itibarıyla bu seride düz görünüyor.",
+      "planned": false,
+      "category": "piyasa",
+      "story_id": "STORY-iran-war",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "Ocak vadeli +%0,23 (95,66 $); şubat kontratı -~40 sent (90,44 $); WTI -%0,82 (82,40 $); Kasım'da ~-%19",
+        "NAS100": "Haberde yok",
+        "XAUUSD": "Haberde yok"
+      },
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
+          "publisher": "Reuters (Yahoo Finance)",
+          "tier": 2,
+          "published": "2026-11-30"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261130-hurmuz-husi-saldirilari",
+      "date": "2026-11-30",
+      "time_et": null,
+      "title": "Hürmüz'de gemi saldırıları sürüyor; Husi-Suudi çatışması tırmandı; ABD ablukası devam ediyor",
+      "summary": "İran, Hürmüz'den geçen gemilere saldırılarını yoğunlaştırdı ve yasaklı gemi listesini römorkörleri de kapsayacak biçimde genişletti. ABD ise İran limanlarından yükleme yapan gemilere uyguladığı ablukayı sürdürdü. Hafta sonu Husiler Suudi Arabistan'ın Cidde limanı ile Doğu Eyaleti'ndeki iki gaz tesisini vurduklarını açıkladı. Aegis Hedging analistleri, çatışmanın Suudi Doğu-Batı boru hattına yönelik saldırı riskini artırdığını belirtti. Aynı gün Hürmüz geçişleri arttı, ancak olay sayısı 4'ten 7'ye çıktı. Körfez ham petrol ihracatı haftalık bazda yükseldi ama zayıf kaldı.",
+      "planned": false,
+      "category": "jeopolitik",
+      "story_id": "STORY-iran-war",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "Seans içinde Brent +1 $ üzerine çıktı ve bir ara +2 $ görüldü (Cornerstone Futures, tier 3); Reuters'a göre vade sonu gününde ocak vadeli +%0,23, şubat -%0,44 kapandı",
+        "NAS100": "Haberde yok",
+        "XAUUSD": "Haberde yok"
+      },
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
+          "publisher": "Reuters (Yahoo Finance)",
+          "tier": 2,
+          "published": "2026-11-30"
+        },
+        {
+          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-up-over-1-as-iran-bans-26-hormuz-service-vessels-and-claims-two-more-mine",
+          "publisher": "Cornerstone Futures",
+          "tier": 3,
+          "published": "2026-11-30"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261130-opec-erteleme-irak",
+      "date": "2026-11-30",
+      "time_et": null,
+      "title": "OPEC+ kapasite kararını Haziran 2027'ye erteledi; Irak üyeliği askıya almayı değerlendiriyor",
+      "summary": "OPEC+ pazar günkü çevrimiçi toplantıda üretim kapasitesi ölçütlerine ilişkin kararı 6 Haziran 2027'ye erteledi. Gerekçe olarak İran ve Ukrayna savaşlarının yol açtığı piyasa belirsizliğini gösterdi. Reuters'a göre Irak, kapasite değerlendirmesini bloke ettikten sonra Suudi Arabistan ile çatışınca üyeliği askıya almayı ya da gruptan çıkmayı düşünüyor. Irak aynı gün ayrıca böyle bir niyeti olmadığını açıkladı. Suudi Enerji Bakanı grubun dağılmadığını söyledi. Brent'te belirgin bir tepki görülmedi.",
+      "planned": false,
+      "category": "emtia_arz",
+      "story_id": "NEW:opec-irak-catlagi-2026",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "Doğrudan fiyat tepkisi aktarılmadı; gün sonunda ocak vadeli +%0,23, şubat -%0,44",
+        "NAS100": "Haberde yok",
+        "XAUUSD": "Haberde yok"
+      },
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/11/30/iraq-reportedly-considers-suspending-opec-membership-amid-capacity-clash.html",
+          "publisher": "CNBC (Reuters)",
+          "tier": 2,
+          "published": "2026-11-30"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
+          "publisher": "Reuters (Yahoo Finance)",
+          "tier": 2,
+          "published": "2026-11-30"
+        },
+        {
+          "url": "https://www.channel8.com/english/news/4b03fcf2-b185-450a-b517-96a88427a47f",
+          "publisher": "Channel 8",
+          "tier": 3,
+          "published": "2026-11-30"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261130-chicago-pmi-kasim",
+      "date": "2026-11-30",
+      "time_et": "09:45",
+      "title": "Kasım Chicago PMI beklentiyi aştı: 57,4 (beklenti 54,2)",
+      "summary": "Chicago PMI Kasım'da 2,1 puan artarak 57,4'e çıktı. Endeks üst üste üçüncü ayda genişleme bölgesinde kaldı. Seeking Alpha'nın başlığı, artışı kısmen güçlü sipariş birikimine bağlıyor. Planlı veriydi. Aynı gün beklenen Dallas Fed imalat endeksinin sonucuna ulaşılamadı.",
+      "planned": true,
+      "category": "makro_veri",
+      "story_id": "STORY-fed-tightening-2026",
+      "consensus_vs_actual": "Beklenti 54,2; gerçekleşen 57,4 (önceki 55,3)",
+      "market_moves_reported": {
+        "BRENT": "Haberde yok",
+        "NAS100": "Bu veriye özel bir tepki aktarılmadı",
+        "XAUUSD": "Bu veriye özel bir tepki aktarılmadı"
+      },
+      "sources": [
+        {
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/11/30/chicago-pmi-november-2026",
+          "publisher": "Advisor Perspectives",
+          "tier": 3,
+          "published": "2026-11-30"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4677346-chicago-pmi-unexpectedly-jumps-in-november",
+          "publisher": "Seeking Alpha",
+          "tier": 3,
+          "published": "2026-11-30"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261130-anthropic-amodei-denemesi",
+      "date": "2026-11-30",
+      "time_et": null,
+      "title": "Amodei'den yapay zekâ mevzuatı için beş ilkelik makale; Anthropic hissesi ~%16 sıçrayıp 100 $'ın üzerine çıktı",
+      "summary": "Anthropic CEO'su Dario Amodei, Ocak'ta Kongre'nin Demokratların kontrolüne geçmesine hazırlanırken olası yapay zekâ mevzuatına dayanak olabilecek beş ilke içeren bir makale yayımladı. CNBC'ye göre hisse yaklaşık %16 yükselip halka arzdan beri ilk kez 100 $'ın üzerine çıktı. Vista Partners özetine göre şirket yeni modelin ön eğitimini Ocak'a erteleyecek. Aynı özet, Amodei'nin birçok dış yazılım aracını şirket içi araçlarla değiştirme planı üzerine Salesforce, ServiceNow, Adobe ve Workday gibi yazılım hisselerinin düştüğünü aktarıyor (tier 3).",
+      "planned": false,
+      "category": "sirket",
+      "story_id": "STORY-us-midterms-2026",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "Haberde yok",
+        "NAS100": "ANT ~+%16 (CNBC), diğer kaynaklarda +%10 ile +%15 arası; büyük yazılım hisseleri geriledi",
+        "XAUUSD": "Haberde yok"
+      },
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+          "publisher": "CNBC",
+          "tier": 2,
+          "published": "2026-11-30"
+        },
+        {
+          "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+          "publisher": "Vista Partners",
+          "tier": 3,
+          "published": "2026-11-30"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261130-siber-guvenlik-ralisi",
+      "date": "2026-11-30",
+      "time_et": null,
+      "title": "Siber güvenlik hisseleri fırladı: PANW +%10,1, CRWD +%8,3 (Anthropic'in şifreleme açığı bulduğu haberi)",
+      "summary": "Anthropic'in yapay zekâsının bir şifreleme zayıflığı bulduğu haberleri yayılınca siber güvenlik hisseleri sert yükseldi. Araştırmacılara göre saldırı kuramsal ve henüz pratik değil. Yeni nesil kuantum dirençli (kafes tabanlı) sistemleri hedefliyor, bankaların bugün kullandığı sistemleri değil. Haber, Nasdaq-100 üyesi PANW ve CRWD üzerinden endekse destek verdi.",
+      "planned": false,
+      "category": "sirket",
+      "story_id": null,
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "Haberde yok",
+        "NAS100": "PANW +%10,1, CRWD +%8,3 (kapanış)",
+        "XAUUSD": "Haberde yok"
+      },
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/",
+          "publisher": "StockAnalysis",
+          "tier": 3,
+          "published": "2026-11-30"
+        },
+        {
+          "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+          "publisher": "Vista Partners",
+          "tier": 3,
+          "published": "2026-11-30"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261130-nasdaq-toparlanma",
+      "date": "2026-11-30",
+      "time_et": "16:00",
+      "title": "Nasdaq ayın son günü yükseldi: bellek/çip hisseleri ve siber güvenlik öncülüğünde toparlanma",
+      "summary": "Nasdaq Composite %1,45 yükselerek 24.479'dan, S&P 500 %0,65 artışla 7.345'ten kapandı. Dow %0,10 yükseldi. Substack özetine göre Nasdaq-100 ~%1,35 arttı. Vista Partners'a göre Micron, Seagate, Western Digital ve Broadcom öne çıktı. Nvidia, Huang'ın Washington ziyareti öncesi yataya yakın kapandı ve Morgan Stanley en iyi çip seçimini Nvidia'dan Broadcom'a kaydırdı. 10 yıllık tahvil faizi ~%4,92 ile hafif geriledi, VIX yaklaşık %9 düştü. Kasım ise S&P 500 ve Nasdaq için 2008'den beri en kötü Kasım oldu (S&P -%3,1, Nasdaq -%3,8). Bu bir piyasa özetidir; nedenleri ayrı olaylarda verilmiştir.",
+      "planned": false,
+      "category": "piyasa",
+      "story_id": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "Ocak vadeli +%0,23, şubat -%0,44",
+        "NAS100": "NDX ~+%1,35 (Substack); Nasdaq Composite +%1,45; S&P 500 +%0,65",
+        "XAUUSD": "Kaynaklar arasında tutarsız: Vista Partners kapanışı ~3.660 $ (-%0,23), USAGOLD gün içi spot +%0,84"
+      },
+      "sources": [
+        {
+          "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+          "publisher": "Vista Partners",
+          "tier": 3,
+          "published": "2026-11-30"
+        },
+        {
+          "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/11/30/wall-street-closes-higher-as-nasdaq-leads-monday-market-gains",
+          "publisher": "NBC Palm Springs",
+          "tier": 3,
+          "published": "2026-11-30"
+        },
+        {
+          "url": "https://theweekendspread.substack.com/p/the-close-monday-november-30-2026",
+          "publisher": "The Weekend Spread",
+          "tier": 3,
+          "published": "2026-11-30"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261130-altin-ucuncu-aylik-dusus",
+      "date": "2026-11-30",
+      "time_et": null,
+      "title": "Altın hafif yükseldi ama güçlü dolar ve Fed artırım beklentileriyle üçüncü aylık düşüşe gidiyor",
+      "summary": "Reuters'a göre altın, teknoloji hisselerindeki toparlanmanın yarattığı iyimserlikle sabah saatlerinde hafif yükseldi. Güçlü dolar ve faiz artışı beklentileri üçüncü ardışık aylık düşüşe işaret ediyordu. Spot altın ayı yaklaşık %5,7 düşüşle tamamlamaya gidiyordu ve geçen hafta Ağustos 2025'ten beri en düşük seviye olan 3.426 $'a inmişti. FXStreet'e göre altın 3.700 $ üzerindeki bir haftalık zirveden geri çekildi. Gerekçe olarak Fed'in Aralık'ta 25 bp artıracağı ve 2027 başında iki artış daha geleceği fiyatlaması, yüksek tahvil faizleri ve Orta Doğu gerginliğinin dolara verdiği destek gösterildi. Gün sonu kapanış verileri kaynaklar arasında tutarlı değil.",
+      "planned": false,
+      "category": "piyasa",
+      "story_id": "STORY-gold-cycle-2026",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "Haberde yok",
+        "NAS100": "Teknoloji toparlanması altına kısmi destek olarak anıldı",
+        "XAUUSD": "Spot 11:30 GMT'de +%0,2 (3.661,86 $), Aralık vadeli +%0,5; Kasım'da ~-%5,7"
+      },
+      "sources": [
+        {
+          "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/gold-gains-ground-interest-rate-bets-set-it-third-monthly-decline",
+          "publisher": "Reuters (Kitco)",
+          "tier": 2,
+          "published": "2026-11-30"
+        },
+        {
+          "url": "https://www.fxstreet.com/news/gold-fails-near-3-700-as-fed-hike-bets-and-geopolitical-risks-support-usd-202611300431",
+          "publisher": "FXStreet",
+          "tier": 3,
+          "published": "2026-11-30"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "event_links": [
+    {
+      "from_event_id": "EVT-20261125-gsyh-revizyon-pce",
+      "to_event_id": "EVT-20261130-altin-ucuncu-aylik-dusus",
+      "relation": "beklentisini_olusturdu",
+      "explanation": "Geçen haftaki PCE ve revize GSYH verileri yapışkan enflasyon ve dirençli büyümeye işaret etti. Bu, Fed'in daha fazla sıkılaştıracağı beklentisini pekiştirdi ve altın üzerindeki baskıyı sürdürdü.",
+      "source_url": "https://www.fxstreet.com/news/gold-fails-near-3-700-as-fed-hike-bets-and-geopolitical-risks-support-usd-202611300431",
+      "publisher": "FXStreet",
+      "tier": 3,
+      "published": "2026-11-30"
+    },
+    {
+      "from_event_id": "EVT-20261125-gsyh-revizyon-pce",
+      "to_event_id": "EVT-20261209-fomc-aralik",
+      "relation": "beklentisini_olusturdu",
+      "explanation": "Veriler ve flash PMI'daki fiyat baskıları, Aralık FOMC'sinde 25 bp artış beklentisini yeniden doğruladı. Piyasa ayrıca 2027 başında iki artış daha fiyatlıyordu.",
+      "source_url": "https://www.fxstreet.com/news/gold-fails-near-3-700-as-fed-hike-bets-and-geopolitical-risks-support-usd-202611300431",
+      "publisher": "FXStreet",
+      "tier": 3,
+      "published": "2026-11-30"
+    },
+    {
+      "from_event_id": "EVT-20261130-brent-ocak-vade-bitisi",
+      "to_event_id": "EVT-20261201-brent-kontrat-gecisi",
+      "relation": "neden_oldu",
+      "explanation": "Ocak Brent vadelisi 30 Kasım'da sona erdi. Sürekli seri ertesi gün daha düşük fiyatlı şubat kontratına geçti ve bu geçiş 1 Aralık'taki görünür düşüşü açıkladı.",
+      "source_url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
+      "publisher": "Reuters (Yahoo Finance)",
+      "tier": 2,
+      "published": "2026-11-30"
+    },
+    {
+      "from_event_id": "EVT-20261130-hurmuz-husi-saldirilari",
+      "to_event_id": "EVT-20261201-hurmuz-tanker-mayin",
+      "relation": "hizlandirdi",
+      "explanation": "Hürmüz'deki gemi saldırılarının tırmanması, fiyat düşüşünün ardından erimiş olan risk primini geri getirdi. Brent 1 Aralık'ta yükselişe geçti.",
+      "source_url": "https://political.org/2026/11/30/oil-rises-more-than-1-as-hormuz-shipping-attacks-offset-supply-glut-fears/",
+      "publisher": "Political.org",
+      "tier": 3,
+      "published": "2026-12-01"
+    },
+    {
+      "from_event_id": "EVT-20261120-ai-cokusu-duzeltme",
+      "to_event_id": "EVT-20261130-nasdaq-toparlanma",
+      "relation": "tersine_cevirdi",
+      "explanation": "S&P 500 Kasım ortasında düzeltme bölgesine inmişti. Ay sonunda teknoloji öncülüğünde gelen toparlanma, endeksi 2025 Nisan'dan beri en iyi haftasına taşıdı.",
+      "source_url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+      "publisher": "Vista Partners",
+      "tier": 3,
+      "published": "2026-11-30"
+    },
+    {
+      "from_event_id": "EVT-20261119-anthropic-halka-arz",
+      "to_event_id": "EVT-20261130-anthropic-amodei-denemesi",
+      "relation": "tersine_cevirdi",
+      "explanation": "Anthropic hissesi, dalgalı geçen ilk haftanın ardından halka arzdan beri ilk kez 100 $'ın üzerine çıktı.",
+      "source_url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "publisher": "CNBC",
+      "tier": 2,
+      "published": "2026-11-30"
+    },
+    {
+      "from_event_id": "EVT-20261130-chicago-pmi-kasim",
+      "to_event_id": "EVT-20261201-ism-imalat-kasim",
+      "relation": "beklentisini_olusturdu",
+      "explanation": "Chicago PMI beklentiyi aşan güçlü bölgesel imalat sinyali verdi. Kaynak, Chicago PMI ile ISM imalat endeksinin birlikte hareket etme eğiliminde olduğunu belirtiyor.",
+      "source_url": "https://www.advisorperspectives.com/dshort/updates/2026/11/30/chicago-pmi-november-2026",
+      "publisher": "Advisor Perspectives",
+      "tier": 3,
+      "published": "2026-11-30"
+    }
+  ],
+  "causal_claims": [
+    {
+      "cause_event_id": "EVT-20261130-hurmuz-husi-saldirilari",
+      "cause": "Orta Doğu üreticilerinin, Hürmüz'deki tanker saldırılarına ve Suudi tesislerine yönelik vuruşlara rağmen ham petrol ihracatını sürdürmesi",
+      "effect": "Petrol fiyatları düştü ve Brent Haziran'dan beri ilk aylık kaybını verdi. Ocak Brent vadelisi bitiş gününde +%0,23 kapattı, şubat kontratı yaklaşık 40 sent düştü.",
+      "effect_instrument": "BRENT",
+      "effect_date": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
+      "publisher": "Reuters (Yahoo Finance)",
+      "tier": 2,
+      "claim_date": "2026-11-30"
+    },
+    {
+      "cause_event_id": "EVT-20261130-opec-erteleme-irak",
+      "cause": "Irak'ın kapasite değerlendirmesini bloke etmesi ve Suudi Arabistan ile çatışması",
+      "effect": "OPEC+ anlaşamadı ve 2027 üretim politikası belirsiz kaldı",
+      "effect_instrument": "other",
+      "effect_date": "2026-11-30",
+      "source_url": "https://www.cnbc.com/2026/11/30/iraq-reportedly-considers-suspending-opec-membership-amid-capacity-clash.html",
+      "publisher": "CNBC (Reuters)",
+      "tier": 2,
+      "claim_date": "2026-11-30"
+    },
+    {
+      "cause_event_id": "EVT-20261130-altin-ucuncu-aylik-dusus",
+      "cause": "Güçlü dolar ve Fed'in faiz artırımı beklentileri",
+      "effect": "Altının yukarı yönlü potansiyeli sınırlı kaldı ve üçüncü ardışık aylık düşüşe gidiyor. Analist, teknoloji toparlanmasının sabah yükselişini desteklediğini söyledi.",
+      "effect_instrument": "XAUUSD",
+      "effect_date": "2026-11-30",
+      "source_url": "https://www.kitco.com/news/off-the-wire/2026-11-30/gold-gains-ground-interest-rate-bets-set-it-third-monthly-decline",
+      "publisher": "Reuters (Kitco)",
+      "tier": 2,
+      "claim_date": "2026-11-30"
+    },
+    {
+      "cause_event_id": "EVT-20261130-siber-guvenlik-ralisi",
+      "cause": "Anthropic'in yapay zekâsının şifrelemede zayıflık bulduğu haberleri",
+      "effect": "Palo Alto Networks %10,1, CrowdStrike %8,3 yükseldi",
+      "effect_instrument": "NAS100",
+      "effect_date": "2026-11-30",
+      "source_url": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/",
+      "publisher": "StockAnalysis",
+      "tier": 3,
+      "claim_date": "2026-11-30"
+    },
+    {
+      "cause_event_id": "EVT-20261130-anthropic-amodei-denemesi",
+      "cause": "Amodei'nin Anthropic'in birçok dış yazılım aracını şirket içi araçlarla değiştireceğini söylemesi",
+      "effect": "Salesforce, ServiceNow, Adobe, Atlassian, Workday ve Intuit gibi yazılım hisseleri geriledi",
+      "effect_instrument": "NAS100",
+      "effect_date": "2026-11-30",
+      "source_url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+      "publisher": "Vista Partners",
+      "tier": 3,
+      "claim_date": "2026-11-30"
+    }
+  ],
+  "new_stories": [
+    {
+      "story_id": "STORY-opec-irak-catlagi-2026",
+      "title": "OPEC+ içindeki Irak-Suudi kapasite çatışması ve 2027 üretim politikası belirsizliği",
+      "root_cause": "İran savaşı ve Washington baskısı OPEC+ ittifakında çatlak yarattı. Irak, üretim kapasitesi değerlendirmesini bloke etti ve karar Haziran 2027'ye ertelendi.",
+      "start_date": "2026-11-29"
+    }
+  ],
+  "unexplained": [
+    {
+      "instrument": "XAUUSD",
+      "note": "Günlük +%0,72 kapanış hareketi için tek bir güvenilir (tier 1-2) gün sonu açıklaması bulunamadı. Kaynaklar çelişiyor: Reuters sabah spot +%0,2 ve Aralık vadeli +%0,5 diyor. Vista Partners kapanışı ~3.660 $ (-%0,23) olarak veriyor, USAGOLD gün içi spot +%0,84. Büyük olasılıkla Aralık vadeli ile spot arasındaki fark ve vade etkisi var. Haber akışı ağırlıklı olarak güçlü dolar ve Fed artırım beklentisini işaret ediyor, bu da yükselişi açıklamıyor."
+    },
+    {
+      "instrument": "NAS100",
+      "note": "Verilen +%1,27 ile kaynaklardaki ~+%1,35 (Substack) ve Composite +%1,45 arasında küçük fark var. Kaynakların kapanış hesabı farklı olabilir. Reuters/CNBC tier-2 gün sonu borsa özeti açılamadı, rakamlar tier 3 kaynaklardan alındı."
+    },
+    {
+      "instrument": "BRENT",
+      "note": "BZ=F +%0,23, haber akışındaki gerçek yönü yansıtmıyor. Ocak kontratının bitiş günü kapanışı olarak, şubat kontratının -%0,44'lük düşüşüyle birlikte okunmalı."
+    },
+    {
+      "instrument": "other",
+      "note": "Dallas Fed imalat endeksinin gerçekleşen değeri ve 30 Kasım'daki Fed yetkili konuşmaları bulunamadı. Arama bütçesi nedeniyle devam edilmedi."
+    }
+  ],
+  "validation_issues": [],
+  "agent": "Gazeteci",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 805092,
+    "output_tokens": 19755,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "web_search_requests": 13,
+    "web_fetch_requests": 10
+  },
+  "cost_usd": 1.9377
+}

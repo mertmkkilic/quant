@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-10",
+  "events": [
+    {
+      "event_id": "EVT-20261210-cpi-kasim",
+      "date": "2026-12-10",
+      "time_et": "08:30",
+      "title": "ABD Kasım TÜFE: yıllık %3,7, çekirdek %2,9; aylık -%0,1",
+      "summary": "BLS'ye göre Kasım'da TÜFE aylık %0,1 geriledi; benzin fiyatları %8,6 düşerek enerji endeksini aşağı çekti. Yıllık enflasyon %3,7, çekirdek enflasyon %2,9 oldu. Veri beklentiyle uyumluydu ve Fed'in bir gün önceki artırımının ardından yıllık enflasyonun hâlâ yüksek kalması 2027 artış beklentilerini destekledi. Bazı kaynaklar veriyi 'sıcak', bazıları 'soğuyan' diye nitelendirdi; BLS ve beklenti verileri 'beklentiyle aynı' sonucunu gösteriyor.",
+      "planned": true,
+      "category": "makro_veri",
+      "story_id": "STORY-us-inflation-2026",
+      "consensus_vs_actual": "Manşet yıllık %3,7 (beklenti %3,7); çekirdek yıllık %2,9 (beklenti %2,9); aylık manşet -%0,1 (Reuters anketi de aylık düşüş bekliyordu). Çekirdek aylık +%0,2.",
+      "market_moves_reported": {
+        "BRENT": "Veriye özgü hareket raporlanmadı; Brent gün sonunda yaklaşık +%0,5.",
+        "NAS100": "Veri sonrası vadeliler ve endeksler sert düştü; kaynaklar verinin 2027 faiz artışı beklentisini pekiştirdiğini yazdı.",
+        "XAUUSD": "Altın veriden önce Fed etkisiyle düşüşteydi; veri sonrası ek bağımsız hareket raporlanmadı."
+      },
+      "sources": [
+        {
+          "url": "https://www.bls.gov/news.release/cpi.htm",
+          "publisher": "BLS",
+          "tier": 1,
+          "published": "2026-12-10"
+        },
+        {
+          "url": "https://nowflation.com/cpi/november-2026",
+          "publisher": "Nowflation",
+          "tier": 3,
+          "published": "2026-12-10"
+        },
+        {
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-10/gold-falls-fed-signals-higher-rate-outlook-cpi-data-focus",
+          "publisher": "Reuters (Kitco)",
+          "tier": 2,
+          "published": "2026-12-10"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261210-nscale-insaat-durdurma",
+      "date": "2026-12-10",
+      "time_et": null,
+      "title": "Nvidia destekli Nscale, Anthropic için Batı Virginia veri merkezi inşaatını durdurdu",
+      "summary": "Nscale, Anthropic ile 45 milyar $'lık anlaşmanın merkezindeki Monarch Compute Campus inşaatını proje finansmanı bulunamadığı için aşamalı olarak askıya aldı. Şirket finansmanın 2027 ilk çeyreğinde kapanmasını bekliyor. Haber, borçla finanse edilen yapay zekâ altyapısının sürdürülebilirliği endişesini canlandırdı; Nvidia, CoreWeave ve Nebius düştü. Haberin duyuru saati kaynaklarda net değil; hisse tepkisi 10 Aralık'ta gözlendi.",
+      "planned": false,
+      "category": "sirket",
+      "story_id": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "İlgisiz.",
+        "NAS100": "Nvidia %-5,46, AMD %-6,94, CoreWeave yaklaşık %-6, Nebius %-9 (kapanışa göre).",
+        "XAUUSD": "İlgisiz."
+      },
+      "sources": [
+        {
+          "url": "https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/",
+          "publisher": "Beinsure",
+          "tier": 3,
+          "published": "2026-12-11"
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+          "publisher": "The Motley Fool",
+          "tier": 3,
+          "published": "2026-12-10"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261210-nvidia-10q-huang-istihbarat-komitesi",
+      "date": "2026-12-10",
+      "time_et": null,
+      "title": "Nvidia gecikmiş 10-Q'sunda riskleri açıkladı; Huang Meclis İstihbarat Komitesi'nde kapalı oturumda ifade verdi",
+      "summary": "Nvidia, 9 Aralık'ta yayımladığı gecikmiş 10-Q'da komşu 'neocloud' ortaklarına 32 milyar $'lık taahhüdünü, finansman kısıtlarını ve CEO kaybı riskini risk faktörü olarak saydı. Jensen Huang 10 Aralık'ta bir kez daha kapalı oturumda Meclis İstihbarat Komitesi'ne ifade verdi (Çin'e çip kaçakçılığı soruşturmaları). Nvidia gün içinde yaklaşık %5 düşerek yapay zekâ satışına öncülük etti.",
+      "planned": false,
+      "category": "sirket",
+      "story_id": "STORY-nvidia-leadership",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "İlgisiz.",
+        "NAS100": "Nvidia yaklaşık %-5,5 ile kapattı; yeni 2026 dibine yaklaştı.",
+        "XAUUSD": "İlgisiz."
+      },
+      "sources": [
+        {
+          "url": "https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/",
+          "publisher": "Beinsure",
+          "tier": 3,
+          "published": "2026-12-11"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+          "publisher": "Yahoo Finance",
+          "tier": 3,
+          "published": "2026-12-10"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261209-broadcom-bilanco",
+      "date": "2026-12-09",
+      "time_et": null,
+      "title": "Broadcom 4. mali çeyrek sonuçları beklentiyi aştı (seans sonrası 9 Aralık; tepki 10 Aralık)",
+      "summary": "Broadcom 9 Aralık'ta çeyrek sonuçlarını açıkladı; kaynaklara göre sonuçlar tahminleri aştı ve beklenti üstü bir görünüm verdi. 10 Aralık'ta hisse, çip satışına rağmen yükselen nadir isimlerden biri oldu. Saatlik ayrıntı ve rakamlar açılan kaynaklarda net değil.",
+      "planned": true,
+      "category": "bilanco",
+      "story_id": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": "Sonuçlar tahminin üzerinde; rakamlar açılan kaynaklarda verilmedi.",
+      "market_moves_reported": {
+        "BRENT": "İlgisiz.",
+        "NAS100": "AVGO genel satışa karşı yükseldi.",
+        "XAUUSD": "İlgisiz."
+      },
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+          "publisher": "Yahoo Finance",
+          "tier": 3,
+          "published": "2026-12-10"
+        },
+        {
+          "url": "https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/",
+          "publisher": "Beinsure",
+          "tier": 3,
+          "published": "2026-12-11"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "event_id": "EVT-20261210-nasdaq-satisi",
+      "date": "2026-12-10",
+      "time_et": null,
+      "title": "Wall Street sert düştü: Dow ~1.500 puan, Nasdaq-100 -%3,25; faiz artışı ve yapay zekâ finansman endişesi",
+      "summary": "Piyasa özeti: Fed'in 25 baz puanlık artışı ve 2027 için iki artışı işaret eden patikanın ardından gelen TÜFE verisi, yüksek faiz beklentisini pekiştirdi. Aynı gün Nscale'in inşaat durdurması ve Nvidia'nın 10-Q riskleri yapay zekâ harcamalarının sürdürülebilirliği endişesini artırdı. Motley Fool'a göre S&P 500 %-2,91, Nasdaq Composite %-3,03, Dow %-3,13; bankalar da zayıfladı. CNBC, Dow'un erken Kasım'dan beri en kötü gününü yaşadığını yazdı.",
+      "planned": false,
+      "category": "piyasa",
+      "story_id": "STORY-ai-capex-cycle",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "Enerji hisseleri sektörün en çok kaybedeni oldu; Brent ise +%0,5.",
+        "NAS100": "-%3,25 (bizim kapanış verimiz); Nasdaq Composite %-3,03, S&P 500 %-2,91; Nvidia %-5,46, AMD %-6,94.",
+        "XAUUSD": "Altın da düştü (bizim verimiz -%1,47)."
+      },
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+          "publisher": "The Motley Fool",
+          "tier": 3,
+          "published": "2026-12-10"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+          "publisher": "CNBC",
+          "tier": 2,
+          "published": "2026-12-10"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+          "publisher": "Yahoo Finance",
+          "tier": 3,
+          "published": "2026-12-10"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT-20261210-altin-fed-sonrasi-dusus",
+      "date": "2026-12-10",
+      "time_et": null,
+      "title": "Altın, 3 haftalık zirveden döndü: Fed'in şahin duruşu ve güçlü dolar",
+      "summary": "Reuters'e göre spot altın, 9 Aralık'ta 18 Kasım'dan beri en yüksek seviye olan 3.853,67 $'a çıktıktan sonra Fed'in artış ve 2027'de ek sıkılaştırma sinyali nedeniyle yaklaşık %1,6-2 düştü. Gerekçe, getirisi olmayan altının fırsat maliyetinin artması ve doların çok aylık zirvelere yaklaşmasıydı. Vadeli kontrat (GC=F) bizim verimizde -%1,47.",
+      "planned": false,
+      "category": "piyasa",
+      "story_id": "STORY-gold-cycle-2026",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "İlgisiz.",
+        "NAS100": "İlgisiz.",
+        "XAUUSD": "Spot altın sabah saatlerinde yaklaşık -%1,6/-1,7 (≈3.770-3.775 $); GC=F günlük -%1,47."
+      },
+      "sources": [
+        {
+          "url": "https://www.marketscreener.com/news/gold-falls-from-3-week-peak-as-fed-s-hawkish-outlook-dents-appeal-ce7850dbde8efe27",
+          "publisher": "Reuters (MarketScreener)",
+          "tier": 2,
+          "published": "2026-12-10"
+        },
+        {
+          "url": "https://www.brecorder.com/news/40452976/gold-falls-from-3-week-high-as-markets-assess-fed-decision",
+          "publisher": "Reuters (Business Recorder)",
+          "tier": 2,
+          "published": "2026-12-10"
+        },
+        {
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-10/gold-falls-fed-signals-higher-rate-outlook-cpi-data-focus",
+          "publisher": "Reuters (Kitco)",
+          "tier": 2,
+          "published": "2026-12-10"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261210-hurmuz-tanker-saldirilari",
+      "date": "2026-12-10",
+      "time_et": null,
+      "title": "Hürmüz'de tanker saldırıları sürdü; tanker sahipleri bölgeden uzak duruyor",
+      "summary": "Bloomberg'e göre en az altı gemi Fujeyra/Sohar aktarma merkezlerine gitmek yerine Umman Körfezi'nde bekliyor; saldırılar armatörleri tedirgin ediyor. Reuters'e göre ABD yetkilileri gemicileri Hürmüz'den daha fazla gemi geçirmeye çağırdı ama ek askeri destek vermedi. Brent bu endişelerle gün içinde 90 $'ın üzerine döndü. İran'ın 11 Aralık erken saatlerde bildirdiği mayın olayı bu günün dışında.",
+      "planned": false,
+      "category": "jeopolitik",
+      "story_id": "STORY-iran-war",
+      "consensus_vs_actual": null,
+      "market_moves_reported": {
+        "BRENT": "Brent yaklaşık +%0,5 ile 90 $ üzerine çıktı (bizim kapanış verimiz +%0,54).",
+        "NAS100": "İlgisiz.",
+        "XAUUSD": "İlgisiz."
+      },
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz",
+          "publisher": "Bloomberg",
+          "tier": 2,
+          "published": "2026-12-10"
+        },
+        {
+          "url": "https://www.nationthailand.com/news/world/40074501",
+          "publisher": "The Nation Thailand (Reuters'e dayalı)",
+          "tier": 3,
+          "published": "2026-12-10"
+        },
+        {
+          "url": "https://www.rigzone.com/news/wire/oil_drifts_in_thin_trading-10-dec-2026-185288-article/",
+          "publisher": "Rigzone (Bloomberg)",
+          "tier": 2,
+          "published": "2026-12-10"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT-20261210-petrol-fazla-arz-beklentisi",
+      "date": "2026-12-10",
+      "time_et": null,
+      "title": "Petrol: 2027 arz fazlası beklentisi, ABD stok artışı ve güçlü dolar fiyatı sınırladı",
+      "summary": "Reuters'e göre Brent ve WTI Aralık başından beri %5'ten fazla düştü; fiyatları 2027 arz fazlası beklentisi, güçlü dolar ve İran saldırılarının petrol altyapısını büyük ölçüde atlamasıyla jeopolitik risk priminin azalması baskılıyor. EIA'ya göre 4 Aralık haftasında ABD ham petrol stokları 2,4 milyon varil artarak 424,6 milyon varile çıktı (beklenti +1,3 milyon); benzin stokları 4,4 milyon varil arttı. Bloomberg de Hürmüz saldırılarına rağmen arz görünümünün güçlü olduğunu ve işlemlerin ince geçtiğini yazdı.",
+      "planned": false,
+      "category": "emtia_arz",
+      "story_id": "STORY-opec-irak-catlagi-2026",
+      "consensus_vs_actual": "EIA ham petrol stokları: +2,4 milyon varil (beklenti +1,3 milyon); 9 Aralık verisi.",
+      "market_moves_reported": {
+        "BRENT": "Sabah Asya'da yaklaşık düz (+%0,08, 89,77 $); WTI ~82 $ civarında yatay kapandı; Brent kapanışta +%0,54.",
+        "NAS100": "İlgisiz.",
+        "XAUUSD": "İlgisiz."
+      },
+      "sources": [
+        {
+          "url": "https://boereport.com/2026/12/10/oil-little-changed-growth-in-supply-exerts-downward-pressure/",
+          "publisher": "Reuters (BOE Report)",
+          "tier": 2,
+          "published": "2026-12-10"
+        },
+        {
+          "url": "https://www.rigzone.com/news/wire/oil_drifts_in_thin_trading-10-dec-2026-185288-article/",
+          "publisher": "Rigzone (Bloomberg)",
+          "tier": 2,
+          "published": "2026-12-10"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "event_links": [
+    {
+      "from_event_id": "EVT-20261209-fomc-aralik",
+      "to_event_id": "EVT-20261210-altin-fed-sonrasi-dusus",
+      "relation": "neden_oldu",
+      "explanation": "Fed 25 baz puan artırdı ve 2027'de ek sıkılaştırma sinyali verdi; bu, getirisiz altının cazibesini azaltıp altını 3 haftalık zirvesinden geri çekti.",
+      "source_url": "https://www.marketscreener.com/news/gold-falls-from-3-week-peak-as-fed-s-hawkish-outlook-dents-appeal-ce7850dbde8efe27",
+      "publisher": "Reuters (MarketScreener)",
+      "tier": 2,
+      "published": "2026-12-10"
+    },
+    {
+      "from_event_id": "EVT-20261209-fomc-aralik",
+      "to_event_id": "EVT-20261210-nasdaq-satisi",
+      "relation": "hizlandirdi",
+      "explanation": "Fed'in daha şahin görünümü seans sonrası teknoloji hisselerini ve Nasdaq-100 vadelilerini aşağı çekti; ertesi gün satış TÜFE ve yapay zekâ haberleriyle derinleşti.",
+      "source_url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "publisher": "CNBC",
+      "tier": 2,
+      "published": "2026-12-10"
+    },
+    {
+      "from_event_id": "EVT-20261210-cpi-kasim",
+      "to_event_id": "EVT-20261210-nasdaq-satisi",
+      "relation": "hizlandirdi",
+      "explanation": "Yıllık %3,7'de kalan TÜFE, Fed'in 2027'de daha fazla artış yapacağı beklentisini pekiştirdi ve satışı genişletti. Kaynaklar arasında veriyi 'sıcak' sayanlar da 'beklentiyle uyumlu' diyenler de var; BLS verisi beklentiyle aynı.",
+      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+      "publisher": "The Motley Fool",
+      "tier": 3,
+      "published": "2026-12-10"
+    },
+    {
+      "from_event_id": "EVT-20261210-nscale-insaat-durdurma",
+      "to_event_id": "EVT-20261210-nasdaq-satisi",
+      "relation": "neden_oldu",
+      "explanation": "Nscale'in Anthropic projesini durdurması yapay zekâ harcamalarının sürdürülebilirliği korkusunu artırdı; Nvidia, AMD, CoreWeave ve Nebius sert düştü.",
+      "source_url": "https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/",
+      "publisher": "Beinsure",
+      "tier": 3,
+      "published": "2026-12-11"
+    },
+    {
+      "from_event_id": "EVT-20261210-nvidia-10q-huang-istihbarat-komitesi",
+      "to_event_id": "EVT-20261210-nasdaq-satisi",
+      "relation": "hizlandirdi",
+      "explanation": "Nvidia'nın 10-Q risk açıklamaları ve Huang'ın Meclis'te kapalı oturumdaki ifadesi, Nvidia öncülüğündeki yapay zekâ satışına katkıda bulundu.",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+      "publisher": "Yahoo Finance",
+      "tier": 3,
+      "published": "2026-12-10"
+    },
+    {
+      "from_event_id": "EVT-20261209-broadcom-bilanco",
+      "to_event_id": "EVT-20261210-nasdaq-satisi",
+      "relation": "zayiflatti",
+      "explanation": "Broadcom'un güçlü sonuçları hissesini yükseltti ve çip satışını yalnızca sınırlı ölçüde dengeledi; endeks genelinde satış yine de sürdü.",
+      "source_url": "https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/",
+      "publisher": "Beinsure",
+      "tier": 3,
+      "published": "2026-12-11"
+    },
+    {
+      "from_event_id": "EVT-20261210-petrol-fazla-arz-beklentisi",
+      "to_event_id": "EVT-20261210-hurmuz-tanker-saldirilari",
+      "relation": "zayiflatti",
+      "explanation": "Arz fazlası beklentisi ve stok artışı, Hürmüz saldırılarının fiyat etkisini sınırladı; Brent dar aralıkta kaldı.",
+      "source_url": "https://www.rigzone.com/news/wire/oil_drifts_in_thin_trading-10-dec-2026-185288-article/",
+      "publisher": "Rigzone (Bloomberg)",
+      "tier": 2,
+      "published": "2026-12-10"
+    }
+  ],
+  "causal_claims": [
+    {
+      "cause_event_id": "EVT-20261209-fomc-aralik",
+      "cause": "Fed'in 25 baz puan artırımı ve 2027 için ek artış sinyali; doların çok aylık zirvelere yaklaşması",
+      "effect": "Spot altın 3 haftalık zirveden yaklaşık %1,6-2 geri çekildi (getirisiz varlığın fırsat maliyeti arttı)",
+      "effect_instrument": "XAUUSD",
+      "effect_date": "2026-12-10",
+      "source_url": "https://www.marketscreener.com/news/gold-falls-from-3-week-peak-as-fed-s-hawkish-outlook-dents-appeal-ce7850dbde8efe27",
+      "publisher": "Reuters (MarketScreener)",
+      "tier": 2,
+      "claim_date": "2026-12-10"
+    },
+    {
+      "cause_event_id": "EVT-20261209-fomc-aralik",
+      "cause": "Fed'in artırımı ve daha fazla artış sinyali sonrası dolardaki güçlenme",
+      "effect": "Güçlü dolar, dolar bazlı petrole talebi zayıflatarak Brent üzerinde aşağı yönlü baskı yarattı",
+      "effect_instrument": "BRENT",
+      "effect_date": "2026-12-10",
+      "source_url": "https://boereport.com/2026/12/10/oil-little-changed-growth-in-supply-exerts-downward-pressure/",
+      "publisher": "Reuters (BOE Report)",
+      "tier": 2,
+      "claim_date": "2026-12-10"
+    },
+    {
+      "cause_event_id": "EVT-20261210-nscale-insaat-durdurma",
+      "cause": "Nscale'in Anthropic veri merkezi inşaatını finansman sorunu nedeniyle durdurması",
+      "effect": "Nvidia %-5,46, AMD %-6,94, CoreWeave ~%-6 ve Nebius %-9 düştü; Nasdaq-100 sert geriledi",
+      "effect_instrument": "NAS100",
+      "effect_date": "2026-12-10",
+      "source_url": "https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/",
+      "publisher": "Beinsure",
+      "tier": 3,
+      "claim_date": "2026-12-11"
+    },
+    {
+      "cause_event_id": "EVT-20261210-cpi-kasim",
+      "cause": "Yıllık TÜFE'nin %3,7'de kalması ve Fed artırımının ardından 2027'de ek faiz artışı beklentisi",
+      "effect": "Geniş hisse satışı: S&P 500 yaklaşık %-2,9, Nasdaq Composite %-3,0; bankalar da zayıfladı",
+      "effect_instrument": "NAS100",
+      "effect_date": "2026-12-10",
+      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+      "publisher": "The Motley Fool",
+      "tier": 3,
+      "claim_date": "2026-12-10"
+    },
+    {
+      "cause_event_id": "EVT-20261210-hurmuz-tanker-saldirilari",
+      "cause": "Orta Doğu'da tanker saldırıları ve Hürmüz çevresinde nakliye riski",
+      "effect": "Brent, küresel arz fazlası beklentisine rağmen 90 $ üzerine toparlandı (~+%0,5)",
+      "effect_instrument": "BRENT",
+      "effect_date": "2026-12-10",
+      "source_url": "https://www.nationthailand.com/news/world/40074501",
+      "publisher": "The Nation Thailand (Reuters'e dayalı)",
+      "tier": 3,
+      "claim_date": "2026-12-10"
+    },
+    {
+      "cause_event_id": "EVT-20261210-petrol-fazla-arz-beklentisi",
+      "cause": "ABD ham petrol ve benzin stoklarındaki beklenti üstü artış ile 2027 arz fazlası beklentisi",
+      "effect": "Brent'in yükselişi sınırlı kaldı; piyasa dar bir aralıkta işlem gördü",
+      "effect_instrument": "BRENT",
+      "effect_date": "2026-12-10",
+      "source_url": "https://boereport.com/2026/12/10/oil-little-changed-growth-in-supply-exerts-downward-pressure/",
+      "publisher": "Reuters (BOE Report)",
+      "tier": 2,
+      "claim_date": "2026-12-10"
+    }
+  ],
+  "new_stories": [],
+  "unexplained": [
+    {
+      "instrument": "NAS100",
+      "note": "CPI'nin satıştaki payı belirsiz: BLS verisi beklentiyle aynı (manşet %3,7, çekirdek %2,9). Fool/Yahoo veriyi 'sıcak/ısrarcı' diye yorumlarken Zacks başlığı 'soğuyan enflasyon' diyor. Fed kararı, Nscale haberi ve Nvidia 10-Q/Huang ifadesinin ayrı ayrı payı hiçbir kaynakta ölçülmüyor. Zacks sayfaları açılamadı. Reuters/AP/Bloomberg'in kapanış analizine ulaşılamadı; CNBC ve AP sayfaları açılamadı (CNBC yalnızca arama özetinden kullanıldı)."
+    },
+    {
+      "instrument": "BRENT",
+      "note": "Brent'in küçük artışı (+%0,54) için kapanış sonrası Reuters/Bloomberg özeti net bulunamadı; tanker saldırıları ve arz fazlası beklentisi karşıt güçler olarak raporlandı. Seans içi tarihli kaynaklarda Brent seviyeleri farklı (89,77 $ sabah, ~90-91 $ gün içi); sürekli seri (BZ=F) kontrat farkı olabilir."
+    },
+    {
+      "instrument": "XAUUSD",
+      "note": "Spot altın raporları (-%1,6/-1,7 sabah, Fool'a göre -%2,25 kapanış) bizim GC=F verimizden (-%1,47) farklı; fark spot/vadeli ayrımından kaynaklanıyor olabilir. Altın için TÜFE sonrası ayrı bir hareket gerekçesi bulunamadı."
+    }
+  ],
+  "validation_issues": [
+    "EVT-20261210-nvidia-10q-huang-istihbarat-komitesi: kaynak gelecekte yayımlanmış görünüyor (https://www.fool.com/investing/2026/12/16/jensen-huang-couldn-t-save-nvidia-s-stock-in-2026-here-s-what-could-in-2027/), çıkarıldı"
+  ],
+  "agent": "Gazeteci",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 768706,
+    "output_tokens": 18053,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "web_search_requests": 13,
+    "web_fetch_requests": 8
+  },
+  "cost_usd": 1.8479
+}
