@@ -1,0 +1,55 @@
+{
+  "description": "30 Kasım – 17 Aralık 2026 Nasdaq-100 şokları için etiket şablonu. Şoklar 31 Ağustos çapalı geriye dönük denemeden gelir; canlı takip (27 Kasım çapası, daha yüksek σ) aynı günlerde şok saymıyor.",
+  "durum": "Mert'in etiketlerini bekliyor",
+  "alanlar": {
+    "hareket_yuzde": "pencere_gun günlük toplam hareket",
+    "z_replay": "31 Ağustos denemesinin z'si (şok eşiği 2.5)",
+    "z_canli": "canlı takibin aynı penceredeki z'si; null: 27 Kasım'dan bu yana 5 işlem günü henüz geçmemişti",
+    "mert_neden": "asıl neden",
+    "mert_guven": "yüksek / orta / düşük",
+    "mert_kaynak": "bağlantı(lar)"
+  },
+  "labels": [
+    {
+      "episode_id": "NAS100-SOK-20261130",
+      "instrument": "NAS100",
+      "date": "2026-11-30",
+      "pencere_gun": 5,
+      "hareket_yuzde": 8.14,
+      "gunluk_getiri_yuzde": 1.27,
+      "z_replay": 2.59,
+      "z_canli": null,
+      "mert_neden": "",
+      "mert_guven": "",
+      "mert_kaynak": "",
+      "ortusen_epizod": "NAS100-SOK-20261123",
+      "not": "ÇİFT SAYIM: bu şok 5 günlük pencereden geliyor (20 Kasım kapanışı → 30 Kasım kapanışı, +%8.14) ve 23 Kasım epizoduyla örtüşüyor. Yalnızca 23 Kasım günü +%6.86; 23 Kasım kapanışından 30 Kasım'a kalan hareket +%1.19. Büyük kısmı 23 Kasım'da zaten etiketli olan olaydır (Huang'ın CEO'luğa dönüşü), bağımsız yeni bir vaka değildir; isabet oranlarında 23 Kasım'la birlikte iki kez sayılmamalı."
+    },
+    {
+      "episode_id": "NAS100-SOK-20261210",
+      "instrument": "NAS100",
+      "date": "2026-12-10",
+      "pencere_gun": 1,
+      "hareket_yuzde": -3.25,
+      "gunluk_getiri_yuzde": -3.25,
+      "z_replay": -2.67,
+      "z_canli": -1.57,
+      "mert_neden": "",
+      "mert_guven": "",
+      "mert_kaynak": ""
+    },
+    {
+      "episode_id": "NAS100-SOK-20261217",
+      "instrument": "NAS100",
+      "date": "2026-12-17",
+      "pencere_gun": 1,
+      "hareket_yuzde": 4.39,
+      "gunluk_getiri_yuzde": 4.39,
+      "z_replay": 3.31,
+      "z_canli": 2.05,
+      "mert_neden": "",
+      "mert_guven": "",
+      "mert_kaynak": ""
+    }
+  ]
+}
