@@ -42,11 +42,24 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
       > - Yahoo Brent'in 10 yıllık isteğine sık sık boş dönüyor ve kod 2 yıllık veriye sessizce düşebiliyordu; artık eksik günler
       >   önbellekten tamamlanıyor ya da açıkça uyarılıyor (`quant/data/prices.py`).
 
-- [ ] **Kalibrasyon duyarlılık analizi.** Ortanca k ile kalibre bant fazla daralıyor: ±1σ kapsama
+- [x] **Kalibrasyon duyarlılık analizi.** Ortanca k ile kalibre bant fazla daralıyor: ±1σ kapsama
       59/64/70 (hedef 68), ±2σ 89/89/97 (hedef 95). İki alternatifi aynı yürüyen testte karşılaştır:
       (a) yarı yol k = (1 + ortanca)/2, (b) k'yı yalnızca ±2σ kapsamasını %95'e getirecek alt sınırla kırp.
       Sonucu tabloya yaz, seçimi YAPMA: karar Mert'in. Raporda "aynı veride seçim yapmanın aşırı uyum
       riski" sınırlılık olarak yazılacak. Çıktı: `data/report_tables/tablo_kalibrasyon_duyarlilik.csv`.
+      > **Not (23 Aralık):** `scripts/backtest.py` (hesap: `quant/backtest/calibration.py`) → `tablo_kalibrasyon_duyarlilik.csv`. Dört yöntem aynı
+      > 24 çeyrekte; k her çeyrekte yalnızca geçmişten. (b)'nin yorumu: k = max(ortanca, k95); k95 = geçmiş günlerin |z| 95. yüzdeliği / 2.
+      >
+      > | Üç enstrüman ortalaması | ±1σ (hedef 68.3) | ±2σ (hedef 95.4) | ±1σ genişliği |
+      > |---|---|---|---|
+      > | ham (k = 1) | 72.0 | 96.8 | %33.6 |
+      > | ortanca (şu anki) | 64.1 | 91.7 | %27.0 |
+      > | (a) yarı yol | 68.3 | 94.8 | %30.2 |
+      > | (b) kırpılmış | 70.0 | 95.2 | %35.7 |
+      >
+      > - (a)'nın 68.3 ortalaması yanıltıcı: Brent 62.7, Nasdaq 67.8, Altın 74.4; hatalar birbirini götürüyor.
+      > - (b) Brent'te bandı ham banttan da geniş yapıyor (%63.1'e karşı %52.8; k en fazla 2.64, COVID çeyreği yüzünden); Altında ortancayla aynı.
+      > - **Karar Mert'in; yöntem değiştirilmedi** (ortanca hâlâ geçerli). Aynı veride seçim yapmak aşırı uyum riski taşır.
 
 ## Öncelik 2 (25 Aralık)
 

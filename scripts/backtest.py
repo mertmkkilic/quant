@@ -6,6 +6,7 @@ Kullanım:
 Çıktılar: data/backtest/ (ceyrekler.csv, ozet.csv, grafikler)
           data/report_figures/ (sekil_01_kapsama, sekil_02_oynaklik, sekil_03_hata; 300 dpi)
           data/report_tables/tablo_backtest_ozet.csv (çeyrek bazında ham ve kalibre kapsama)
+          data/report_tables/tablo_kalibrasyon_duyarlilik.csv (dört k yönteminin karşılaştırması)
 """
 
 from __future__ import annotations
@@ -21,6 +22,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
+from quant.backtest.calibration import compare_methods, sensitivity_table
 from quant.backtest.walkforward import quarters_frame, run_instrument, summarize
 from quant.config import DATA_DIR, FIGURE_DIR, INSTRUMENTS, TABLE_DIR
 from quant.data.adjusted import fetch_adjusted
@@ -28,7 +30,7 @@ from quant.data.prices import fetch_closes
 from quant.forecast.chart import BAND_INNER, BURGUNDY, GRID, INK, MUTED, NAVY, REPORT_DPI, SLATE
 
 OUT = DATA_DIR / "backtest"
-LABEL_BOX = {"facecolor": "white", "edgecolor": "none", "pad": 1.0}  # hedef çizgisi sayının üstünden geçmesin
+LABEL_BOX = {"facecolor": "white", "edgecolor": "none", "pad": 0.3}  # hedef çizgisi sayının üstünden geçmesin
 
 
 def _style(ax):
@@ -55,9 +57,9 @@ def chart_coverage(summary: pd.DataFrame, path, dpi=150):
         ax.bar([i + w / 2 for i in x], summary[col_cal], w, color=NAVY, label="Kalibre σ")
         ax.axhline(nominal, color=BURGUNDY, linestyle="--", linewidth=1.2, label="Hedef oran")
         for i, (v1, v2) in enumerate(zip(summary[col], summary[col_cal])):
-            ax.text(i - w / 2, v1 + 1, f"{v1:.0f}", ha="center", fontsize=8.5, color=INK, bbox=LABEL_BOX, zorder=5)
+            ax.text(i - w / 2, v1 + 1.8, f"{v1:.0f}", ha="center", fontsize=8.5, color=INK, bbox=LABEL_BOX, zorder=5)
             if v2 == v2:
-                ax.text(i + w / 2, v2 + 1, f"{v2:.0f}", ha="center", fontsize=8.5, color=INK, bbox=LABEL_BOX, zorder=5)
+                ax.text(i + w / 2, v2 + 1.8, f"{v2:.0f}", ha="center", fontsize=8.5, color=INK, bbox=LABEL_BOX, zorder=5)
         ax.set_xticks(list(x), names)
         ax.set_ylim(0, 105)
         ax.set_ylabel("Fiyatın bant içinde kaldığı günler (%)", color=MUTED, fontsize=9)
@@ -157,6 +159,8 @@ def main() -> int:
     quarters.to_csv(OUT / "ceyrekler.csv", index=False, float_format="%.5f")
     summary.to_csv(OUT / "ozet.csv", index=False, float_format="%.3f")
     report_table(quarters).to_csv(TABLE_DIR / "tablo_backtest_ozet.csv", index=False, float_format="%.2f")
+    sens = sensitivity_table(compare_methods(results))
+    sens.to_csv(TABLE_DIR / "tablo_kalibrasyon_duyarlilik.csv", index=False, float_format="%.3f")
     for i, (draw, data, name) in enumerate([(chart_coverage, summary, "kapsama"), (chart_vol, quarters, "oynaklik"),
                                             (chart_error, summary, "hata")], start=1):
         draw(data, OUT / f"{name}.png")
@@ -178,6 +182,8 @@ def main() -> int:
     for _, s in summary.iterrows():
         print(f"{INSTRUMENTS[s['instrument']].name:<14}{s['mae_v0_pct']:>8.1f}%{s['mae_v1_pct']:>8.1f}%"
               f"{s['mae_flat_pct']:>10.1f}%")
+    print("\nKALİBRASYON DUYARLILIĞI (ölçüm; seçim yapılmaz)")
+    print(sens.round(2).to_string(index=False))
     print("\nÇıktılar: data/backtest/ (ceyrekler.csv, ozet.csv, kapsama.png, oynaklik.png, hata.png)")
     return 0
 
