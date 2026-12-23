@@ -66,7 +66,7 @@ uv run python scripts/track.py --label baslangic          # canlı takip (27 Kas
 uv run python scripts/backtest.py                         # 2020–2026 geçmiş testi
 uv run python scripts/replay.py --anchor 2026-08-31       # geriye dönük deneme
 uv run python scripts/navigate.py --episodes data/replay/2026-08-31/episodes.json
-uv run python scripts/gazeteci.py --date YYYY-MM-DD       # maliyetli: ~0.86 USD/gün
+uv run python scripts/gazeteci.py --date YYYY-MM-DD       # maliyetli: günde yaklaşık 1.9 USD (ölçülen)
 ```
 
 ## Mevcut durum (23 Aralık 2026)
