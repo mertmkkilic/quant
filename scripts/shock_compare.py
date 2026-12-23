@@ -20,7 +20,7 @@ from quant.config import FORECAST_DIR, JOURNAL_DIR, REPLAY_DIR, TABLE_DIR
 
 def merge_shocks(live: pd.DataFrame, replay: pd.DataFrame, sigma_live: float, sigma_replay: float) -> pd.DataFrame:
     """Ortak günler. z5_canli ilk 4 gün boştur: 5 günlük getiri için çapadan sonra 5 işlem günü gerekir."""
-    m = live.join(replay, lsuffix="_canli", rsuffix="_replay", how="inner")
+    m = live.add_suffix("_canli").join(replay.add_suffix("_replay"), how="inner")
     return pd.DataFrame({
         "getiri_yuzde": m["ret_1d_pct_canli"],
         "sigma_canli_yuzde": sigma_live * 100, "sigma_replay_yuzde": sigma_replay * 100,

@@ -97,8 +97,11 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
       ilgili enstrümanda olay öncesi (−10…−1 gün), olay günü (0) ve sonrası (+1…+5) günlük şok z'lerinin
       toplamı. Olay kategorisine göre ortalama (bilanço, merkez bankası, jeopolitik, siyaset, makro veri).
       Soru: "Piyasa olayı önceden mi fiyatlıyor?" Çıktı: `tablo_olay_pencereleri.csv` + `sekil_olay_pencereleri.png`.
-- [ ] **Kontrat geçişi örnek şekli:** Brent ham ve düzeltilmiş seri, 20 Ekim – 10 Aralık 2026, 2 Kasım ve
+- [x] **Kontrat geçişi örnek şekli:** Brent ham ve düzeltilmiş seri, 20 Ekim – 10 Aralık 2026, 2 Kasım ve
       1 Aralık işaretli; altında ham/ikizden/sıçrama değerleri. `sekil_kontrat_gecisi.png`.
+      > **Not (23 Aralık):** `scripts/roll_figure.py` → `sekil_kontrat_gecisi.png`, `tablo_kontrat_gecisi.csv`. 2 Kasım: ham −%10.94, ikizden
+      > −%6.57, sıçrama −%4.68; 1 Aralık: −%0.91, +%4.32, −%5.01. İki seri 20 Ekim'de eşit; 10 Aralık'ta ham 90.18, düzeltilmiş 99.59.
+      > Düzeltilmiş seviye kote edilen bir fiyat değildir, yalnızca getirileri doğru göstermek içindir.
 
 ## Öncelik 3 (zaman kalırsa; 26 Aralık sabahı Mert'le karar)
 
