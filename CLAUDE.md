@@ -72,8 +72,9 @@ uv run python scripts/gazeteci.py --date YYYY-MM-DD       # maliyetli: ~0.86 USD
 ## Mevcut durum (23 Aralık 2026)
 
 - Canlı takip: 27 Kasım'dan bu yana şok yok, bant dışı yok. Nasdaq Mert'in hedefine %36 yol aldı.
-- Geçmiş testi (28 çeyrek × 3): ±1σ kapsama ham 67/73/78 → kalibre 59/64/70 (Brent/Nasdaq/Altın, hedef 68);
-  ±2σ ham 95/96/99 → kalibre 89/89/97 (hedef 95); kalibre bant %30–40 daha dar.
+- Geçmiş testi (28 çeyrek × 3; ham–kalibre karşılaştırması aynı 24 çeyrekte, sıra Brent/Nasdaq/Altın):
+  ±1σ kapsama ham 66/72/78 → kalibre 59/64/70 (hedef 68); ±2σ ham 96/96/99 → kalibre 89/89/97 (hedef 95);
+  kalibre bant %22/%22/%13 daha dar. Karar (Mert, 23 Aralık): ortanca kalır, alternatifler duyarlılık analizidir.
   Çeyrek sonu ortalama mutlak hata: Brent'te "trend yok" en iyi; Nasdaq ve altında v1 çok az önde.
 - Kontrat düzeltmesi doğrulandı: 2 Kasım Brent ham −%10.94 → düzeltilmiş −%6.57 (AP −%7.6); 1 Aralık −%0.91 → +%4.32.
 - Geriye dönük deneme (31 Ağustos): parmak izi 0/7; navigasyon 3 ONAY + 1 doğru neden (veri sorunlu);

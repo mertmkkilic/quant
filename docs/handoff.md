@@ -27,7 +27,7 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
       >   epizoda "yakın tarih" diye eşlendi; kök neden (İran) aynı ama tetikleyici farklı (Trump röportajı) ve Denetçi bu rotayı incelemedi.
       >   Bu vaka sayılmazsa: 0/6, 3/6, 5/6.
       > - Etiket dosyasındaki elle sayım "ilk iki rotada 5/7" diyor, otomatik kural 6/7 buluyor. Kural: rotanın kök hikâyesi, Denetçi'nin
-      >   düzeltilmiş açıklamasındaki hikâye mi (`data/labels/navigasyon_kokleri_2026-08-31.json`). **Mert bu dosyayı onaylamalı.**
+      >   düzeltilmiş açıklamasındaki hikâye mi (`data/labels/navigasyon_kokleri_2026-08-31.json`). Mert onayladı (23 Aralık).
       > - Aralık'ta 3 yeni Nasdaq şoku var (30 Kasım, 10 ve 17 Aralık), **etiketsiz** ve orana katılmadı. Navigasyon güveni ≤ 0.10, çünkü
       >   olay arşivinde 1 Aralık'tan sonrası yok.
 - [x] **Rapor şekilleri (geçmiş testi):** mevcut `data/backtest/*.png` grafiklerini 300 dpi ve numaralı adlarla
@@ -59,7 +59,7 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
       >
       > - (a)'nın 68.3 ortalaması yanıltıcı: Brent 62.7, Nasdaq 67.8, Altın 74.4; hatalar birbirini götürüyor.
       > - (b) Brent'te bandı ham banttan da geniş yapıyor (%63.1'e karşı %52.8; k en fazla 2.64, COVID çeyreği yüzünden); Altında ortancayla aynı.
-      > - **Karar Mert'in; yöntem değiştirilmedi** (ortanca hâlâ geçerli). Aynı veride seçim yapmak aşırı uyum riski taşır.
+      > - **Karar (Mert, 23 Aralık): ortanca kalıyor**, alternatifler raporda duyarlılık analizi. Aynı veride seçim yapmak aşırı uyum riski taşır.
 
 ## Öncelik 1b (Baş analistten, 23 Aralık akşamı)
 
@@ -71,7 +71,8 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
       toplam ~2.6 USD. **Mert onay vermeden çalıştırma.** Sonra navigasyonu bu üç epizod için yeniden çalıştır.
 - [x] `.gitignore` dosyasına `*.docx` ve `*.pdf` ekle (TÜBİTAK şablonu ve rapor taslakları public repoya girmesin).
       > **Not (23 Aralık):** eklendi.
-- [ ] CLAUDE.md "Mevcut durum" bölümündeki eski "%30–40 daralma" ifadesini senin düzelttiğin aynı-24-çeyrek sayılarıyla değiştir.
+- [x] CLAUDE.md "Mevcut durum" bölümündeki eski "%30–40 daralma" ifadesini senin düzelttiğin aynı-24-çeyrek sayılarıyla değiştir.
+      > **Not (23 Aralık):** değiştirildi: %22/%22/%13 (kaynak `data/backtest/ozet.csv`).
 
 ## Öncelik 2 (25 Aralık)
 
