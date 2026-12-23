@@ -43,7 +43,7 @@
       "mert_kaynak": "https://www.forexfactory.com/calendar?day=dec10.2026",
       "kor_etiket": false,
       "kor_aciklama": "Hayır (Gazeteci sonucu görülmüştü)",
-      "analist_notu": "**10 Aralık: veri açıklandı ama sürpriz yok.**\n- ForexFactory: Çekirdek TÜFE aylık %0.2 (beklenti %0.2), yıllık %2.9 (beklenti %2.9); TÜFE aylık −%0.1 (beklenti −%0.1), yıllık %3.7 (beklenti %3.7);\n  işsizlik başvuruları 193 bin (beklenti 192 bin). Dört enflasyon verisinin hepsi beklentiyle **aynı**.\n- Piyasa veriye değil sürprize tepki verir; beklentiyle aynı veri −%3.25'lik bir günü tek başına açıklamaz. Gazeteci de ilk açıklamaya\n  bu veriyi koymuştu (güven 0.55); **insan ve yapay zekâ aynı hatayı yapmış olabilir**.\n- Küçük düzeltme: TÜFE'yi Fed değil ABD Çalışma İstatistikleri Bürosu (BLS) açıklar.\n- Durum: **açıklanamadı / belirsiz**. Aday: Gazeteci'nin ikinci açıklaması (yapay zekâ harcama endişesi, 0.37); navigasyonun önerdiği\n  Buffett haberi seans sonuna doğru geldiği için günün tamamını açıklayamaz."
+      "analist_notu": "**10 Aralık: veri açıklandı ama sürpriz yok.**\n- ForexFactory: Çekirdek TÜFE aylık %0.2 (beklenti %0.2), yıllık %2.9 (beklenti %2.9); TÜFE aylık −%0.1 (beklenti −%0.1), yıllık %3.7 (beklenti %3.7);\n  işsizlik başvuruları 193 bin (beklenti 192 bin). Dört enflasyon verisinin hepsi beklentiyle **aynı**.\n- Piyasa veriye değil sürprize tepki verir; beklentiyle aynı veri −%3.25'lik bir günü tek başına açıklamaz. Gazeteci de ilk açıklamaya\n  bu veriyi koymuştu (güven 0.55); **insan ve yapay zekâ aynı hatayı yapmış olabilir**.\n- Küçük düzeltme: TÜFE'yi Fed değil ABD Çalışma İstatistikleri Bürosu (BLS) açıklar.\n- Durum: **açıklanamadı / belirsiz**. Aday: Gazeteci'nin ikinci açıklaması (yapay zekâ harcama endişesi, 0.37).\n  Yenilenen navigasyonun sonucu: rota 1 enflasyon verisi (0.55), rota 2 yapay zekâ harcama endişesi (0.37)."
     },
     {
       "episode_id": "NAS100-SOK-20261217",
@@ -63,7 +63,7 @@
     }
   ],
   "kaynak_dosya": "docs/mert_girdileri.md (3. ve 4. bölüm)",
-  "analist_genel_sonuc": "**Raporda kullanılacak sonuç:** Kör etiketlenen tek vakada (17 Aralık) insan uzmanın ilk adayları yön ve sürpriz testini geçemedi;\niki vakada (10 Aralık, 17 Aralık) piyasanın **veriye değil sürprize** tepki verdiği görüldü. Bu, projenin şok tanımıyla (beklenen ve gerçekleşen farkı)\ntutarlı bir bulgudur.",
+  "analist_genel_sonuc": "**Raporda kullanılacak sonuç:** Kör etiketlenen tek vakada (17 Aralık) insan uzmanın ilk adayları yön ve sürpriz testini geçemedi;\niki vakada (10 Aralık, 17 Aralık) beklentiyle aynı gelen verinin hareketi açıklamadığı görüldü;\nbu, piyasanın sürprize tepki verdiği fikriyle uyumludur ama kanıtlamaz. Bu, projenin şok tanımıyla (beklenen ve gerçekleşen farkı)\ntutarlı bir bulgudur.",
   "oncul_olay": {
     "instrument": "BRENT",
     "hareket_tarihi": "2026-12-01",
