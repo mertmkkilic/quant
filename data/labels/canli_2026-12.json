@@ -1,13 +1,14 @@
 {
-  "description": "30 Kasım – 17 Aralık 2026 Nasdaq-100 şokları için etiket şablonu. Şoklar 31 Ağustos çapalı geriye dönük denemeden gelir; canlı takip (27 Kasım çapası, daha yüksek σ) aynı günlerde şok saymıyor.",
-  "durum": "Mert'in etiketlerini bekliyor",
+  "description": "30 Kasım – 17 Aralık 2026 Nasdaq-100 şokları için etiketler. Şoklar 31 Ağustos çapalı geriye dönük denemeden gelir; canlı takip (27 Kasım çapası, daha yüksek σ) aynı günlerde şok saymıyor.",
+  "durum": "Mert etiketledi (23 Aralık 2026); analist denetimi ayrı alanda",
   "alanlar": {
     "hareket_yuzde": "pencere_gun günlük toplam hareket",
     "z_replay": "31 Ağustos denemesinin z'si (şok eşiği 2.5)",
     "z_canli": "canlı takibin aynı penceredeki z'si; null: 27 Kasım'dan bu yana 5 işlem günü henüz geçmemişti",
-    "mert_neden": "asıl neden",
-    "mert_guven": "yüksek / orta / düşük",
-    "mert_kaynak": "bağlantı(lar)"
+    "mert_*": "Mert'in metni, birebir; değiştirilmez",
+    "kor_etiket": "true: Mert, yapay zekânın sonucunu görmeden etiketledi",
+    "analist_notu": "Baş analistin (yapay zekâ) denetimi, birebir; Mert'in etiketini değiştirmez",
+    "oncul_olay": "şoktan önce gelen ve onu hazırlayan olay; şok etiketi değildir, isabet oranına girmez"
   },
   "labels": [
     {
@@ -19,11 +20,14 @@
       "gunluk_getiri_yuzde": 1.27,
       "z_replay": 2.59,
       "z_canli": null,
-      "mert_neden": "",
-      "mert_guven": "",
-      "mert_kaynak": "",
+      "mert_neden": "ABD Merkez Kuvvetler Komutanlığı, Hürmüz'de mayın döşemeye çalıştığı belirtilen İran'a ait insansız deniz aracını vurduğunu duyurdu; ABD–İran gerilimi yeniden gündeme geldi",
+      "mert_guven": "orta/yüksek",
+      "mert_kaynak": "https://zha.com.tr/haber/30-kasim-2026da-turkiyede-ve-dunyada-neler-oldu",
       "ortusen_epizod": "NAS100-SOK-20261123",
-      "not": "ÇİFT SAYIM: bu şok 5 günlük pencereden geliyor (20 Kasım kapanışı → 30 Kasım kapanışı, +%8.14) ve 23 Kasım epizoduyla örtüşüyor. Yalnızca 23 Kasım günü +%6.86; 23 Kasım kapanışından 30 Kasım'a kalan hareket +%1.19. Büyük kısmı 23 Kasım'da zaten etiketli olan olaydır (Huang'ın CEO'luğa dönüşü), bağımsız yeni bir vaka değildir; isabet oranlarında 23 Kasım'la birlikte iki kez sayılmamalı."
+      "not": "ÇİFT SAYIM: bu şok 5 günlük pencereden geliyor (20 Kasım kapanışı → 30 Kasım kapanışı, +%8.14) ve 23 Kasım epizoduyla örtüşüyor. Yalnızca 23 Kasım günü +%6.86; 23 Kasım kapanışından 30 Kasım'a kalan hareket +%1.19. Büyük kısmı 23 Kasım'da zaten etiketli olan olaydır (Huang'ın CEO'luğa dönüşü), bağımsız yeni bir vaka değildir; isabet oranlarında 23 Kasım'la birlikte iki kez sayılmamalı.",
+      "kor_etiket": false,
+      "kor_aciklama": "Hayır (Gazeteci sonucu görülmüştü)",
+      "analist_notu": "**30 Kasım: etiket doğru, ama başka bir enstrüman için.**\n- Yön uyumsuz: ABD–İran gerilimi Nasdaq'ı düşürmesi beklenen bir haber; Nasdaq'ın 5 günlük hareketi yukarı (+%8.14)\n  ve büyük kısmı 23 Kasım'daki Huang dönüşünden (+%6.9) geliyor (çift sayım riski).\n- Ancak olay, **Brent'in 1 Aralık hareketinin öncülü**: 30 Kasım'da CENTCOM mayın döşeyen aracı vurdu; 1 Aralık'ta İran,\n  Hürmüz'den çıkan üç tankerin mayına çarptığını açıkladı ve Brent vadeli +%4.81 kapandı (Gazeteci, `data/events/daily/2026-12-01.json`,\n  `EVT-20261201-hurmuz-tanker-mayin`). Kontrat düzeltmeli Brent 1 Aralık +%4.32.\n- Bu, navigasyon fikrinin canlı örneği: kök STORY-iran-war → kanal (Hürmüz'de mayın, 30 Kasım) → tetikleyici (tankerler mayına çarptı, 1 Aralık) → Brent.\n- Öneri: Mert'in etiketi Brent 1 Aralık için **\"kanal/öncül olay\"** olarak kaydedilsin; Nasdaq 30 Kasım \"23 Kasım epizodunun uzantısı\" olarak kalsın."
     },
     {
       "episode_id": "NAS100-SOK-20261210",
@@ -34,9 +38,12 @@
       "gunluk_getiri_yuzde": -3.25,
       "z_replay": -2.67,
       "z_canli": -1.57,
-      "mert_neden": "",
-      "mert_guven": "",
-      "mert_kaynak": ""
+      "mert_neden": "Enflasyon ve işsizlik verilerinin açıklanması",
+      "mert_guven": "yüksek",
+      "mert_kaynak": "https://www.forexfactory.com/calendar?day=dec10.2026",
+      "kor_etiket": false,
+      "kor_aciklama": "Hayır (Gazeteci sonucu görülmüştü)",
+      "analist_notu": "**10 Aralık: veri açıklandı ama sürpriz yok.**\n- ForexFactory: Çekirdek TÜFE aylık %0.2 (beklenti %0.2), yıllık %2.9 (beklenti %2.9); TÜFE aylık −%0.1 (beklenti −%0.1), yıllık %3.7 (beklenti %3.7);\n  işsizlik başvuruları 193 bin (beklenti 192 bin). Dört enflasyon verisinin hepsi beklentiyle **aynı**.\n- Piyasa veriye değil sürprize tepki verir; beklentiyle aynı veri −%3.25'lik bir günü tek başına açıklamaz. Gazeteci de ilk açıklamaya\n  bu veriyi koymuştu (güven 0.55); **insan ve yapay zekâ aynı hatayı yapmış olabilir**.\n- Küçük düzeltme: TÜFE'yi Fed değil ABD Çalışma İstatistikleri Bürosu (BLS) açıklar.\n- Durum: **açıklanamadı / belirsiz**. Aday: Gazeteci'nin ikinci açıklaması (yapay zekâ harcama endişesi, 0.37); navigasyonun önerdiği\n  Buffett haberi seans sonuna doğru geldiği için günün tamamını açıklayamaz."
     },
     {
       "episode_id": "NAS100-SOK-20261217",
@@ -47,9 +54,28 @@
       "gunluk_getiri_yuzde": 4.39,
       "z_replay": 3.31,
       "z_canli": 2.05,
-      "mert_neden": "",
-      "mert_guven": "",
-      "mert_kaynak": ""
+      "mert_neden": "ECB yılın son toplantısında faizi 25 baz puan artırdı; ayrıca Trump'ın Epstein belgeleri yasasını vetosu ve Kongre'nin vetoyu aşması. \"Piyasaları çok etkiler mi bilmiyorum\"",
+      "mert_guven": "düşük/orta (Mert kendisi emin değil)",
+      "mert_kaynak": "https://www.forexfactory.com/calendar?day=dec17.2026 ; https://zha.com.tr/haber/17-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri",
+      "kor_etiket": true,
+      "kor_aciklama": "Evet",
+      "analist_notu": "**17 Aralık: Mert'in adayları yön ve sürpriz testinden geçmiyor; daha güçlü bir aday var.**\n- ECB: ana refinansman faizi %2.90 (beklenti %2.90) → sürpriz yok; ayrıca faiz artışı hisseleri yükseltmez, düşürür.\n- Epstein vetosu: siyasi, Nasdaq'ı +%4.39 taşıyacak bir piyasa kanalı yok.\n- Daha güçlü aday: **iki gün üst üste beklentinin çok altında gelen ABD verisi**.\n  - 16 Aralık: Öncü imalat PMI 52.2 (beklenti 54.0), öncü hizmet PMI 51.7 (beklenti 54.5), sanayi üretimi −%0.1 (beklenti +%0.1).\n  - 17 Aralık: Philadelphia Fed endeksi 2.3 (beklenti 12.3), konut başlangıçları 1.19M (beklenti 1.26M), inşaat izinleri 1.19M (beklenti 1.31M).\n  - Mekanizma: zayıf veri → Fed'in faiz artırma olasılığı düşer → teknoloji hisseleri (faize en duyarlı grup) yükselir (\"kötü haber iyi haberdir\").\n  - Fed'in o hafta toplantısı yok (16 Aralık takviminde FOMC kararı bulunmuyor).\n- Bu bir **aday**, kanıtlanmış neden değil: aynı gün başka bir teknoloji haberi olup olmadığı kontrol edilmedi (Gazeteci kredisi bitti)."
     }
-  ]
+  ],
+  "kaynak_dosya": "docs/mert_girdileri.md (3. ve 4. bölüm)",
+  "analist_genel_sonuc": "**Raporda kullanılacak sonuç:** Kör etiketlenen tek vakada (17 Aralık) insan uzmanın ilk adayları yön ve sürpriz testini geçemedi;\niki vakada (10 Aralık, 17 Aralık) piyasanın **veriye değil sürprize** tepki verdiği görüldü. Bu, projenin şok tanımıyla (beklenen ve gerçekleşen farkı)\ntutarlı bir bulgudur.",
+  "oncul_olay": {
+    "instrument": "BRENT",
+    "hareket_tarihi": "2026-12-01",
+    "duzeltilmis_getiri_yuzde": 4.32,
+    "z_canli": 1.4,
+    "sok_mu": false,
+    "oncul_tarihi": "2026-11-30",
+    "mert_neden": "ABD Merkez Kuvvetler Komutanlığı, Hürmüz'de mayın döşemeye çalıştığı belirtilen İran'a ait insansız deniz aracını vurduğunu duyurdu; ABD–İran gerilimi yeniden gündeme geldi",
+    "mert_guven": "orta/yüksek",
+    "mert_kaynak": "https://zha.com.tr/haber/30-kasim-2026da-turkiyede-ve-dunyada-neler-oldu",
+    "bagli_olay": "EVT-20261201-hurmuz-tanker-mayin",
+    "hikaye": "STORY-iran-war",
+    "not": "Mert bu etiketi Nasdaq 30 Kasım için verdi; Brent 1 Aralık'a öncül olay olarak bağlanması baş analistin önerisi ve Mert'in kararıdır."
+  }
 }

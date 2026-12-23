@@ -76,7 +76,8 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
 - [x] **Gazeteci: 3 canlı Nasdaq şoku** (30 Kasım, 10 Aralık, 17 Aralık). `scripts/gazeteci.py --date ...` her gün için yaklaşık 0.86 USD,
       toplam ~2.6 USD. **Mert onay vermeden çalıştırma.** Sonra navigasyonu bu üç epizod için yeniden çalıştır.
       > **Not (23 Aralık):** 30 Kasım ve 10 Aralık tamam; 17 Aralık API kredisi bittiği için çalışmadı. **Karar (Mert): kredi yüklenmeyecek**,
-      > 17 Aralık'ı Mert etiketleyecek. Şablon: `data/labels/canli_2026-12.json` (3 şok; `mert_neden`, `mert_guven`, `mert_kaynak` boş).
+      > 17 Aralık'ı Mert etiketleyecek. Şablon: `data/labels/canli_2026-12.json` (3 şok; Mert'in etiketleri
+      > birebir, analist denetimi `analist_notu` alanında; 30 Kasım etiketi Brent 1 Aralık için `oncul_olay`).
       > - **Çift sayım:** 30 Kasım şoku 23 Kasım epizoduyla örtüşüyor (5 günlük +%8.14'ün +%6.86'sı 23 Kasım); bağımsız vaka sayılmamalı.
       > - **Maliyet tahminin iki katı:** 1.94 + 1.85 = 3.79 USD (gün başı 0.86 bekleniyordu; girdi 278 bin yerine ~790 bin token). Deftere göre
       >   bu ay 4.64 / 15 USD; yarıda kalan çağrının olası ücreti defterde yok.
