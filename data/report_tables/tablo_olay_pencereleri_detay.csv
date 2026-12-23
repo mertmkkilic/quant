@@ -1,0 +1,68 @@
+gun,kategori,enstruman,olaylar,z_oncesi,z_olay,z_sonrasi,yonlu_oncesi,yonlu_sonrasi
+2026-01-28,merkez_bankasi,NAS100,EVT-20260128-fomc-sabit,0.236,0.247,-3.237,0.236,-3.237
+2026-01-28,merkez_bankasi,XAUUSD,EVT-20260128-fomc-sabit,6.034,2.039,-1.906,6.034,-1.906
+2026-03-02,jeopolitik,BRENT,EVT-20260228-abd-israil-iran-saldirisi,2.395,1.330,4.627,2.395,4.627
+2026-03-02,jeopolitik,XAUUSD,EVT-20260228-abd-israil-iran-saldirisi,2.697,0.576,-1.825,2.697,-1.825
+2026-03-18,merkez_bankasi,NAS100,EVT-20260318-fomc-sabit,-0.058,-0.930,-0.695,0.058,0.695
+2026-03-18,merkez_bankasi,XAUUSD,EVT-20260318-fomc-sabit,-1.211,-1.283,-4.096,1.211,4.096
+2026-04-07,jeopolitik,BRENT,EVT-20260407-iki-haftalik-ateskes,2.122,-0.075,-2.263,-2.122,2.263
+2026-04-07,jeopolitik,XAUUSD,EVT-20260407-iki-haftalik-ateskes,0.333,0.000,1.596,0.333,1.596
+2026-04-29,merkez_bankasi,NAS100,EVT-20260429-fomc-sabit-4-muhalif,3.136,0.398,3.535,3.136,3.535
+2026-04-29,merkez_bankasi,XAUUSD,EVT-20260429-fomc-sabit-4-muhalif,-3.017,-0.620,1.643,3.017,-1.643
+2026-05-22,merkez_bankasi,NAS100,EVT-20260522-warsh-yemin,1.893,0.295,2.386,1.893,2.386
+2026-05-22,merkez_bankasi,XAUUSD,EVT-20260522-warsh-yemin,-2.220,-0.275,-0.255,2.220,0.255
+2026-06-17,jeopolitik,BRENT,EVT-20260617-abd-iran-gecici-mutabakat,-5.701,0.223,-1.810,-5.701,-1.810
+2026-06-17,jeopolitik,XAUUSD,EVT-20260617-abd-iran-gecici-mutabakat,-2.399,0.390,-4.622,-2.399,-4.622
+2026-06-17,merkez_bankasi,NAS100,EVT-20260617-fomc-warsh-ilk,-2.310,-0.587,-0.497,2.310,0.497
+2026-06-17,merkez_bankasi,XAUUSD,EVT-20260617-fomc-warsh-ilk,-2.399,0.390,-4.622,-2.399,-4.622
+2026-07-13,jeopolitik,BRENT,EVT-20260713-abd-saldirilari-yeniden,0.752,3.255,1.898,0.752,1.898
+2026-07-13,jeopolitik,XAUUSD,EVT-20260713-abd-saldirilari-yeniden,0.827,-1.763,0.060,-0.827,-0.060
+2026-07-29,merkez_bankasi,NAS100,EVT-20260729-fomc-3-artirim-oyu,-3.792,-1.153,4.700,3.792,-4.700
+2026-07-29,merkez_bankasi,XAUUSD,EVT-20260729-fomc-3-artirim-oyu,-0.562,-0.038,4.294,0.562,-4.294
+2026-08-17,jeopolitik,BRENT,EVT-20260817-mou-suresi-doldu,0.531,0.840,0.492,0.531,0.492
+2026-08-17,jeopolitik,XAUUSD,EVT-20260817-mou-suresi-doldu,5.078,0.542,3.015,5.078,3.015
+2026-08-31,jeopolitik,BRENT,EVT-20260831-hurmuz-catisma,0.255,0.479,2.756,0.255,2.756
+2026-08-31,jeopolitik,XAUUSD,EVT-20260831-hurmuz-catisma,1.419,-0.677,-0.613,-1.419,0.613
+2026-09-11,makro_veri,NAS100,EVT-20260911-tufe-agustos,-0.344,0.617,0.672,-0.344,0.672
+2026-09-11,makro_veri,XAUUSD,EVT-20260911-tufe-agustos,-3.287,0.020,0.202,-3.287,0.202
+2026-09-16,merkez_bankasi,NAS100,EVT-20260916-fomc-artirim,-1.381,0.018,4.004,-1.381,4.004
+2026-09-16,merkez_bankasi,XAUUSD,EVT-20260916-fomc-artirim,-2.064,0.740,-1.119,-2.064,-1.119
+2026-10-14,makro_veri,NAS100,EVT-20261014-tufe-eylul; EVT-20261014-cpi-eylul,0.450,-1.535,-0.486,-0.450,0.486
+2026-10-14,makro_veri,XAUUSD,EVT-20261014-tufe-eylul; EVT-20261014-cpi-eylul,-0.049,-1.204,0.709,0.049,-0.709
+2026-10-28,merkez_bankasi,NAS100,EVT-20261028-fomc-sabit-2-artirim-oyu; EVT-20261028-fomc-sabit,-2.555,0.347,-3.107,-2.555,-3.107
+2026-10-28,merkez_bankasi,XAUUSD,EVT-20261028-fomc-sabit-2-artirim-oyu; EVT-20261028-fomc-sabit,-1.876,-0.398,-0.015,1.876,0.015
+2026-10-29,makro_veri,NAS100,EVT-20261029-gsyh-3c-oncu-ve-pce,-0.673,-0.926,-6.337,0.673,6.337
+2026-10-29,makro_veri,XAUUSD,EVT-20261029-gsyh-3c-oncu-ve-pce,-1.070,-0.346,0.983,1.070,-0.983
+2026-10-30,bilanco,NAS100,EVT-20261030-intel-amazon-bilanco; EVT-20261030-intel-amazon-ai-capex,-1.563,-2.221,-3.559,1.563,3.559
+2026-11-02,jeopolitik,BRENT,EVT-20261102-katar-arabuluculugu,2.003,-1.845,-3.223,-2.003,3.223
+2026-11-02,jeopolitik,XAUUSD,EVT-20261102-katar-arabuluculugu,-4.985,1.091,2.238,-4.985,2.238
+2026-11-02,bilanco,NAS100,EVT-20261102-apple-bilanco,-2.029,-0.781,-1.218,2.029,1.218
+2026-11-03,siyaset,NAS100,EVT-20261103-ara-secim,-3.490,0.348,-1.896,-3.490,-1.896
+2026-11-04,jeopolitik,BRENT,EVT-20261104-petrol-iran-savas-sonu-beklentisi,0.182,-2.333,-0.520,-0.182,0.520
+2026-11-04,jeopolitik,XAUUSD,EVT-20261104-petrol-iran-savas-sonu-beklentisi,-3.700,2.035,-1.136,-3.700,-1.136
+2026-11-06,makro_veri,NAS100,EVT-20261106-istihdam-ekim,-5.539,0.557,1.625,-5.539,1.625
+2026-11-06,makro_veri,XAUUSD,EVT-20261106-istihdam-ekim,0.479,-0.579,-3.108,-0.479,3.108
+2026-11-09,jeopolitik,BRENT,EVT-20261109-trump-yeni-saldiri-olasi-degil,-3.173,-1.641,-0.042,3.173,0.042
+2026-11-09,jeopolitik,XAUUSD,EVT-20261109-trump-yeni-saldiri-olasi-degil,0.755,0.591,-4.238,0.755,-4.238
+2026-11-10,makro_veri,NAS100,EVT-20261110-tufe-ekim; EVT-20261110-cpi-ekim-ve-waller,-4.027,-0.329,-1.418,4.027,1.418
+2026-11-10,makro_veri,XAUUSD,EVT-20261110-tufe-ekim; EVT-20261110-cpi-ekim-ve-waller,0.852,-1.318,-2.745,-0.852,2.745
+2026-11-10,jeopolitik,BRENT,EVT-20261110-abu-dabi-gorusmeleri,-4.607,-0.326,0.525,4.607,-0.525
+2026-11-10,jeopolitik,XAUUSD,EVT-20261110-abu-dabi-gorusmeleri,0.852,-1.318,-2.745,-0.852,2.745
+2026-11-12,jeopolitik,BRENT,EVT-20261112-trump-anlasmaya-gerek-yok,-4.426,1.005,-1.291,-4.426,-1.291
+2026-11-12,jeopolitik,XAUUSD,EVT-20261112-trump-anlasmaya-gerek-yok,-1.151,-1.916,-3.138,1.151,3.138
+2026-11-16,siyaset,NAS100,EVT-20261116-uzaktan-erisim-cip-kurali,-1.935,-1.463,-1.409,1.935,1.409
+2026-11-18,bilanco,NAS100,EVT-20261117-nvidia-bilanco,-3.313,0.195,-2.414,-3.313,-2.414
+2026-11-18,merkez_bankasi,NAS100,EVT-20261118-fomc-tutanaklari,-3.313,0.195,-2.414,-3.313,-2.414
+2026-11-18,merkez_bankasi,XAUUSD,EVT-20261118-fomc-tutanaklari,-1.365,-1.929,-3.350,1.365,3.350
+2026-11-25,makro_veri,NAS100,EVT-20261125-gsyh-revizyon-pce,-3.358,-0.279,2.736,3.358,-2.736
+2026-11-25,makro_veri,XAUUSD,EVT-20261125-gsyh-revizyon-pce,-7.677,-0.347,3.240,7.677,-3.240
+2026-11-30,jeopolitik,BRENT,EVT-20261130-hurmuz-husi-saldirilari,0.000,0.080,-0.464,0.000,-0.464
+2026-11-30,jeopolitik,XAUUSD,EVT-20261130-hurmuz-husi-saldirilari,-4.346,0.358,1.799,-4.346,1.799
+2026-12-01,makro_veri,NAS100,EVT-20261201-ism-imalat-kasim; EVT-20261201-jolts-ekim,-2.369,0.875,-1.804,-2.369,-1.804
+2026-12-01,makro_veri,XAUUSD,EVT-20261201-ism-imalat-kasim; EVT-20261201-jolts-ekim,-4.004,-0.547,2.516,4.004,-2.516
+2026-12-09,merkez_bankasi,NAS100,EVT-20261209-fomc-aralik,-0.425,0.313,-1.364,-0.425,-1.364
+2026-12-09,merkez_bankasi,XAUUSD,EVT-20261209-fomc-aralik,2.001,0.066,-2.388,2.001,-2.388
+2026-12-10,makro_veri,NAS100,EVT-20261210-cpi-kasim,0.766,-1.816,2.690,-0.766,-2.690
+2026-12-10,makro_veri,XAUUSD,EVT-20261210-cpi-kasim,3.328,-0.787,-0.195,-3.328,0.195
+2026-12-10,jeopolitik,BRENT,EVT-20261210-hurmuz-tanker-saldirilari,0.905,0.229,-0.419,0.905,-0.419
+2026-12-10,jeopolitik,XAUUSD,EVT-20261210-hurmuz-tanker-saldirilari,3.328,-0.787,-0.195,-3.328,0.195

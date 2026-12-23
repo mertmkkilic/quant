@@ -102,10 +102,19 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
       > - 9 karşılaştırmanın 6'sı 2 standart hatayı aşıyor. **Sınırlılıklar:** korelasyon kriz dışında da çok oynuyor (2025'te Brent–Nasdaq +0.64,
       >   Nasdaq–Altın −0.58), yani her değişim kriz demek değil; dönem bitişlerini (30 Haziran) ben seçtim, İran savaşının etkisi sonrasında da
       >   sürüyor; kapanış saatleri farklı olduğu için r'ler sıfıra doğru küçülebilir.
-- [ ] **Olay pencereleri (olay merkezli analiz):** `data/events/` arşivindeki yüksek/orta güvenli olaylar için,
+- [x] **Olay pencereleri (olay merkezli analiz):** `data/events/` arşivindeki yüksek/orta güvenli olaylar için,
       ilgili enstrümanda olay öncesi (−10…−1 gün), olay günü (0) ve sonrası (+1…+5) günlük şok z'lerinin
       toplamı. Olay kategorisine göre ortalama (bilanço, merkez bankası, jeopolitik, siyaset, makro veri).
       Soru: "Piyasa olayı önceden mi fiyatlıyor?" Çıktı: `tablo_olay_pencereleri.csv` + `sekil_olay_pencereleri.png`.
+      > **Not (23 Aralık):** `scripts/event_windows.py` (`--onbellek` ile hızlı) → `tablo_olay_pencereleri.csv`, `..._detay.csv`,
+      > `sekil_olay_pencereleri.png`. 31 farklı gün, 67 ölçüm. **Bulgu: önceden fiyatlama kanıtı yok.** Olay günüyle aynı yöndeki 10 günlük
+      > birikim ortalama +0.09 (şans aralığı ±1.14); sonrası +0.10 (±0.80). Hiçbir kategori şans aralığını aşmıyor.
+      > - Bu "piyasa önceden fiyatlamaz" demek değil: örneklem küçük (bilanço 3, siyaset 2 gün), yalnızca büyük bir etki görülebilirdi.
+      > - Olay günü |z| 0.82, sıradan gün 0.72. Jeopolitik 0.99; merkez bankası 0.61, yani sıradan günden bile sakin.
+      > - Yöntem: z = getiri / bir önceki günün oynaklık endeksinden σ. İlgili enstrüman kategoriye göre sabit (ör. bilanço → Nasdaq), sonuca
+      >   bakılmadı. z'ler olay gününün yönüyle çarpıldı ki iyi ve kötü haberler birbirini götürmesin; yönsüz toplamlar da tabloda.
+      > - Sınırlılık: Kasım'da pencereler üst üste biniyor; arşiv zaten dikkat çeken olaylardan oluşuyor; `sirket`, `emtia_arz` ve `piyasa`
+      >   kategorileri istenen beş kategori dışında kaldığı için yok; Yahoo 7 Nisan altın kapanışını 6 Nisan'la aynı veriyor (z = 0).
 - [x] **Kontrat geçişi örnek şekli:** Brent ham ve düzeltilmiş seri, 20 Ekim – 10 Aralık 2026, 2 Kasım ve
       1 Aralık işaretli; altında ham/ikizden/sıçrama değerleri. `sekil_kontrat_gecisi.png`.
       > **Not (23 Aralık):** `scripts/roll_figure.py` → `sekil_kontrat_gecisi.png`, `tablo_kontrat_gecisi.csv`. 2 Kasım: ham −%10.94, ikizden

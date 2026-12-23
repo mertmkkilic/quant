@@ -1,0 +1,7 @@
+kategori,farkli_gun,olcum,z_oncesi,z_olay,z_sonrasi,olay_gunu_mutlak_z,siradan_gun_mutlak_z,yonlu_oncesi,sans_araligi_oncesi,oncesi_belirgin,yonlu_sonrasi,sans_araligi_sonrasi,sonrasi_belirgin
+bilanco,3,3,-2.302,-0.935,-2.397,1.065,0.694,0.093,3.651,False,0.788,2.582,False
+merkez_bankasi,10,20,-0.762,-0.108,-0.425,0.613,0.724,0.879,2.000,False,-0.598,1.414,False
+jeopolitik,13,26,-0.387,0.013,-0.367,0.989,0.723,-0.525,1.754,False,0.568,1.240,False
+siyaset,2,2,-2.713,-0.557,-1.652,0.906,0.694,-0.778,4.472,False,-0.243,3.162,False
+makro_veri,8,16,-1.658,-0.497,-0.045,0.755,0.724,0.215,2.236,False,0.132,1.581,False
+TÜMÜ,31,67,-0.958,-0.204,-0.437,0.822,0.721,0.091,1.136,False,0.101,0.803,False
