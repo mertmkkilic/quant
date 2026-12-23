@@ -15,3 +15,8 @@ data/cache/
 
 # macOS
 .DS_Store
+
+
+# TÜBİTAK şablonu ve rapor taslakları: herkese açık repoya girmez
+*.docx
+*.pdf

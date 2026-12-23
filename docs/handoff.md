@@ -61,6 +61,18 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
       > - (b) Brent'te bandı ham banttan da geniş yapıyor (%63.1'e karşı %52.8; k en fazla 2.64, COVID çeyreği yüzünden); Altında ortancayla aynı.
       > - **Karar Mert'in; yöntem değiştirilmedi** (ortanca hâlâ geçerli). Aynı veride seçim yapmak aşırı uyum riski taşır.
 
+## Öncelik 1b (Baş analistten, 23 Aralık akşamı)
+
+- [ ] **Canlı takip ile geriye dönük deneme tutarsızlığı.** Canlı takip (27 Kasım tahminleri) 27 Kasım–22 Aralık arasında **0 şok**
+      diyor; geriye dönük deneme (31 Ağustos) aynı dönemde **3 Nasdaq şoku** buluyor (30 Kasım, 10 ve 17 Aralık). Nedeni büyük olasılıkla
+      iki çalışmanın σ kaynağının farklı olması (çapa tarihindeki ima edilen oynaklık). Neden bunu tek tabloyla göster:
+      tarih, getiri, σ_canlı, σ_replay, z_canlı, z_replay. Kod değiştirme, sadece açıkla ve not düş. Raporda iki sayı yan yana duracak.
+- [ ] **Gazeteci: 3 canlı Nasdaq şoku** (30 Kasım, 10 Aralık, 17 Aralık). `scripts/gazeteci.py --date ...` her gün için yaklaşık 0.86 USD,
+      toplam ~2.6 USD. **Mert onay vermeden çalıştırma.** Sonra navigasyonu bu üç epizod için yeniden çalıştır.
+- [x] `.gitignore` dosyasına `*.docx` ve `*.pdf` ekle (TÜBİTAK şablonu ve rapor taslakları public repoya girmesin).
+      > **Not (23 Aralık):** eklendi.
+- [ ] CLAUDE.md "Mevcut durum" bölümündeki eski "%30–40 daralma" ifadesini senin düzelttiğin aynı-24-çeyrek sayılarıyla değiştir.
+
 ## Öncelik 2 (25 Aralık)
 
 - [ ] **60 günlük kayan korelasyon** (lise: iki değişkenli istatistik, Pearson): Brent–Nasdaq, Brent–Altın,
