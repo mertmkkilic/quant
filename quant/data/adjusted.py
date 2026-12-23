@@ -9,7 +9,7 @@ from quant.data.rolls import TWINS, RollAdjustment, adjust, chain_levels
 
 
 def fetch_adjusted(
-    ticker: str, period: str = "2y", anchor: pd.Timestamp | None = None
+    ticker: str, period: str = "2y", anchor: pd.Timestamp | None = None, offline: bool = False
 ) -> tuple[pd.Series, pd.Series, RollAdjustment | None]:
     """(ham seri, düzeltilmiş seri, düzeltme kaydı) döndürür.
 
@@ -17,12 +17,12 @@ def fetch_adjusted(
     bir tahminle doğrudan karşılaştırılabilir. Vadeli olmayan enstrümanlarda (Nasdaq-100)
     iki seri aynıdır.
     """
-    raw = fetch_closes(ticker, period=period)
+    raw = fetch_closes(ticker, period=period, offline=offline)
     twin_ticker = TWINS.get(ticker)
     if not twin_ticker:
         return raw, raw, None
     try:
-        twin = fetch_closes(twin_ticker, period=period)
+        twin = fetch_closes(twin_ticker, period=period, offline=offline)
     except Exception as exc:  # ikiz alınamazsa ham seriyle devam et, ama bunu açıkça söyle
         print(f"  ! {ticker}: ikiz {twin_ticker} alınamadı ({exc}); kontrat geçişi düzeltilemedi.")
         return raw, raw, None

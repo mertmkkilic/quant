@@ -169,6 +169,19 @@ def test_fetch_uses_cache_when_yahoo_is_down(fake_yahoo, tmp_path):
     assert second.index[-1] == first.index[-1]
 
 
+def test_short_fallback_is_completed_from_cache(fake_yahoo, tmp_path):
+    from quant.data.prices import fetch_closes
+
+    old = pd.Series(50.0, index=pd.bdate_range("2022-01-03", "2025-06-30"))
+    old.rename("close").to_frame().to_csv(tmp_path / "BZ_F.csv", index_label="date")
+    fake_yahoo.answers_to = {"2y"}
+    closes = fetch_closes("BZ=F", period="5y", cache_dir=tmp_path, retry_waits=(), today=TODAY)
+    assert closes.index[0] == pd.Timestamp("2022-01-03") and closes.index[-1] == pd.Timestamp("2026-11-27")
+    fake_yahoo.calls = []
+    offline = fetch_closes("BZ=F", period="5y", cache_dir=tmp_path, today=TODAY, offline=True)
+    assert fake_yahoo.calls == [] and len(offline) == len(closes)
+
+
 def test_fetch_raises_when_everything_empty_and_no_cache(fake_yahoo, tmp_path):
     from quant.data.prices import fetch_closes
 

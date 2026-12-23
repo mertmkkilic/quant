@@ -33,6 +33,24 @@ def median(values: Sequence[float]) -> float:
     return ordered[mid] if n % 2 else (ordered[mid - 1] + ordered[mid]) / 2
 
 
+def percentile(values: Sequence[float], p: float) -> float:
+    """Yüzdelik: sıralanmış değerlerin yüzde p'sinin altında kaldığı nokta (p = 50 ortancadır).
+
+    Sıra numarası  s = (n − 1) · p / 100.  s tam sayı değilse iki komşu değer arasında doğrusal geçilir:
+        değer = x_alt + (s − alt) · (x_üst − x_alt)
+    Lise karşılığı: sıralı veri, ortanca ve çeyreklikler.
+    """
+    if len(values) == 0:
+        raise ValueError("Boş listenin yüzdeliği alınamaz.")
+    if not 0 <= p <= 100:
+        raise ValueError("p 0 ile 100 arasında olmalı.")
+    ordered = sorted(values)
+    position = (len(ordered) - 1) * p / 100
+    low = int(position)
+    high = min(low + 1, len(ordered) - 1)
+    return ordered[low] + (position - low) * (ordered[high] - ordered[low])
+
+
 def std(values: Sequence[float]) -> float:
     """Örneklem standart sapması: s = √( Σ(xi − x̄)² / (n − 1) )
 

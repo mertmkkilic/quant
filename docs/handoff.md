@@ -30,9 +30,17 @@ Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (
       >   düzeltilmiş açıklamasındaki hikâye mi (`data/labels/navigasyon_kokleri_2026-08-31.json`). **Mert bu dosyayı onaylamalı.**
       > - Aralık'ta 3 yeni Nasdaq şoku var (30 Kasım, 10 ve 17 Aralık), **etiketsiz** ve orana katılmadı. Navigasyon güveni ≤ 0.10, çünkü
       >   olay arşivinde 1 Aralık'tan sonrası yok.
-- [ ] **Rapor şekilleri (geçmiş testi):** mevcut `data/backtest/*.png` grafiklerini 300 dpi ve numaralı adlarla
+- [x] **Rapor şekilleri (geçmiş testi):** mevcut `data/backtest/*.png` grafiklerini 300 dpi ve numaralı adlarla
       `data/report_figures/` altına üret; ayrıca çeyrek bazında kalibre ve ham kapsamayı gösteren tablo:
       `data/report_tables/tablo_backtest_ozet.csv`.
+      > **Not (23 Aralık):** `scripts/backtest.py` (hızlı tekrar: `--onbellek`) → `sekil_01_kapsama.png`, `sekil_02_oynaklik.png`,
+      > `sekil_03_hata.png` ve `tablo_backtest_ozet.csv` (çeyrek satırları + enstrüman başına iki ortalama satırı).
+      > - **DÜZELTME, rapora girmeden okunmalı:** eski karşılaştırmada ham kapsama 28, kalibre kapsama 24 çeyrekten geliyordu (ilk 4 çeyrekte,
+      >   COVID dahil, kalibrasyon yok). Aynı 24 çeyrekte ±1σ: 66.3/71.8/78.0 → 58.8/63.7/69.8; ±2σ: 96.1/95.6/98.7 → 88.9/89.0/97.2.
+      >   Bant daralması **%30–40 değil**: Brent %21.6, Nasdaq %21.6, Altın %13.0. Şekil 1 artık aynı 24 çeyreği gösteriyor.
+      >   CLAUDE.md "Mevcut durum" bölümündeki %30–40 ifadesi eski.
+      > - Yahoo Brent'in 10 yıllık isteğine sık sık boş dönüyor ve kod 2 yıllık veriye sessizce düşebiliyordu; artık eksik günler
+      >   önbellekten tamamlanıyor ya da açıkça uyarılıyor (`quant/data/prices.py`).
 
 - [ ] **Kalibrasyon duyarlılık analizi.** Ortanca k ile kalibre bant fazla daralıyor: ±1σ kapsama
       59/64/70 (hedef 68), ±2σ 89/89/97 (hedef 95). İki alternatifi aynı yürüyen testte karşılaştır:

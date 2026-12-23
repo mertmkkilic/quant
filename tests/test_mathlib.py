@@ -61,6 +61,16 @@ def test_exponential_rejects_non_positive():
         fit_exponential([0, 1, 2], [1.0, 0.0, 2.0])
 
 
+def test_percentile_matches_numpy():
+    from quant.mathlib.stats import percentile
+
+    values = list(np.random.default_rng(5).normal(size=37))
+    for p in (0, 12.5, 50, 95, 100):
+        assert percentile(values, p) == pytest.approx(np.percentile(values, p))
+    with pytest.raises(ValueError):
+        percentile([], 50)
+
+
 def test_median_matches_numpy_and_resists_outlier():
     values = RNG.normal(1.0, 0.2, 31).tolist()
     assert median(values) == pytest.approx(np.median(values))

@@ -58,3 +58,25 @@ def test_one_extreme_quarter_does_not_explode_calibration():
     vol = pd.Series(24.0, index=idx)
     s = summarize(run_instrument("NAS100", closes, vol, first_year=2020)).iloc[0]
     assert s["width_1s_cal_pct"] < s["width_1s_pct"] * 1.2  # eskiden ortalama yüzünden patlıyordu
+
+
+def test_report_table_averages_and_same_sample():
+    import importlib.util
+
+    from quant.backtest.walkforward import quarters_frame
+    from quant.config import ROOT_DIR
+
+    spec = importlib.util.spec_from_file_location("backtest_script", ROOT_DIR / "scripts/backtest.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+
+    closes, vol = _world()
+    results = run_instrument("NAS100", closes, vol, first_year=2020)
+    q, s = quarters_frame(results), summarize(results).iloc[0]
+    assert "z_days" not in q
+    t = mod.report_table(q)
+    assert len(t) == len(q) + 2
+    assert t["ham_1s"].iloc[-2] == pytest.approx(s["coverage_1s"])
+    assert t["ham_1s"].iloc[-1] == pytest.approx(s["coverage_1s_same"])
+    assert t["kalibre_2s"].iloc[-1] == pytest.approx(s["coverage_2s_cal"])
+    assert s["quarters_cal"] == len(q) - 4

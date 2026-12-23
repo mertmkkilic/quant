@@ -22,7 +22,7 @@ YÖNTEM
 from __future__ import annotations
 
 import math
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 import pandas as pd
 
@@ -66,6 +66,8 @@ class QuarterResult:
     err_flat_pct: float
     width_1s_pct: float  # çeyrek sonunda iç bandın genişliği (% olarak)
     width_1s_cal_pct: float | None
+    # v1'in günlük kümülatif z skorları (ham σ ile); kalibrasyon yöntemlerini karşılaştırmak için
+    z_days: list[float] = field(default_factory=list, repr=False)
 
 
 def _realized_sigma(prices: pd.Series) -> float:
@@ -73,9 +75,14 @@ def _realized_sigma(prices: pd.Series) -> float:
     return std(r) if len(r) >= 2 else float("nan")
 
 
-def _inside_share(actual: pd.Series, fc: pd.Series, sigma: float, steps: pd.Series, n_sigma: float) -> float:
-    z = [math.log(a / f) / (sigma * math.sqrt(h)) for a, f, h in zip(actual, fc, steps)]
-    return sum(abs(v) < n_sigma for v in z) / len(z)
+def inside_share(z_days: list[float], n_sigma: float, k: float = 1.0) -> float:
+    """Bandı k ile çarpınca (σ → k·σ) fiyatın ±n_sigma bandında kaldığı günlerin oranı."""
+    return sum(abs(v) < n_sigma * k for v in z_days) / len(z_days)
+
+
+def quarters_frame(results: list[QuarterResult]) -> pd.DataFrame:
+    """Çeyrek başına bir satır (günlük z listesi hariç)."""
+    return pd.DataFrame([r.__dict__ for r in results]).drop(columns="z_days", errors="ignore")
 
 
 MIN_K_HISTORY = 4
@@ -125,6 +132,8 @@ def run_instrument(
         k_used = median(k_history) if len(k_history) >= MIN_K_HISTORY else None
         sigma_cal = k_used * fc1.sigma_daily if k_used else None
 
+        z_days = [math.log(p / f) / (fc1.sigma_daily * math.sqrt(h)) for p, f, h in zip(a, f1, steps)]
+
         last = common[-1]
         f0_last = {p.date: p.forecast for p in fc0.points}.get(f"{last:%Y-%m-%d}")
         h_last = float(steps.loc[last])
@@ -137,16 +146,17 @@ def run_instrument(
             sigma_implied=implied,
             sigma_used=fc1.sigma_daily,
             sigma_realized=realized,
-            inside_1s=_inside_share(a, f1, fc1.sigma_daily, steps, 1.0),
-            inside_2s=_inside_share(a, f1, fc1.sigma_daily, steps, 2.0),
-            inside_1s_cal=_inside_share(a, f1, sigma_cal, steps, 1.0) if sigma_cal else None,
-            inside_2s_cal=_inside_share(a, f1, sigma_cal, steps, 2.0) if sigma_cal else None,
+            inside_1s=inside_share(z_days, 1.0),
+            inside_2s=inside_share(z_days, 2.0),
+            inside_1s_cal=inside_share(z_days, 1.0, k_used) if k_used else None,
+            inside_2s_cal=inside_share(z_days, 2.0, k_used) if k_used else None,
             k_used=k_used,
             err_v1_pct=(a.loc[last] / f1.loc[last] - 1) * 100,
             err_v0_pct=(a.loc[last] / f0_last - 1) * 100 if f0_last else float("nan"),
             err_flat_pct=(a.loc[last] / fc1.anchor_price - 1) * 100,
             width_1s_pct=(math.exp(2 * fc1.sigma_daily * math.sqrt(h_last)) - 1) * 100,
             width_1s_cal_pct=(math.exp(2 * sigma_cal * math.sqrt(h_last)) - 1) * 100 if sigma_cal else None,
+            z_days=z_days,
         ))
         # Bu çeyreğin oranı yalnızca SONRAKİ çeyreklerde kullanılır
         if fc1.vol_source == "implied" and realized == realized:
@@ -155,7 +165,7 @@ def run_instrument(
 
 
 def summarize(results: list[QuarterResult]) -> pd.DataFrame:
-    df = pd.DataFrame([r.__dict__ for r in results])
+    df = quarters_frame(results)
     if df.empty:
         return df
     rows = []
@@ -168,6 +178,11 @@ def summarize(results: list[QuarterResult]) -> pd.DataFrame:
             "coverage_2s": g["inside_2s"].mean() * 100,
             "coverage_1s_cal": cal["inside_1s_cal"].mean() * 100 if len(cal) else float("nan"),
             "coverage_2s_cal": cal["inside_2s_cal"].mean() * 100 if len(cal) else float("nan"),
+            # Adil karşılaştırma: ham bant, yalnızca kalibrasyonun da yapılabildiği çeyreklerde
+            "quarters_cal": len(cal),
+            "coverage_1s_same": cal["inside_1s"].mean() * 100 if len(cal) else float("nan"),
+            "coverage_2s_same": cal["inside_2s"].mean() * 100 if len(cal) else float("nan"),
+            "width_1s_same_pct": cal["width_1s_pct"].mean() if len(cal) else float("nan"),
             "k_mean": (g["sigma_realized"] / g["sigma_used"]).mean(),
             "width_1s_pct": g["width_1s_pct"].mean(),
             "width_1s_cal_pct": cal["width_1s_cal_pct"].mean() if len(cal) else float("nan"),

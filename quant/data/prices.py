@@ -7,7 +7,7 @@ boş cevap döndürür; aynı anda 1 yıllık istek çalışabilir. Bu yüzden v
 1. İstenen dönem (ör. period=2y)
 2. Aynı aralık başlangıç tarihiyle (start=...)
 3. Aynı aralık 1 yıllık parçalar halinde (start/end) ve uç uca eklenerek
-4. Daha kısa dönemler (2y, 1y)
+4. Daha kısa dönemler (2y, 1y); eksik kalan eski günler yerel önbellekten tamamlanır
 5. Yerel önbellek (data/cache/): son başarılı veri, açıkça belirtilerek
 """
 
@@ -101,19 +101,26 @@ def fetch_closes(
     retry_waits: tuple[float, ...] = RETRY_WAITS,
     today: date | None = None,
     now: datetime | None = None,
+    offline: bool = False,
 ) -> pd.Series:
-    """Bir sembolün günlük kapanış fiyatlarını döndürür.
+    """Bir sembolün günlük kapanış fiyatlarını döndürür. offline=True: Yahoo'ya hiç sorma, önbelleği oku.
 
     Dönen seri: index = işlem günü (saat dilimi olmadan), değer = kapanış fiyatı.
     """
     if period not in VALID_PERIODS:
         raise ValueError(f"Geçersiz dönem: {period}. Geçerli değerler: {', '.join(VALID_PERIODS)}")
-    import yfinance as yf  # yalnızca veri çekerken gerekir
-
     today = today or date.today()
     cache_file = _cache_path(ticker, cache_dir)
     tried: list[str] = []
     span = _PERIOD_DAYS.get(period)
+    horizon = pd.Timestamp(today - timedelta(days=span or 731))
+    if offline:
+        cached = _read_cache(cache_file)
+        if cached is None:
+            raise RuntimeError(f"{ticker}: önbellek boş, önce internetle çalıştır.")
+        return cached[cached.index >= horizon].rename(ticker)
+
+    import yfinance as yf  # yalnızca veri çekerken gerekir
 
     def done(history: pd.DataFrame, how: str) -> pd.Series:
         if len(tried) > 1:
@@ -152,12 +159,19 @@ def fetch_closes(
         if fallback != period and _PERIOD_DAYS[fallback] < (span or 10**6):
             history = _request(yf, ticker, {"period": fallback}, retry_waits, tried)
             if history is not None:
-                return done(history, f"'period={fallback}' (istenenden kısa)")
+                recent = done(history, f"'period={fallback}' (istenenden kısa)")
+                # Sessizce kısa veri döndürme: done() önbellekle birleştirdi, eski günleri oradan al
+                merged = _read_cache(cache_file)
+                merged = merged[merged.index >= horizon].rename(ticker)
+                if len(merged) > len(recent):
+                    print(f"  ({ticker}: {len(merged) - len(recent)} eski gün önbellekten tamamlandı)")
+                    return merged
+                print(f"  ! {ticker}: yalnızca {recent.index[0]:%Y-%m-%d} sonrası var, istenen {period} değil.")
+                return recent
 
     # 5) Önbellek
     cached = _read_cache(cache_file)
     if cached is not None:
-        horizon = pd.Timestamp(today - timedelta(days=span or 731))
         cached = cached[cached.index >= horizon].rename(ticker)
         print(f"  ! {ticker}: Yahoo cevap vermedi; önbellekteki veri kullanılıyor "
               f"(son kapanış {cached.index[-1]:%Y-%m-%d}).")
