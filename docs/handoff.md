@@ -138,7 +138,8 @@ Metinlerde bir hata ya da veriyle çelişki görürsen düzeltme, handoff'a yaz.
       navigasyon formülleri ve sabitleri, Denetçi), geçmiş testi sayıları, canlı karne, kontrat düzeltmesi, korelasyon, olay pencereleri,
       Gazeteci maliyeti, iş-zaman çizelgesinin git geçmişiyle uyumu, hash'ler (Ek 1).
       > **Not (27 Aralık gecesi):** 16 sayfanın tamamı okundu; rapora dokunulmadı. Tablo 2, 4, 5, 6, 7 ve 8'deki bütün sayılar `data/` ile tutuyor.
-      > Aşağıda 7 yanlış, 13 yanıltıcı, 12 küçük bulgu var. Teslimden önce en az **Y1–Y7 ile N1–N5** düzeltilmeli.
+      > Aşağıda 8 yanlış, 13 yanıltıcı, 12 küçük bulgu var. Teslimden önce en az **Y1–Y8 ile N1–N5** düzeltilmeli.
+      > PDF denetim sırasında 21.46'da yenilendi; iki sürüm karşılaştırıldı, bulguların hepsi yeni sürümde de geçerli (tek yeni metin: Y8).
       >
       > **(1) YANLIŞ**
       >
@@ -165,6 +166,8 @@ Metinlerde bir hata ya da veriyle çelişki görürsen düzeltme, handoff'a yaz.
       > - **Y7 · s. 4, 5, 9, 10, 15 · "27 Kasım 2026'da dondurulan" tahminler.** 27 Kasım son **veri** günü; altı model tahmini de **28 Kasım'da** (cumartesi) üretilip
       >   kaydedildi (v0 18.07, v1 19.35–19.41 UTC; commit 21.16 ve 22.58, TSİ). Arada seans olmadığı için sonuç değişmez, ama hakem git'e bakarsa tarih tutmaz.
       >   **Doğrusu:** "27 Kasım kapanışıyla kurulup 28 Kasım 2026'da dondurulan". Kaynak: `data/forecasts/*.json`, `created_at_utc`; commit `7f791f2`, `09c2468`.
+      > - **Y8 · s. 1 (21.46 sürümünde eklendi) · "bulunan hatalar (ör. bir sınıflandırma kuralının yanlış örneklenmesi) düzeltilmiştir."** Şu an doğru değil: örnek
+      >   gösterilen parmak izi hatası hâlâ yanlış (Y5; panodaki sözlükte de öyle) ve bu listedeki bulgular henüz işlenmedi. Cümle ancak düzeltmeler bittikten sonra doğru olur.
       >
       > **(2) YANILTICI**
       >
