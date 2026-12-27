@@ -130,7 +130,7 @@
       ],
       "gunluk": "Piyasa beklentisinin geçmişte ne kadar isabetli olduğuna bakıp bandı daraltma ya da genişletme ayarı. k = gerçekte yaşanan sallanma / beklenen sallanma.",
       "lise": "Oran; önceki değerlerin ortancası",
-      "ornek": "k = 1 ise piyasa tam isabet etmiş; COVID'in başladığı 2020'nin ilk çeyreğinde Brent'te k ≈ 3,0, Nasdaq-100'de 3,4 oldu: gerçek sallanma beklenenin üç katından fazlaydı."
+      "ornek": "k = 1 ise piyasa tam isabet etmiş; COVID'in başladığı 2020'nin ilk çeyreğinde k Brent'te yaklaşık 3,0, Nasdaq-100'de 3,4 oldu: gerçek sallanma beklenenin yaklaşık üç katıydı."
     },
     {
       "terim": "Ortanca",
@@ -182,7 +182,7 @@
         "parmak izi kuralı",
         "parmak izi"
       ],
-      "gunluk": "Şok günü üç enstrümanın yönlerine bakarak nedeni tahmin eden basit kural. Örneğin petrol ve altın yükselirken Nasdaq düşüyorsa \"jeopolitik risk\", üçü birlikte düşüyorsa \"genel risk kaçışı\" der.",
+      "gunluk": "Şok günü üç enstrümanın yönlerine bakarak nedeni tahmin eden basit kural. Örneğin petrol ve altın yükselirken Nasdaq düşüyorsa \"jeopolitik risk\", petrol ve Nasdaq düşerken altın yükseliyorsa \"resesyon / büyüme korkusu\" der. Birden fazla kural eşleşirse \"belirsiz\" der.",
       "lise": "İşaret (artı/eksi) örüntüsü, mantık",
       "ornek": "Geriye dönük denemede yedi şokun hiçbirini doğru açıklayamadı (0/7)."
     },
