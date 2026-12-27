@@ -86,8 +86,8 @@ Her tahmin kaydedilirken içeriğinden SHA-256 özeti (hash) hesaplanır. Tahmin
 Dosya ve hash 28 Kasım 2026'da bu depoya gönderildi. GitHub burada noter gibi çalışır: tahmin herkese açık bir geçmişte durur
 ve sonradan yapılan bir değişiklik bu geçmişte görünür.
 
-Bu yöntem tahminin **değişmediğini** gösterir, doğru olduğunu göstermez. Commit tarihini gönderen bilgisayar yazar; bu yüzden
-tek başına kesin bir zaman damgası değildir.
+Bu yöntem tahminin **değişmediğini** gösterir, doğru olduğunu göstermez. Commit tarihini gönderen bilgisayar yazar; asıl
+zaman kanıtı GitHub'ın kendi sunucu kaydıdır (deponun [Activity](https://github.com/mertmkkilic/quant/activity) sayfası).
 
 <!-- veri:hash -->
 | Enstrüman | Tahminci | Dosya | SHA-256 |

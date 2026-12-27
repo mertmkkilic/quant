@@ -23,3 +23,6 @@ data/cache/
 
 # Kişisel metinler: yalnızca yerelde durur
 docs/ozel/
+
+# Pano: scripts/build_site.py üretir, GitHub Actions yayınlar
+site/

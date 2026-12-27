@@ -123,13 +123,15 @@ def shock_log() -> list[dict]:
     for lb in load_json(LABEL_DIR / f"replay_{REPLAY_ANCHOR}.json")["labels"]:
         code, _, d = lb["episode_id"].rsplit("-", 2)
         verified[(code, f"{d[:4]}-{d[4:6]}-{d[6:]}")] = lb
+    windows = {(e["instrument"], e["peak_date"]): int(e["peak_window"].removesuffix("d"))
+               for e in load_json(REPLAY_DIR / REPLAY_ANCHOR / "episodes.json")["episodes"] if e["layer"] == "şok"}
     december = {(lb["instrument"], lb["date"]): lb for lb in load_json(LABEL_DIR / "canli_2026-12.json")["labels"]}
     out = []
     for r in navigation_table().to_dict("records"):
         code, day = r["enstruman"], r["epizod_tarihi"]
         labelled = verified.get((code, r["etiket_tarihi"]))
         out.append({
-            "date": day, "name": INSTRUMENTS[code].name, "move_pct": r["hareket_yuzde"], "z": r["zirve_z"],
+            "date": day, "name": INSTRUMENTS[code].name, "move_pct": r["hareket_yuzde"], "z": r["zirve_z"], "window": windows[(code, day)],
             "route1": r["rota1_kok"], "trigger": r["rota1_tetikleyici"], "confidence": r["rota1_guven"],
             "route1_correct": str(r["rota1_dogru"]) == "True" if labelled else None,
             "audit": r["denetci_rota1"] if labelled else None,

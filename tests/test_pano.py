@@ -43,3 +43,24 @@ def test_frozen_forecasts_verify_and_cover_three_forecasters():
 def test_readme_tables_match_data():
     text = (ROOT_DIR / "README.md").read_text(encoding="utf-8")
     assert _script("build_readme").render(text) == text, "README eski: scripts/build_readme.py çalıştır."
+
+
+def test_site_builds_with_working_links_and_no_unfilled_values(tmp_path):
+    import re
+
+    from quant.pano.site import PAGES, build_site
+
+    pages = build_site(tmp_path)
+    assert [p.name for p in pages] == [f for f, _ in PAGES]
+    for page in pages:
+        html = page.read_text(encoding="utf-8")
+        assert not re.search(r"\bnan\b|\bNone\b|NaN", re.sub(r"<[^>]+>", " ", html)), page.name
+        for target in re.findall(r'(?:href|src)="([^"#:]+)"', html):
+            assert (tmp_path / target).exists(), f"{page.name} → {target}"
+
+
+def test_note_html_nests_lists_and_escapes():
+    from quant.pano.site import note_html
+
+    html = note_html("**Başlık**\n- bir\n  devamı\n- iki\n  - alt <b>")
+    assert html == "<p><strong>Başlık</strong></p><ul><li>bir devamı</li><li>iki<ul><li>alt &lt;b&gt;</li></ul></li></ul>"
