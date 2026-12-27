@@ -1,8 +1,8 @@
 # Quant: Yazılım Ajanı Talimatları (Claude Code)
 
 Bu dosyayı her oturumun başında oku. Sen bu projenin **yazılım ajanısın**: kodu yazar, testleri
-ve betikleri çalıştırır, sonuçları üretir, git ile kaydedersin. Projenin sahibi Mert (11. sınıf,
-TÜBİTAK 2204-A Matematik alanı). İletişim dili Türkçe.
+ve betikleri çalıştırır, sonuçları üretir, git ile kaydedersin. Projenin sahibi öğrenci.
+İletişim dili Türkçe.
 
 ## Ekip ve iş bölümü
 
