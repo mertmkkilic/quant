@@ -77,3 +77,12 @@ def test_qr_image_matches_site_address_and_prints_at_least_3_cm():
     code = img[::qr.SCALE, ::qr.SCALE][qr.BORDER:-qr.BORDER, qr.BORDER:-qr.BORDER]
     assert (code < 0.5).astype(int).tolist() == [list(row) for row in qr.make_qr().matrix]
     assert code.shape[0] * qr.SCALE / qr.DPI * 2.54 >= 3
+
+
+@pytest.mark.parametrize("z, label", [
+    (0.0, "Normal"), (-0.88, "Normal"), (1.0, "Dikkat"), (-1.99, "Dikkat"), (2.0, "Sıra dışı"), (-2.5, "Şok"), (5.15, "Şok"),
+])
+def test_z_label_uses_absolute_value_and_lower_bound(z, label):
+    from quant.pano.plain import z_level
+
+    assert z_level(z)["etiket"] == label

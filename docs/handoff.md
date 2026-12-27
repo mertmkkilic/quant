@@ -78,6 +78,25 @@ Rapor 28 Aralık'ta TÜBİTAK'a gidiyor. Baş analist bu akşam raporu yazıyor;
 > **Öncelik 0 tamamlandı (27 Aralık).** 0.1–0.5 bitti; 0.6 bilinçli olarak yapılmadı (teslimden sonra).
 > 0.2 kararı (Mert): `CLAUDE.md` 4. satırdaki kişisel bilgiler çıkarıldı, GitHub kullanıcı adı olduğu gibi kaldı.
 
+## Öncelik 0b: Panoya sade dil (çeviri) katmanı (27 Aralık gecesi, baş analistten)
+
+Amaç: Jüri panoyu öğrenciye sormadan anlayabilsin. **Mevcut sayıları, grafikleri ve sayfaları değiştirme; sadece ekle.**
+Bütün metinler `data/pano/ceviri.json` dosyasında (baş analist yazdı). Metni elle panoya kopyalama; `scripts/build_site.py` bu dosyayı okusun.
+Metinlerde bir hata ya da veriyle çelişki görürsen düzeltme, handoff'a yaz.
+
+- [x] **0b.1 Sayıya kelime:** z değeri gösterilen her yerde (ana sayfa kartları, karne, şok günlüğü) yanına `z_etiketleri` eşiklerine göre
+      etiket rozeti (Normal / Dikkat / Sıra dışı / Şok) ve kartlarda o eşiğin `cumle` alanı. Rozet renkleri CLAUDE.md paletine uygun, sönük tonlar.
+- [ ] **0b.2 Dokununca açılan sözlük:** `sozluk` terimleri her sayfada ilk geçtikleri yerde noktalı alt çizgiyle işaretlensin; dokununca/üzerine gelince
+      küçük bir kutu açılsın: terim, `gunluk`, "Lise karşılığı: `lise`", "Örnek: `ornek`". Telefonda dokunmayla çalışmalı (yalnızca hover yetmez).
+      Ayrıca yeni bir **Sözlük** sayfası: tüm terimler tek listede. Eşleştirme `anahtar` alanıyla; tek harfli anahtarlar (k, r, z) yalnızca
+      tam kelime/sembol olarak eşleşsin, kelime içinde değil.
+- [ ] **0b.3 Grafik açıklamaları:** her grafik ve tablonun hemen üstünde "Bu grafik ne söylüyor?" başlıklı iki cümlelik kutu (`grafik_aciklamalari`;
+      `sekil_canli` üç canlı grafik için ortak; `kalibrasyon_tablosu`, `sok_gunlugu`, `karne` ilgili tablolar için).
+- [ ] **0b.4 "60 saniyede proje":** ana sayfanın en üstüne, mevcut içerikten önce `altmis_saniye` (dört adım, yan yana kartlar; telefonda alt alta).
+- [ ] **0b.5 "Bir şokun hikâyesi":** Şok günlüğü sayfasının başına `sok_hikayesi` (adım adım dikey zaman çizgisi).
+- [ ] **0b.6 Kontrol:** telefon genişliğinde (390 px) ve masaüstünde her sayfanın ekran görüntüsünü al ve kendin bak; taşan, üst üste binen,
+      açılmayan kutu olmasın. Testleri çalıştır, commit + push, yayını doğrula. En fazla 2,5 saat; bitmeyen maddeyi not düş.
+
 ## Öncelik 1 (24 Aralık)
 
 - [x] **Tahmin karnesi (canlı ara sonuç).** v0, v1 ve Mert'in tahminleri için bugünkü durum: son kapanış,

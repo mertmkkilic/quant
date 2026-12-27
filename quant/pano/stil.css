@@ -66,3 +66,9 @@ footer { border-top: 1px solid var(--grid); color: var(--muted); font-size: .92r
   .durum, dl { grid-template-columns: 1fr; }
   dl { gap: 0; } dd { margin-bottom: .75rem; }
 }
+
+/* --- Sade dil katmanı (metinler: data/pano/ceviri.json) --- */
+.rozet { display: inline-block; padding: 0 .5rem; border-radius: 3px; font-size: .85rem; font-weight: 600; line-height: 1.55; white-space: nowrap; }
+.rozet.basari { background: #E3E9F1; color: var(--navy); }
+.rozet.uyari { background: #E6E7E9; color: #3F4650; }
+.rozet.tehlike { background: #F1E3E5; color: var(--burgundy); }

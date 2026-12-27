@@ -16,6 +16,7 @@ from quant.pano.data import (
     REPLAY_ANCHOR, REPO_URL, SITE_URL, TARGET_1S, TARGET_2S, band_status, cause_scores, coverage, frozen_forecasts,
     live_status, shock_log, tr_date, tr_number, tr_pct,
 )
+from quant.pano.plain import z_badge, z_sentences
 
 PAGES = (("index.html", "Ana sayfa"), ("tahmin.html", "Tahmin ve bant"), ("sok-gunlugu.html", "Şok günlüğü"),
          ("gecmis-testi.html", "Geçmiş testi"), ("yontem.html", "Yöntem"), ("hakkinda.html", "Hakkında"))
@@ -110,12 +111,14 @@ def page_index() -> tuple[str, str]:
         v0, v1 = s["models"]["v0"], s["models"]["v1"]
         blocks += (f'<section class="durum"><div><h3>{s["name"]}</h3><div class="fiyat">{tr_number(s["close"])}</div>'
                    f'<p class="not">{s["unit"]}, {tr_date(s["close_date"])} kapanışı</p></div><div>{ruler(s["models"])}'
-                   f'<p>v0 {tr_number(v0["z"], sign=True)}σ ({band_status(v0)}); v1 {tr_number(v1["z"], sign=True)}σ ({band_status(v1)})</p>'
+                   f'<p>v0 {tr_number(v0["z"], sign=True)}σ {z_badge(v0["z"])} ({band_status(v0)}); '
+                   f'v1 {tr_number(v1["z"], sign=True)}σ {z_badge(v1["z"])} ({band_status(v1)})</p>{z_sentences(s["models"])}'
                    f'<p class="not">{shock}</p></div></section>')
     rows = [[s["name"], tr_number(s["start"]), tr_number(s["close"]), tr_number(s["models"]["v0"]["end"]), tr_number(s["models"]["v1"]["end"]),
-             f'{tr_number(s["target"], 0)} ({tr_number(s["low"], 0)}–{tr_number(s["high"], 0)})', tr_pct(s["progress_pct"], sign=True)] for s in live]
-    versus = table(["Enstrüman", "Başlangıç", "Son kapanış", "Model v0", "Model v1", "Mert (%90 aralık)", "Mert’in hedefine ilerleme"],
-                   rows, set(range(1, 7)), "Mert ve model tahminleri")
+             f'{tr_number(s["target"], 0)} ({tr_number(s["low"], 0)}–{tr_number(s["high"], 0)})', tr_pct(s["progress_pct"], sign=True),
+             "<br>".join(f'{v} {tr_number(m["z"], sign=True)} {z_badge(m["z"])}' for v, m in s["models"].items())] for s in live]
+    versus = table(["Enstrüman", "Başlangıç", "Son kapanış", "Model v0", "Model v1", "Mert (%90 aralık)", "Mert’in hedefine ilerleme", "Modelden uzaklık (z)"],
+                   rows, set(range(1, 8)), "Mert ve model tahminleri")
     s0 = live[0]
     shock_text = "hiç şok ölçülmedi" if shocks == 0 else f"{shocks} şok ölçüldü"
     return "Lise matematiğiyle küresel piyasa tahmini", f"""
@@ -173,7 +176,7 @@ def _shock_article(e: dict) -> str:
     body = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
     return (f'<article class="sok"><header><h3>{tr_date(e["date"])}, {e["name"]}</h3><span class="hareket {direction}">{tr_pct(e["move_pct"], 2, True)}</span>'
             f'<span class="not">{e["window"]} günlük hareket</span>'
-            f'<span class="not">z {tr_number(e["z"], sign=True)}</span></header><dl>{body}</dl>{details}</article>')
+            f'<span class="not">z {tr_number(e["z"], sign=True)}</span>{z_badge(e["z"])}</header><dl>{body}</dl>{details}</article>')
 
 
 def page_shocks() -> tuple[str, str]:
