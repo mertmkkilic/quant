@@ -55,12 +55,20 @@ Rapor 28 Aralık'ta TÜBİTAK'a gidiyor. Baş analist bu akşam raporu yazıyor;
       >   yalnızca 3/6.** Tüm etiketli vakalarda sırasıyla 6/7 ve 4/7. README dört sayıyı da veriyor; raporda "5/6" tek başına yazılmamalı.
       > - 9 dondurulmuş tahminin hash'i yeniden hesaplandı, hepsi tutuyor.
       > - "GitHub noter" bölümüne sınırlılık yazıldı: commit tarihini gönderen bilgisayar yazar, tek başına kesin zaman damgası değildir.
-- [ ] **0.4 Canlı pano (GitHub Pages), en fazla 2 saat.** Çerçevesiz statik HTML (tek `site/` klasörü, derleme aracı yok), Türkçe, CLAUDE.md paleti,
+- [x] **0.4 Canlı pano (GitHub Pages), en fazla 2 saat.** Çerçevesiz statik HTML (tek `site/` klasörü, derleme aracı yok), Türkçe, CLAUDE.md paleti,
       IBM Plex Sans veya sistem yazı tipi. Sayfalar: Ana sayfa (üç enstrümanın son durumu: bant içi/dışı, son şok; "Mert ve Model" karşılaştırma kutusu),
       Tahmin ve bant (sekil_canli_*), Şok günlüğü (tablo_parmakizi_navigasyon + canli_2026-12 etiketleri: tarih, hareket, rota-1, Mert'in etiketi, analist notu),
       Geçmiş testi (sekil_01–03 + kalibrasyon tablosu), Yöntem (formüller ve lise karşılıkları), Hakkında (yapay zekâ kullanımı, repo bağlantısı).
       Veri `scripts/build_site.py` ile `data/` klasöründen üretilsin (sayılar elle yazılmasın). Yayın: `.github/workflows/pages.yml` (push'ta derle ve yayınla),
       Pages'i `gh api` ile "workflow" kaynağına çevir. Adres: https://mertmkkilic.github.io/quant/ . 2 saatte bitmezse çalışan hali yayınla, not düş.
+      > **Not (27 Aralık):** pano yayında: https://mertmkkilic.github.io/quant/ (6 sayfa). Üretim: `scripts/build_site.py` (sayfalar `quant/pano/site.py`);
+      > yayın: `.github/workflows/pages.yml`. Her push'ta önce testler çalışır; test ya da hash kontrolü düşerse yeni sürüm yayımlanmaz.
+      > - Sayılar `data/` klasöründen okunur. JavaScript, dış yazı tipi ve izleyici yok; IBM Plex Sans cihazda yoksa sistem yazı tipi kullanılır.
+      > - Şok günlüğündeki 10 vaka geriye dönük denemeden gelir; canlı takipte şok 0. Sayfa bunu ve nedenini açıkça yazıyor.
+      > - İlk 7 vakada etiket yalnızca Mert'in değil (Mert + haber taraması + Denetçi); bu yüzden orada "Doğrulanmış etiket" yazıyor.
+      >   "Mert'in etiketi" yalnızca son 3 vakada ve birebir.
+      > - Pano kendi kendine veri çekmez (0.6 yapılmadı): yeni kapanış için karne ve takip komutları çalıştırılıp push edilmeli.
+      > - Tahminlerin 28 Kasım'da gönderildiği GitHub'ın sunucu kaydıyla doğrulandı (depo Activity sayfası: 28 Kasım, 18:16 ve 19:58 UTC).
 - [ ] **0.5 QR kod.** Pano adresi için siyah-beyaz QR kod: `data/report_figures/qr_pano.png` (300 dpi, en az 3 cm basılacak). Adres canlıya çıkmadan da üretilebilir.
 - [ ] **0.6 Otomatik günlük güncelleme: YAPMA.** Teslimden sonra (29 Aralık+) ele alınacak.
 
