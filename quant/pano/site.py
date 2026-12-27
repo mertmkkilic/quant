@@ -16,7 +16,7 @@ from quant.pano.data import (
     REPLAY_ANCHOR, REPO_URL, SITE_URL, TARGET_1S, TARGET_2S, band_status, cause_scores, coverage, frozen_forecasts,
     live_status, shock_log, tr_date, tr_number, tr_pct,
 )
-from quant.pano.plain import explain, glossary_list, mark_terms, z_badge, z_sentences
+from quant.pano.plain import explain, glossary_list, mark_terms, sixty_seconds, z_badge, z_sentences
 
 PAGES = (("index.html", "Ana sayfa"), ("tahmin.html", "Tahmin ve bant"), ("sok-gunlugu.html", "Şok günlüğü"),
          ("gecmis-testi.html", "Geçmiş testi"), ("yontem.html", "Yöntem"),
@@ -123,6 +123,7 @@ def page_index() -> tuple[str, str]:
     s0 = live[0]
     shock_text = "hiç şok ölçülmedi" if shocks == 0 else f"{shocks} şok ölçüldü"
     return "Lise matematiğiyle küresel piyasa tahmini", f"""
+{sixty_seconds()}
 <h1>{headline}</h1>
 <p class="giris">Quant, Brent petrol, Nasdaq-100 ve altın için lise matematiğiyle tahmin çizer, tahmini dondurur ve fiyat saptığında nedenini arar.
 Son veri: {tr_date(latest)}. Canlı dönemdeki {s0["days"]} işlem gününde {shock_text}.</p>

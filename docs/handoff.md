@@ -92,7 +92,7 @@ Metinlerde bir hata ya da veriyle çelişki görürsen düzeltme, handoff'a yaz.
       tam kelime/sembol olarak eşleşsin, kelime içinde değil.
 - [x] **0b.3 Grafik açıklamaları:** her grafik ve tablonun hemen üstünde "Bu grafik ne söylüyor?" başlıklı iki cümlelik kutu (`grafik_aciklamalari`;
       `sekil_canli` üç canlı grafik için ortak; `kalibrasyon_tablosu`, `sok_gunlugu`, `karne` ilgili tablolar için).
-- [ ] **0b.4 "60 saniyede proje":** ana sayfanın en üstüne, mevcut içerikten önce `altmis_saniye` (dört adım, yan yana kartlar; telefonda alt alta).
+- [x] **0b.4 "60 saniyede proje":** ana sayfanın en üstüne, mevcut içerikten önce `altmis_saniye` (dört adım, yan yana kartlar; telefonda alt alta).
 - [ ] **0b.5 "Bir şokun hikâyesi":** Şok günlüğü sayfasının başına `sok_hikayesi` (adım adım dikey zaman çizgisi).
 - [ ] **0b.6 Kontrol:** telefon genişliğinde (390 px) ve masaüstünde her sayfanın ekran görüntüsünü al ve kendin bak; taşan, üst üste binen,
       açılmayan kutu olmasın. Testleri çalıştır, commit + push, yayını doğrula. En fazla 2,5 saat; bitmeyen maddeyi not düş.

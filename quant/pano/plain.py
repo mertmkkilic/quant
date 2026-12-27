@@ -131,3 +131,16 @@ def explain(key: str) -> str:
     notes = texts()["grafik_aciklamalari"]
     text = notes["sekil_canli" if key.startswith("sekil_canli") else key]
     return f'<aside class="aciklama"><p class="aciklama-ad">{escape(notes["baslik"])}</p><p>{escape(text)}</p></aside>'
+
+
+# --- Anlatı bölümleri ---
+
+def _steps(steps: list[dict]) -> str:
+    return "".join(f'<li><h3>{escape(s["baslik"])}</h3><p>{escape(s["metin"])}</p></li>' for s in steps)
+
+
+def sixty_seconds() -> str:
+    """Ana sayfanın başındaki dört adımlı özet (yan yana, telefonda alt alta)."""
+    t = texts()["altmis_saniye"]
+    return (f'<section class="ozet"><h2>{escape(t["baslik"])}</h2><p class="giris">{escape(t["giris"])}</p>'
+            f'<ol class="adimlar">{_steps(t["adimlar"])}</ol></section>')

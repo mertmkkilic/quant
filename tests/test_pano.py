@@ -133,3 +133,11 @@ def test_every_figure_has_its_explanation_right_above():
         assert re.search(re.escape(explain(name)) + rf'<figure><img src="img/{re.escape(name)}"', html), name
     for key in ("karne", "kalibrasyon_tablosu", "sok_gunlugu"):
         assert html.count(explain(key)) == 1
+
+
+def test_home_starts_with_sixty_seconds():
+    from quant.pano.plain import sixty_seconds
+    from quant.pano.site import page_index
+
+    assert page_index()[1].strip().startswith(sixty_seconds())
+    assert sixty_seconds().count("<li>") == 4
