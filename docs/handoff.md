@@ -86,7 +86,7 @@ Metinlerde bir hata ya da veriyle çelişki görürsen düzeltme, handoff'a yaz.
 
 - [x] **0b.1 Sayıya kelime:** z değeri gösterilen her yerde (ana sayfa kartları, karne, şok günlüğü) yanına `z_etiketleri` eşiklerine göre
       etiket rozeti (Normal / Dikkat / Sıra dışı / Şok) ve kartlarda o eşiğin `cumle` alanı. Rozet renkleri CLAUDE.md paletine uygun, sönük tonlar.
-- [ ] **0b.2 Dokununca açılan sözlük:** `sozluk` terimleri her sayfada ilk geçtikleri yerde noktalı alt çizgiyle işaretlensin; dokununca/üzerine gelince
+- [x] **0b.2 Dokununca açılan sözlük:** `sozluk` terimleri her sayfada ilk geçtikleri yerde noktalı alt çizgiyle işaretlensin; dokununca/üzerine gelince
       küçük bir kutu açılsın: terim, `gunluk`, "Lise karşılığı: `lise`", "Örnek: `ornek`". Telefonda dokunmayla çalışmalı (yalnızca hover yetmez).
       Ayrıca yeni bir **Sözlük** sayfası: tüm terimler tek listede. Eşleştirme `anahtar` alanıyla; tek harfli anahtarlar (k, r, z) yalnızca
       tam kelime/sembol olarak eşleşsin, kelime içinde değil.

@@ -86,3 +86,37 @@ def test_z_label_uses_absolute_value_and_lower_bound(z, label):
     from quant.pano.plain import z_level
 
     assert z_level(z)["etiket"] == label
+
+
+def _marked(html):
+    import re
+
+    from quant.pano.plain import mark_terms, texts
+
+    terms = [e["terim"] for e in texts()["sozluk"]]
+    return [(terms[int(n)].split(" ")[0], word) for n, word in re.findall(r'popovertarget="terim-(\d+)">([^<]+)<', mark_terms(html))]
+
+
+@pytest.mark.parametrize("html, expected", [
+    ("<p>Bir şok, sonra başka şoklar.</p>", [("Şok", "şok")]),  # yalnızca ilk geçtiği yer
+    ("<h2>Şok</h2><p>ŞOKLAR arttı</p>", [("Şok", "ŞOKLAR")]),  # başlık atlanır, büyük harf bulunur
+    ("<p>kar zarar kırk, SEC 8-K, K</p>", []),  # tek harfli anahtarlar sözcük içinde eşleşmez
+    ("<p>k = 1, z +2</p>", [("Kalibrasyon", "k"), ("z", "z")]),
+    ('<p><span class="formul">r = 1</span></p>', []),  # formüldeki r getiridir
+    ("<p>siber güvenlik ve güvenilir kaynak reddetti</p>", []),
+    ("<p>±1σ sınırı, sonra 2,5σ</p>", [("Bant", "±1σ"), ("σ", "σ")]),
+])
+def test_glossary_marks_only_real_terms(html, expected):
+    assert sorted(_marked(html)) == sorted(expected)
+
+
+def test_marking_terms_does_not_change_visible_text():
+    import re
+
+    from quant.pano.plain import mark_terms
+    from quant.pano.site import BUILDERS
+
+    for build in BUILDERS:
+        body = build()[1]
+        marked = mark_terms(body).split('<div popover')[0]
+        assert re.sub(r"<[^>]+>", "", marked) == re.sub(r"<[^>]+>", "", body)

@@ -72,3 +72,22 @@ footer { border-top: 1px solid var(--grid); color: var(--muted); font-size: .92r
 .rozet.basari { background: #E3E9F1; color: var(--navy); }
 .rozet.uyari { background: #E6E7E9; color: #3F4650; }
 .rozet.tehlike { background: #F1E3E5; color: var(--burgundy); }
+
+.terim {
+  font: inherit; color: inherit; letter-spacing: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: help; text-align: inherit;
+  text-decoration: underline dotted var(--navy) 2px; text-underline-offset: .22em;
+}
+.terim:hover { color: var(--navy); }
+.terim:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+.terim-kutu {
+  position: fixed; margin: 0; inset: auto; top: 20vh; left: .5rem; width: min(24rem, calc(100vw - 1rem)); max-height: 80vh; overflow: auto;
+  padding: .9rem 1.1rem; border: 1px solid var(--slate); border-radius: 4px; background: var(--paper); color: var(--ink);
+  box-shadow: 0 6px 24px rgb(31 58 95 / .18); font-size: .97rem; line-height: 1.5; text-align: left;
+}
+.terim-kutu p { margin: 0 0 .5rem; }
+.terim-kutu p:last-child { margin-bottom: 0; }
+.terim-ad { font-weight: 700; color: var(--navy); }
+.sozluk-madde { border-top: 1px solid var(--grid); padding: 1.25rem 0; display: grid; grid-template-columns: 17rem 1fr; gap: .25rem 2.5rem; }
+.sozluk-madde h2 { font-size: 1.1rem; margin: 0; }
+.sozluk-madde p { margin: 0 0 .5rem; }
+@media (max-width: 42rem) { .sozluk-madde { grid-template-columns: 1fr; } }

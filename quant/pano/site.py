@@ -1,4 +1,4 @@
-"""Canlı pano: data/ klasöründen statik HTML sayfaları üretir (JavaScript, çerçeve ve dış istek yok)."""
+"""Canlı pano: data/ klasöründen statik HTML sayfaları üretir (çerçeve ve dış istek yok; tek betik sozluk.js)."""
 
 from __future__ import annotations
 
@@ -16,10 +16,11 @@ from quant.pano.data import (
     REPLAY_ANCHOR, REPO_URL, SITE_URL, TARGET_1S, TARGET_2S, band_status, cause_scores, coverage, frozen_forecasts,
     live_status, shock_log, tr_date, tr_number, tr_pct,
 )
-from quant.pano.plain import z_badge, z_sentences
+from quant.pano.plain import glossary_list, mark_terms, z_badge, z_sentences
 
 PAGES = (("index.html", "Ana sayfa"), ("tahmin.html", "Tahmin ve bant"), ("sok-gunlugu.html", "Şok günlüğü"),
-         ("gecmis-testi.html", "Geçmiş testi"), ("yontem.html", "Yöntem"), ("hakkinda.html", "Hakkında"))
+         ("gecmis-testi.html", "Geçmiş testi"), ("yontem.html", "Yöntem"),
+         ("sozluk.html", "Sözlük"), ("hakkinda.html", "Hakkında"))
 FIGURES = ("sekil_canli_BRENT.png", "sekil_canli_NAS100.png", "sekil_canli_XAUUSD.png",
            "sekil_01_kapsama.png", "sekil_02_oynaklik.png", "sekil_03_hata.png")
 METHOD_TR = {"ham": "Ham (k = 1)", "ortanca": "Ortanca (kullanılan)", "yari_yol": "Yarı yol: (1 + ortanca) / 2",
@@ -290,7 +291,15 @@ def page_about() -> tuple[str, str]:
 """
 
 
-BUILDERS = (page_index, page_forecast, page_shocks, page_backtest, page_method, page_about)
+def page_glossary() -> tuple[str, str]:
+    return "Sözlük", f"""
+<h1>Sözlük</h1>
+<p class="giris">Panoda geçen terimlerin günlük dildeki anlamı, lise matematiğindeki karşılığı ve projeden bir örnek.</p>
+{glossary_list()}
+"""
+
+
+BUILDERS = (page_index, page_forecast, page_shocks, page_backtest, page_method, page_glossary, page_about)
 
 
 def _layout(file: str, title: str, body: str, updated: str) -> str:
@@ -305,6 +314,7 @@ def _layout(file: str, title: str, body: str, updated: str) -> str:
 <link rel="canonical" href="{SITE_URL}{"" if file == "index.html" else file}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%231F3A5F'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="stil.css">
+<script src="sozluk.js" defer></script>
 </head>
 <body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
@@ -322,10 +332,13 @@ def build_site(out: Path) -> list[Path]:
     updated = max(s["close_date"] for s in live_status())
     for name in FIGURES:
         shutil.copyfile(FIGURE_DIR / name, out / "img" / name)
-    shutil.copyfile(Path(__file__).with_name("stil.css"), out / "stil.css")
+    for name in ("stil.css", "sozluk.js"):
+        shutil.copyfile(Path(__file__).with_name(name), out / name)
     written = []
     for (file, _), build in zip(PAGES, BUILDERS):
         title, body = build()
+        if file != "sozluk.html":  # sözlük sayfasında açıklamalar zaten açık duruyor
+            body = mark_terms(body)
         (out / file).write_text(_layout(file, title, body, updated), encoding="utf-8")
         written.append(out / file)
     return written
