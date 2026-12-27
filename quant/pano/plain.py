@@ -144,3 +144,9 @@ def sixty_seconds() -> str:
     t = texts()["altmis_saniye"]
     return (f'<section class="ozet"><h2>{escape(t["baslik"])}</h2><p class="giris">{escape(t["giris"])}</p>'
             f'<ol class="adimlar">{_steps(t["adimlar"])}</ol></section>')
+
+
+def shock_story() -> str:
+    """Şok günlüğünün başındaki örnek vaka (dikey zaman çizgisi)."""
+    t = texts()["sok_hikayesi"]
+    return f'<section><h2>{escape(t["baslik"])}</h2><ol class="zaman">{_steps(t["adimlar"])}</ol></section>'

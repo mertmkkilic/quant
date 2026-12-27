@@ -16,7 +16,7 @@ from quant.pano.data import (
     REPLAY_ANCHOR, REPO_URL, SITE_URL, TARGET_1S, TARGET_2S, band_status, cause_scores, coverage, frozen_forecasts,
     live_status, shock_log, tr_date, tr_number, tr_pct,
 )
-from quant.pano.plain import explain, glossary_list, mark_terms, sixty_seconds, z_badge, z_sentences
+from quant.pano.plain import explain, glossary_list, mark_terms, shock_story, sixty_seconds, z_badge, z_sentences
 
 PAGES = (("index.html", "Ana sayfa"), ("tahmin.html", "Tahmin ve bant"), ("sok-gunlugu.html", "Şok günlüğü"),
          ("gecmis-testi.html", "Geçmiş testi"), ("yontem.html", "Yöntem"),
@@ -196,6 +196,7 @@ def page_shocks() -> tuple[str, str]:
     return "Şok günlüğü", f"""
 <h1>Şok günlüğü</h1>
 <p class="giris">Fiyat beklenenden {tr_number(SHOCK_Z, 1)}σ ya da daha çok saptığında makine bir neden önerir. Öneri, insan etiketiyle karşılaştırılır.</p>
+{shock_story()}
 <h2>Makine ne kadar doğru buldu?</h2>
 {table(["Yöntem", "Etiketli vakalar", "Denetçi’nin incelediği vakalar"], rows, {1, 2}, "Neden bulma karnesi")}
 <p class="not">Vaka sayısı az olduğu için bu oranlar kesin bir başarı ölçüsü değildir. Listenin sonradan etiketlenen son {unscored} şoku bu oranlara katılmaz.</p>

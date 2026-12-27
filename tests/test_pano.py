@@ -141,3 +141,15 @@ def test_home_starts_with_sixty_seconds():
 
     assert page_index()[1].strip().startswith(sixty_seconds())
     assert sixty_seconds().count("<li>") == 4
+
+
+def test_shock_story_comes_before_the_score_and_matches_the_case():
+    from quant.pano.data import shock_log, tr_number
+    from quant.pano.plain import shock_story
+    from quant.pano.site import page_shocks
+
+    html = page_shocks()[1]
+    assert html.index(shock_story()) < html.index("Makine ne kadar doğru buldu?")
+    case = next(e for e in shock_log() if e["date"] == "2026-10-30")
+    for number in (tr_number(abs(case["move_pct"])), tr_number(case["z"]), tr_number(case["confidence"])):
+        assert number in shock_story()
