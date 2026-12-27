@@ -46,9 +46,15 @@ Rapor 28 Aralık'ta TÜBİTAK'a gidiyor. Baş analist bu akşam raporu yazıyor;
       > **Bulunmayanlar:** açık yazılmış soyad, okul adı, aile bilgisi, kişisel e-posta, telefon, adres, şehir. (`CLAUDE.md:43`'teki e-posta Anthropic'in noreply adresi;
       > telefona benzeyen eşleşmeler fiyat ondalıkları.) Commit yazarı GitHub'ın noreply adresi. Commit geçmişi okul, aile, soyad ve
       > e-posta için ayrıca arandı, eşleşme yok. Sınırlılık: arama anahtar sözcüklerle yapıldı; görsellerin içindeki yazılar tek tek okunmadı.
-- [ ] **0.3 README vitrini (Türkçe).** Üç cümlelik özet; ana bulgular tablosu (geçmiş testi kapsama, navigasyon 5/6 Denetçi'nin incelediği vakalarda, parmak izi 0/7,
+- [x] **0.3 README vitrini (Türkçe).** Üç cümlelik özet; ana bulgular tablosu (geçmiş testi kapsama, navigasyon 5/6 Denetçi'nin incelediği vakalarda, parmak izi 0/7,
       canlı karne); 3 şekil (`sekil_01_kapsama.png`, `sekil_korelasyon.png`, `sekil_canli_NAS100.png`); "Nasıl çalıştırılır"; dondurulmuş tahminlerin hash'leri
       ve "GitHub noter" açıklaması; yapay zekâ kullanım notu (kod yazılım ajanı tarafından, fikir/kararlar/etiketler Mert). Parlak rozet ve emoji yok.
+      > **Not (27 Aralık):** `README.md` yenilendi. Tabloları `scripts/build_readme.py` `data/` klasöründen üretir (ortak okuyucu `quant/pano/data.py`);
+      > README eski kalırsa `tests/test_pano.py` kırmızıya düşer. Karne her yenilendiğinde bu komut da çalıştırılmalı.
+      > - **5/6 sayısının tanımı (rapor için önemli):** Denetçi'nin incelediği 6 vakada doğru kök neden **ilk iki rotada** 5/6. **Birinci rotada
+      >   yalnızca 3/6.** Tüm etiketli vakalarda sırasıyla 6/7 ve 4/7. README dört sayıyı da veriyor; raporda "5/6" tek başına yazılmamalı.
+      > - 9 dondurulmuş tahminin hash'i yeniden hesaplandı, hepsi tutuyor.
+      > - "GitHub noter" bölümüne sınırlılık yazıldı: commit tarihini gönderen bilgisayar yazar, tek başına kesin zaman damgası değildir.
 - [ ] **0.4 Canlı pano (GitHub Pages), en fazla 2 saat.** Çerçevesiz statik HTML (tek `site/` klasörü, derleme aracı yok), Türkçe, CLAUDE.md paleti,
       IBM Plex Sans veya sistem yazı tipi. Sayfalar: Ana sayfa (üç enstrümanın son durumu: bant içi/dışı, son şok; "Mert ve Model" karşılaştırma kutusu),
       Tahmin ve bant (sekil_canli_*), Şok günlüğü (tablo_parmakizi_navigasyon + canli_2026-12 etiketleri: tarih, hareket, rota-1, Mert'in etiketi, analist notu),
