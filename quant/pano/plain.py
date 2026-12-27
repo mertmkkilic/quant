@@ -22,16 +22,24 @@ def texts() -> dict:
 
 # --- Sayıya kelime (z etiketleri) ---
 
-def z_level(z: float) -> dict:
-    """|z| değerinin düştüğü eşik satırı: alt ≤ |z| < üst."""
-    for level in texts()["z_etiketleri"]["esikler"]:
+def z_level(z: float, shock: bool = False) -> dict:
+    """|z| değerinin düştüğü eşik satırı: alt ≤ |z| < üst.
+
+    shock=True: 1/5 günlük şok z'si. Kümülatif sapmada "Şok" etiketi kullanılmaz; |z| ≥ 2 hep "Sıra dışı"dır
+    (ceviri.json → z_etiketleri.kullanim).
+    """
+    levels = texts()["z_etiketleri"]["esikler"]
+    if not shock:
+        *calm, last, _ = levels
+        levels = [*calm, last | {"ust": None}]
+    for level in levels:
         if abs(z) >= level["alt"] and (level["ust"] is None or abs(z) < level["ust"]):
             return level
     raise ValueError(f"z = {z} için etiket yok.")
 
 
-def z_badge(z: float) -> str:
-    level = z_level(z)
+def z_badge(z: float, shock: bool = False) -> str:
+    level = z_level(z, shock)
     return f'<span class="rozet {escape(level["renk"])}">{escape(level["etiket"])}</span>'
 
 

@@ -85,6 +85,13 @@ def test_qr_image_matches_site_address_and_prints_at_least_3_cm():
 def test_z_label_uses_absolute_value_and_lower_bound(z, label):
     from quant.pano.plain import z_level
 
+    assert z_level(z, shock=True)["etiket"] == label
+
+
+@pytest.mark.parametrize("z, label", [(-0.88, "Normal"), (1.5, "Dikkat"), (2.0, "Sıra dışı"), (-2.5, "Sıra dışı"), (4.0, "Sıra dışı")])
+def test_cumulative_z_is_never_called_a_shock(z, label):
+    from quant.pano.plain import z_level
+
     assert z_level(z)["etiket"] == label
 
 

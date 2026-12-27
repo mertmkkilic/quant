@@ -182,7 +182,7 @@ def _shock_article(e: dict) -> str:
     body = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
     return (f'<article class="sok"><header><h3>{tr_date(e["date"])}, {e["name"]}</h3><span class="hareket {direction}">{tr_pct(e["move_pct"], 2, True)}</span>'
             f'<span class="not">{e["window"]} günlük hareket</span>'
-            f'<span class="not">z {tr_number(e["z"], sign=True)}</span>{z_badge(e["z"])}</header><dl>{body}</dl>{details}</article>')
+            f'<span class="not">z {tr_number(e["z"], sign=True)}</span>{z_badge(e["z"], shock=True)}</header><dl>{body}</dl>{details}</article>')
 
 
 def page_shocks() -> tuple[str, str]:

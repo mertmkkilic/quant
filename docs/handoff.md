@@ -119,6 +119,25 @@ Metinlerde bir hata ya da veriyle çelişki görürsen düzeltme, handoff'a yaz.
 > 6. **Kullanılmayan metinler:** `sekil_kontrat_gecisi`, `sekil_korelasyon`, `sekil_olay_pencereleri` panoda olmadığı için gösterilmiyor. Kapsama, çeyrek sonu
 >    hatası, hash, yöntem ve makine karnesi tablolarının kendi açıklama metni yok.
 
+## Öncelik 0c: Bağımsız doğrulama (27 Aralık gecesi, baş analistten)
+
+- [x] **0c.1 ceviri.json düzeltmeleri yayına:** Baş analist senin bulduğun 1–5 numaralı sorunları `data/pano/ceviri.json` içinde düzeltti
+      (parmak izi örneği, 60 saniye 4. adım, kontrat geçişi metni, şok günlüğü etiket notu, v1 tanımı, COVID katları, yarı yol ifadesi).
+      Yeni alan: `z_etiketleri.kullanim` — "Şok" etiketi yalnızca günlük (1/5 günlük) z için; kümülatif |z| ≥ 2 her zaman "Sıra dışı". Bunu uygula.
+      Testler → commit → push → yayını kontrol et.
+      > **Not (27 Aralık gecesi):** yayında. `z_etiketleri.kullanim` uygulandı: "Şok" yalnızca 1/5 günlük z'de; kümülatif |z| ≥ 2 hep "Sıra dışı".
+      > - Şok günlüğü artık **eskiden yeniye** sıralı. Yeni metin "ilk yedi satır / son üç satır" diyor; eski sırada (yeniden eskiye) bu yanlış olurdu.
+      > - **Yeni metinde kalan yanlış:** `sozluk` → "Parmak izi kuralı": "üçü birlikte düşüyorsa 'genel risk kaçışı' der". Kod bu örüntüye **"Belirsiz (birden
+      >   fazla imza)"** der, çünkü "Fed şahin" kuralı Brent'e bakmaz (`"*"`) ve o da eşleşir (`quant/fingerprint/rules.py:35-37, 47-49, 102-104`).
+      >   Doğru ikinci örnek: "petrol düşer, Nasdaq düşer, altın yükselirse 'resesyon / büyüme korkusu'". Aynı hata raporda da var (0c.2).
+      > - **Küçük:** kalibrasyon örneğinde Brent için k = 2,96; "üç katından fazlaydı" yalnızca Nasdaq (3,39) için doğru.
+- [ ] **0c.2 Rapor doğrulaması (en önemli iş):** `docs/ozel/quant_tubitak_rapor_taslak1.pdf` dosyasını baştan sona oku ve her sayısal ve yöntemsel
+      iddiayı kod (`quant/`, `scripts/`) ve veriyle (`data/`) karşılaştır. Rapor git dışında; dosyaya dokunma, düzeltme yapma.
+      Bulduklarını handoff'a şu biçimde yaz: sayfa, rapordaki cümle (kısa), neden yanlış/yanıltıcı, doğrusu, kaynak dosya:satır.
+      Önem sırasına koy: (1) yanlış, (2) yanıltıcı, (3) küçük. Özellikle kontrol et: yöntem tanımları (v0/v1 seçimi, σ, bant, şok, epizot, parmak izi,
+      navigasyon formülleri ve sabitleri, Denetçi), geçmiş testi sayıları, canlı karne, kontrat düzeltmesi, korelasyon, olay pencereleri,
+      Gazeteci maliyeti, iş-zaman çizelgesinin git geçmişiyle uyumu, hash'ler (Ek 1).
+
 ## Öncelik 1 (24 Aralık)
 
 - [x] **Tahmin karnesi (canlı ara sonuç).** v0, v1 ve Mert'in tahminleri için bugünkü durum: son kapanış,

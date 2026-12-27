@@ -139,7 +139,7 @@ def shock_log() -> list[dict]:
             "verified": labelled["verified_detail"] if labelled else None,
             "december": december.get((code, day)),
         })
-    return sorted(out, key=lambda e: (e["date"], e["name"]), reverse=True)
+    return sorted(out, key=lambda e: (e["date"], e["name"]))  # eskiden yeniye: sok_gunlugu açıklaması bu sırayı anlatır
 
 
 def frozen_forecasts() -> list[dict]:
