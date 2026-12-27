@@ -4,6 +4,42 @@ Her madde bittiğinde `[x]` yap ve altına bir satır not düş: hangi komut, ha
 Rapora girecek şekiller `data/report_figures/` altına `sekil_XX_kisa-ad.png` (300 dpi) olarak, tablolar
 `data/report_tables/` altına CSV olarak yazılır. Sayılar elle değil, bu dosyalardan rapora geçer.
 
+## Öncelik 0: TESLİM (27 Aralık akşamı, baş analistten)
+
+Rapor 28 Aralık'ta TÜBİTAK'a gidiyor. Baş analist bu akşam raporu yazıyor; sen paralelde şunları yap, sırayla, her birinden sonra commit + push:
+
+- [x] **0.1 Son veri kesiti (önce bu, rapor bu sayıları bekliyor).** Son kapanış 24 Aralık 2026 (25 Noel, 26–27 hafta sonu).
+      `scripts/scorecard.py --label baslangic`, `scripts/track.py --label baslangic` ve `scripts/replay_scorecard.py --anchor 2026-08-31` yeniden çalıştır.
+      Nasdaq'ta eksik gün (22 Aralık) hâlâ eksikse handoff'a yaz. Çıktı: güncel `data/report_tables/*` ve `sekil_canli_*.png`.
+      Not olarak: her enstrümanın son kapanışı, v0/v1 z, Mert'in hedefe ilerlemesi, canlı dönemdeki şok sayısı.
+      > **Not (27 Aralık):** üç komut çalıştı → `tablo_karne_canli.csv`, `sekil_canli_{BRENT,NAS100,XAUUSD}.png`, `data/journal/baslangic/`.
+      > Üç enstrümanda da son kapanış **24 Aralık 2026** (tahminden sonra 19 işlem günü). **Nasdaq'ın eksik 22 Aralık satırı geldi** (27.528,26); eksik gün yok.
+      >
+      > | Enstrüman | Son kapanış | v0 z | v1 z | Mert: hedefe ilerleme | Şok |
+      > |---|---|---|---|---|---|
+      > | Brent | 87,94 | −0.73 | −0.88 | −%30.5 | 0 |
+      > | Nasdaq-100 | 28.003,51 | +0.49 | +0.51 | +%39.0 | 0 |
+      > | Altın | 3.651,50 | +0.24 | +0.04 | +%3.3 | 0 |
+      >
+      > - v0 ve v1 üçünde de iç bantta. Fiyat, Mert'in üç %90 aralığının da dışında (aralık 31 Mart 2027 için; henüz "yanlış" demek değil).
+      > - Canlı dönemde **0 şok**; eşiğe (2.5) en çok yaklaşan gün Brent 11 Aralık, z −2.19.
+      > - Brent 23 Aralık'taki nottan sonra iki günde −%3.5 ve −%3.0 düştü (düzeltilmiş getiri); eski −%6.3 ilerleme sayısı artık geçersiz.
+      > - Parmak izi / navigasyon tablosu değişmedi: 0/7, 4/7, 6/7. `replay_scorecard.py` kayıtlı epizodları okur; `replay.py` yeniden
+      >   çalıştırılmadı (istenmedi), yani geriye dönük deneme verisi 21 Aralık'ta (Nasdaq) bitiyor.
+- [ ] **0.2 Gizlilik taraması.** Tüm takip edilen dosyalarda (git ls-files) isim-soyisim, okul, aile, e-posta, telefon, adres, konum geçen satırları listele.
+      Kod ve commit yazar bilgisi hariç. Silme veya değiştirme YAPMA; listeyi handoff'a yaz, Mert karar verir.
+- [ ] **0.3 README vitrini (Türkçe).** Üç cümlelik özet; ana bulgular tablosu (geçmiş testi kapsama, navigasyon 5/6 Denetçi'nin incelediği vakalarda, parmak izi 0/7,
+      canlı karne); 3 şekil (`sekil_01_kapsama.png`, `sekil_korelasyon.png`, `sekil_canli_NAS100.png`); "Nasıl çalıştırılır"; dondurulmuş tahminlerin hash'leri
+      ve "GitHub noter" açıklaması; yapay zekâ kullanım notu (kod yazılım ajanı tarafından, fikir/kararlar/etiketler Mert). Parlak rozet ve emoji yok.
+- [ ] **0.4 Canlı pano (GitHub Pages), en fazla 2 saat.** Çerçevesiz statik HTML (tek `site/` klasörü, derleme aracı yok), Türkçe, CLAUDE.md paleti,
+      IBM Plex Sans veya sistem yazı tipi. Sayfalar: Ana sayfa (üç enstrümanın son durumu: bant içi/dışı, son şok; "Mert ve Model" karşılaştırma kutusu),
+      Tahmin ve bant (sekil_canli_*), Şok günlüğü (tablo_parmakizi_navigasyon + canli_2026-12 etiketleri: tarih, hareket, rota-1, Mert'in etiketi, analist notu),
+      Geçmiş testi (sekil_01–03 + kalibrasyon tablosu), Yöntem (formüller ve lise karşılıkları), Hakkında (yapay zekâ kullanımı, repo bağlantısı).
+      Veri `scripts/build_site.py` ile `data/` klasöründen üretilsin (sayılar elle yazılmasın). Yayın: `.github/workflows/pages.yml` (push'ta derle ve yayınla),
+      Pages'i `gh api` ile "workflow" kaynağına çevir. Adres: https://mertmkkilic.github.io/quant/ . 2 saatte bitmezse çalışan hali yayınla, not düş.
+- [ ] **0.5 QR kod.** Pano adresi için siyah-beyaz QR kod: `data/report_figures/qr_pano.png` (300 dpi, en az 3 cm basılacak). Adres canlıya çıkmadan da üretilebilir.
+- [ ] **0.6 Otomatik günlük güncelleme: YAPMA.** Teslimden sonra (29 Aralık+) ele alınacak.
+
 ## Öncelik 1 (24 Aralık)
 
 - [x] **Tahmin karnesi (canlı ara sonuç).** v0, v1 ve Mert'in tahminleri için bugünkü durum: son kapanış,
