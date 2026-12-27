@@ -91,3 +91,9 @@ footer { border-top: 1px solid var(--grid); color: var(--muted); font-size: .92r
 .sozluk-madde h2 { font-size: 1.1rem; margin: 0; }
 .sozluk-madde p { margin: 0 0 .5rem; }
 @media (max-width: 42rem) { .sozluk-madde { grid-template-columns: 1fr; } }
+
+.aciklama { max-width: 44rem; margin: 1.5rem 0 1rem; padding: .8rem 1.1rem; background: #EEF1F6; border-radius: 4px; }
+.kutu .aciklama { background: var(--paper); }
+.aciklama p { margin: 0; }
+.aciklama .aciklama-ad { font-weight: 700; color: var(--navy); }
+.aciklama + figure { margin-top: 1rem; }

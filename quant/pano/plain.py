@@ -122,3 +122,12 @@ def mark_terms(body: str) -> str:
 
 def glossary_list() -> str:
     return "".join(f'<section class="sozluk-madde"><h2>{escape(e["terim"])}</h2><div>{_box(e)}</div></section>' for e in texts()["sozluk"])
+
+
+# --- Grafik ve tablo açıklamaları ---
+
+def explain(key: str) -> str:
+    """Grafiğin ya da tablonun hemen üstüne konan "Bu grafik ne söylüyor?" kutusu. Üç canlı grafiğin metni ortaktır."""
+    notes = texts()["grafik_aciklamalari"]
+    text = notes["sekil_canli" if key.startswith("sekil_canli") else key]
+    return f'<aside class="aciklama"><p class="aciklama-ad">{escape(notes["baslik"])}</p><p>{escape(text)}</p></aside>'

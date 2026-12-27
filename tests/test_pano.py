@@ -120,3 +120,16 @@ def test_marking_terms_does_not_change_visible_text():
         body = build()[1]
         marked = mark_terms(body).split('<div popover')[0]
         assert re.sub(r"<[^>]+>", "", marked) == re.sub(r"<[^>]+>", "", body)
+
+
+def test_every_figure_has_its_explanation_right_above():
+    import re
+
+    from quant.pano.plain import explain
+    from quant.pano.site import BUILDERS, FIGURES
+
+    html = "".join(build()[1] for build in BUILDERS)
+    for name in FIGURES:
+        assert re.search(re.escape(explain(name)) + rf'<figure><img src="img/{re.escape(name)}"', html), name
+    for key in ("karne", "kalibrasyon_tablosu", "sok_gunlugu"):
+        assert html.count(explain(key)) == 1

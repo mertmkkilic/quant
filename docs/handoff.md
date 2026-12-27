@@ -90,7 +90,7 @@ Metinlerde bir hata ya da veriyle çelişki görürsen düzeltme, handoff'a yaz.
       küçük bir kutu açılsın: terim, `gunluk`, "Lise karşılığı: `lise`", "Örnek: `ornek`". Telefonda dokunmayla çalışmalı (yalnızca hover yetmez).
       Ayrıca yeni bir **Sözlük** sayfası: tüm terimler tek listede. Eşleştirme `anahtar` alanıyla; tek harfli anahtarlar (k, r, z) yalnızca
       tam kelime/sembol olarak eşleşsin, kelime içinde değil.
-- [ ] **0b.3 Grafik açıklamaları:** her grafik ve tablonun hemen üstünde "Bu grafik ne söylüyor?" başlıklı iki cümlelik kutu (`grafik_aciklamalari`;
+- [x] **0b.3 Grafik açıklamaları:** her grafik ve tablonun hemen üstünde "Bu grafik ne söylüyor?" başlıklı iki cümlelik kutu (`grafik_aciklamalari`;
       `sekil_canli` üç canlı grafik için ortak; `kalibrasyon_tablosu`, `sok_gunlugu`, `karne` ilgili tablolar için).
 - [ ] **0b.4 "60 saniyede proje":** ana sayfanın en üstüne, mevcut içerikten önce `altmis_saniye` (dört adım, yan yana kartlar; telefonda alt alta).
 - [ ] **0b.5 "Bir şokun hikâyesi":** Şok günlüğü sayfasının başına `sok_hikayesi` (adım adım dikey zaman çizgisi).

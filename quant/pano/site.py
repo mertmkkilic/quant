@@ -16,7 +16,7 @@ from quant.pano.data import (
     REPLAY_ANCHOR, REPO_URL, SITE_URL, TARGET_1S, TARGET_2S, band_status, cause_scores, coverage, frozen_forecasts,
     live_status, shock_log, tr_date, tr_number, tr_pct,
 )
-from quant.pano.plain import glossary_list, mark_terms, z_badge, z_sentences
+from quant.pano.plain import explain, glossary_list, mark_terms, z_badge, z_sentences
 
 PAGES = (("index.html", "Ana sayfa"), ("tahmin.html", "Tahmin ve bant"), ("sok-gunlugu.html", "Şok günlüğü"),
          ("gecmis-testi.html", "Geçmiş testi"), ("yontem.html", "Yöntem"),
@@ -40,7 +40,7 @@ def table(head: list[str], rows: list[list[str]], numeric: set[int] = frozenset(
 
 
 def figure(name: str, alt: str, caption: str) -> str:
-    return f'<figure><img src="img/{name}" alt="{escape(alt)}" loading="lazy"><figcaption>{caption}</figcaption></figure>'
+    return explain(name) + f'<figure><img src="img/{name}" alt="{escape(alt)}" loading="lazy"><figcaption>{caption}</figcaption></figure>'
 
 
 def _inline(text: str) -> str:
@@ -131,6 +131,7 @@ Son veri: {tr_date(latest)}. Canlı dönemdeki {s0["days"]} işlem gününde {sh
 {tr_number(SHOCK_Z, 1)}σ ya da daha fazla sapmasıdır.</p>
 <section class="kutu"><h2>Mert ve Model</h2>
 <p>31 Mart 2027 için dondurulmuş tahminler. İlerleme, başlangıçtan hedefe giden yolun alınan kısmıdır; eksi değer ters yönü gösterir. Kazanan çeyrek sonunda belli olur.</p>
+{explain("karne")}
 {versus}</section>
 """
 
@@ -203,6 +204,7 @@ Farkın ana nedeni oynaklıktır: Nasdaq-100 için beklenen günlük σ canlı t
 Aynı hareket, daha sakin bir beklentiye göre daha büyük bir sürprizdir. 30 Kasım farklıdır: o şok 5 günlük hareketten gelir ve canlı takipte henüz 5 gün dolmamıştı.</p>
 <h2>Vakalar</h2>
 <p class="not">“Doğrulanmış etiket” Mert’in kaynak önerisi, haber taraması ve Denetçi ajanının incelemesiyle oluştu. “Mert’in etiketi” Mert’in birebir metnidir; analist notu onu değiştirmez.</p>
+{explain("sok_gunlugu")}
 {"".join(_shock_article(e) for e in log)}
 """
 
@@ -224,6 +226,7 @@ def page_backtest() -> tuple[str, str]:
 {figure("sekil_01_kapsama.png", "Ham ve kalibre bantların kapsama oranları", "Kalibre bant daha dardır. Bedeli: Brent ve Nasdaq-100’de kapsama hedefin altında kalır.")}
 <h2>Kalibrasyon seçimi sonucu ne kadar değiştiriyor?</h2>
 <p>Üç enstrümanın ortalaması. Ortanca yöntemi korundu; diğerleri yalnızca duyarlılık analizidir, çünkü aynı veride en iyi görüneni seçmek aşırı uyum riski taşır.</p>
+{explain("kalibrasyon_tablosu")}
 {table(["Yöntem", "Ortalama k", "±1σ kapsama", "±2σ kapsama", "±1σ genişliği"], cal_rows, {1, 2, 3, 4}, "Kalibrasyon duyarlılığı")}
 <h2>Piyasa oynaklığı doğru tahmin ediyor mu?</h2>
 {figure("sekil_02_oynaklik.png", "Beklenen ve gerçekleşen oynaklık, çeyrek çeyrek", "Opsiyon piyasasının beklediği oynaklık ile sonradan gerçekleşen oynaklık.")}
