@@ -26,8 +26,26 @@ Rapor 28 Aralık'ta TÜBİTAK'a gidiyor. Baş analist bu akşam raporu yazıyor;
       > - Brent 23 Aralık'taki nottan sonra iki günde −%3.5 ve −%3.0 düştü (düzeltilmiş getiri); eski −%6.3 ilerleme sayısı artık geçersiz.
       > - Parmak izi / navigasyon tablosu değişmedi: 0/7, 4/7, 6/7. `replay_scorecard.py` kayıtlı epizodları okur; `replay.py` yeniden
       >   çalıştırılmadı (istenmedi), yani geriye dönük deneme verisi 21 Aralık'ta (Nasdaq) bitiyor.
-- [ ] **0.2 Gizlilik taraması.** Tüm takip edilen dosyalarda (git ls-files) isim-soyisim, okul, aile, e-posta, telefon, adres, konum geçen satırları listele.
+- [x] **0.2 Gizlilik taraması.** Tüm takip edilen dosyalarda (git ls-files) isim-soyisim, okul, aile, e-posta, telefon, adres, konum geçen satırları listele.
       Kod ve commit yazar bilgisi hariç. Silme veya değiştirme YAPMA; listeyi handoff'a yaz, Mert karar verir.
+      > **Not (27 Aralık):** takip edilen bütün dosyalar arandı (satır numaraları `faa3ada` commit'ine göre). Hiçbir şey silinmedi, değiştirilmedi.
+      > Depo herkese açık olduğu için bulunan bilgi burada tekrar yazılmadı, yalnızca yeri verildi.
+      >
+      > **Mert'in karar vereceği yerler**
+      > 1. `CLAUDE.md:4` — ad + sınıf düzeyi + yarışma alanı aynı satırda. Kimliği en çok daraltan satır bu.
+      > 2. `docs/handoff.md:39` — GitHub kullanıcı adı (ad ve büyük olasılıkla soyad içeriyor). Depo adresinde, commit yazarında ve pano
+      >    adresinde de aynı ad var; satırı silmek tek başına bir şey değiştirmez.
+      > 3. `docs/mert_girdileri.md:6` — kişisel bölümlerin varlığından söz ediyor, içeriği yok (içerik `docs/ozel/` altında ve git dışında).
+      > 4. `docs/mert_girdileri.md:8-14`, `data/labels/canli_2026-12.json` (`mert_*` alanları) ve `data/forecasts/human/*.json:12,18` —
+      >    Mert'in birebir metinleri. Kişisel bilgi yok, ama kendi sözleri herkese açık. Tahmin dosyaları dondurulmuştur, değiştirilemez.
+      > 5. `CLAUDE.md:44` — özel bir Claude oturumunun bağlantısı (her commit mesajında da var).
+      >
+      > **Yalnızca "Mert" adı geçen yerler:** `CLAUDE.md` (11, 38, 74, 77), `ROADMAP.md` (29, 37), `docs/handoff.md`, `docs/mert_girdileri.md`,
+      > `data/labels/*.json`, `data/report_tables/tablo_karne_canli.csv` (4, 7, 10); ayrıca `sekil_canli_*` ve `data/charts/*` görsellerinin açıklama kutusu.
+      >
+      > **Bulunmayanlar:** açık yazılmış soyad, okul adı, aile bilgisi, kişisel e-posta, telefon, adres, şehir. (`CLAUDE.md:43`'teki e-posta Anthropic'in noreply adresi;
+      > telefona benzeyen eşleşmeler fiyat ondalıkları.) Commit yazarı GitHub'ın noreply adresi. Commit geçmişi okul, aile, soyad ve
+      > e-posta için ayrıca arandı, eşleşme yok. Sınırlılık: arama anahtar sözcüklerle yapıldı; görsellerin içindeki yazılar tek tek okunmadı.
 - [ ] **0.3 README vitrini (Türkçe).** Üç cümlelik özet; ana bulgular tablosu (geçmiş testi kapsama, navigasyon 5/6 Denetçi'nin incelediği vakalarda, parmak izi 0/7,
       canlı karne); 3 şekil (`sekil_01_kapsama.png`, `sekil_korelasyon.png`, `sekil_canli_NAS100.png`); "Nasıl çalıştırılır"; dondurulmuş tahminlerin hash'leri
       ve "GitHub noter" açıklaması; yapay zekâ kullanım notu (kod yazılım ajanı tarafından, fikir/kararlar/etiketler Mert). Parlak rozet ve emoji yok.
