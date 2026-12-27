@@ -94,8 +94,30 @@ Metinlerde bir hata ya da veriyle çelişki görürsen düzeltme, handoff'a yaz.
       `sekil_canli` üç canlı grafik için ortak; `kalibrasyon_tablosu`, `sok_gunlugu`, `karne` ilgili tablolar için).
 - [x] **0b.4 "60 saniyede proje":** ana sayfanın en üstüne, mevcut içerikten önce `altmis_saniye` (dört adım, yan yana kartlar; telefonda alt alta).
 - [x] **0b.5 "Bir şokun hikâyesi":** Şok günlüğü sayfasının başına `sok_hikayesi` (adım adım dikey zaman çizgisi).
-- [ ] **0b.6 Kontrol:** telefon genişliğinde (390 px) ve masaüstünde her sayfanın ekran görüntüsünü al ve kendin bak; taşan, üst üste binen,
+- [x] **0b.6 Kontrol:** telefon genişliğinde (390 px) ve masaüstünde her sayfanın ekran görüntüsünü al ve kendin bak; taşan, üst üste binen,
       açılmayan kutu olmasın. Testleri çalıştır, commit + push, yayını doğrula. En fazla 2,5 saat; bitmeyen maddeyi not düş.
+
+> **Not (27 Aralık gecesi): 0b.1–0b.6 bitti**, https://mertmkkilic.github.io/quant/ . Metinler `data/pano/ceviri.json` dosyasından okunur
+> (`quant/pano/plain.py`); dosyayı değiştirip push etmek yeterlidir. Eski sayı ve grafikler aynı; yalnızca ekleme yapıldı.
+> - **Ek sütun:** ana sayfadaki "Mert ve Model" tablosunda z yoktu; `karne` metni z'den söz ettiği için "Modelden uzaklık (z)" sütunu eklendi.
+> - **Sözlük:** önce uzun anahtar aranır, tek harfli anahtar yalnızca uzunu sayfada yoksa kullanılır (Yöntem sayfasında r getiridir, korelasyon
+>   değil). Başlık, bağlantı, formül ve kapalı kutular işaretlenmez. "bandın" gibi ünsüzü değişen ekli biçimler `bant` anahtarıyla eşleşmez.
+> - **Denetim:** 7 sayfa, 390 px ve 1280 px, gerçek Chrome: bütün kutular açılıp kapanıyor ve ekrana sığıyor (dokunma, fare, klavye). Geniş tablolar
+>   telefonda kendi içinde yana kayar. Safari ve gerçek telefonda denenmedi.
+>
+> **Metinlerde bulunan sorunlar (düzeltilmedi, karar baş analistin):**
+> 1. **Yanlış:** `sozluk` → "Parmak izi kuralı": "petrol yükselip hisse ve altın düşüyorsa 'arz şoku' der". Kodda böyle bir kural yok; bu örüntüye
+>    "Fed şahin / faiz yükselişi" der (`quant/fingerprint/rules.py`). Petrol ve altın yükselip hisse düşerse "Jeopolitik risk" der.
+> 2. **Yanıltıcı:** `altmis_saniye` 4. adım: "bant dürüst çıktı". Bu yalnızca ham bant için söylenebilir (±2σ: 96/96/99). Kullanılan kalibre bant Brent ve
+>    Nasdaq'ta hedefin altında (±1σ 59/64, hedef 68; ±2σ 89/89, hedef 95). Geçmiş testi sayfası da bunu yazıyor.
+> 3. **Yanlış (şu an görünmüyor):** `sekil_kontrat_gecisi.png`: 2 Kasım düşüşü "gerçek bir düşüş değil". Düzeltilmiş veride de −%6,57 düşüş var; sahte olan
+>    yalnızca −%4,68'lik kısım. Raporda bu cümle kullanılmamalı.
+> 4. **Eksik:** `sok_gunlugu`: "öğrenci etiketi". 10 vakanın yalnızca son 3'ünde öğrencinin kendi etiketi var; ilk 7'si "Doğrulanmış etiket".
+> 5. **Küçük:** v1 "eğilimin her gün zayıfladığını varsayar"; canlı tahminlerde Brent'te φ = 1 (zayıflama yok), Nasdaq ve altında φ = 0 (trend yok).
+>    COVID'de "yaklaşık üç katı": Brent 3,0, Nasdaq 3,4, altın 2,2. "Yarı yol" yalnızca ±1σ'da hedefe en yakın; ±2σ'da "kırpılmış" daha yakın.
+>    `z_etiketleri`: kümülatif |z| ≥ 2,5 olursa kartta "Şok" yazar, oysa şok 1/5 günlük hareketle tanımlı (şu an böyle bir durum yok).
+> 6. **Kullanılmayan metinler:** `sekil_kontrat_gecisi`, `sekil_korelasyon`, `sekil_olay_pencereleri` panoda olmadığı için gösterilmiyor. Kapsama, çeyrek sonu
+>    hatası, hash, yöntem ve makine karnesi tablolarının kendi açıklama metni yok.
 
 ## Öncelik 1 (24 Aralık)
 

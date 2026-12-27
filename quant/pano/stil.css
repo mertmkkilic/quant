@@ -112,3 +112,6 @@ footer { border-top: 1px solid var(--grid); color: var(--muted); font-size: .92r
 .zaman li::before { content: ""; position: absolute; left: 0; top: .45rem; width: 13px; height: 13px; border-radius: 50%; background: var(--navy); }
 .zaman li:not(:last-child)::after { content: ""; position: absolute; left: 5.5px; top: 1.45rem; bottom: -.3rem; width: 2px; background: var(--band-inner); }
 .zaman p { margin: .2rem 0 0; }
+
+thead th.s { white-space: normal; }
+@media (max-width: 42rem) { .kaydir:has(.formul) td:last-child { min-width: 15rem; } }

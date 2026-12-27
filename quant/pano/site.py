@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 import shutil
+import struct
 from html import escape
 from pathlib import Path
 
@@ -40,7 +41,9 @@ def table(head: list[str], rows: list[list[str]], numeric: set[int] = frozenset(
 
 
 def figure(name: str, alt: str, caption: str) -> str:
-    return explain(name) + f'<figure><img src="img/{name}" alt="{escape(alt)}" loading="lazy"><figcaption>{caption}</figcaption></figure>'
+    # Genişlik ve yükseklik PNG başlığından: tarayıcı yeri baştan ayırır, sayfa yüklenirken kaymaz
+    width, height = struct.unpack(">II", (FIGURE_DIR / name).read_bytes()[16:24])
+    return explain(name) + f'<figure><img src="img/{name}" alt="{escape(alt)}" width="{width}" height="{height}" loading="lazy"><figcaption>{caption}</figcaption></figure>'
 
 
 def _inline(text: str) -> str:
