@@ -128,15 +128,106 @@ Metinlerde bir hata ya da veriyle çelişki görürsen düzeltme, handoff'a yaz.
       > **Not (27 Aralık gecesi):** yayında. `z_etiketleri.kullanim` uygulandı: "Şok" yalnızca 1/5 günlük z'de; kümülatif |z| ≥ 2 hep "Sıra dışı".
       > - Şok günlüğü artık **eskiden yeniye** sıralı. Yeni metin "ilk yedi satır / son üç satır" diyor; eski sırada (yeniden eskiye) bu yanlış olurdu.
       > - **Yeni metinde kalan yanlış:** `sozluk` → "Parmak izi kuralı": "üçü birlikte düşüyorsa 'genel risk kaçışı' der". Kod bu örüntüye **"Belirsiz (birden
-      >   fazla imza)"** der, çünkü "Fed şahin" kuralı Brent'e bakmaz (`"*"`) ve o da eşleşir (`quant/fingerprint/rules.py:35-37, 47-49, 102-104`).
+      >   fazla imza)"** der, çünkü "Fed şahin" kuralı Brent'e bakmaz (`"*"`) ve o da eşleşir (`quant/fingerprint/rules.py:39-40, 51-52, 102-103`).
       >   Doğru ikinci örnek: "petrol düşer, Nasdaq düşer, altın yükselirse 'resesyon / büyüme korkusu'". Aynı hata raporda da var (0c.2).
       > - **Küçük:** kalibrasyon örneğinde Brent için k = 2,96; "üç katından fazlaydı" yalnızca Nasdaq (3,39) için doğru.
-- [ ] **0c.2 Rapor doğrulaması (en önemli iş):** `docs/ozel/quant_tubitak_rapor_taslak1.pdf` dosyasını baştan sona oku ve her sayısal ve yöntemsel
+- [x] **0c.2 Rapor doğrulaması (en önemli iş):** `docs/ozel/quant_tubitak_rapor_taslak1.pdf` dosyasını baştan sona oku ve her sayısal ve yöntemsel
       iddiayı kod (`quant/`, `scripts/`) ve veriyle (`data/`) karşılaştır. Rapor git dışında; dosyaya dokunma, düzeltme yapma.
       Bulduklarını handoff'a şu biçimde yaz: sayfa, rapordaki cümle (kısa), neden yanlış/yanıltıcı, doğrusu, kaynak dosya:satır.
       Önem sırasına koy: (1) yanlış, (2) yanıltıcı, (3) küçük. Özellikle kontrol et: yöntem tanımları (v0/v1 seçimi, σ, bant, şok, epizot, parmak izi,
       navigasyon formülleri ve sabitleri, Denetçi), geçmiş testi sayıları, canlı karne, kontrat düzeltmesi, korelasyon, olay pencereleri,
       Gazeteci maliyeti, iş-zaman çizelgesinin git geçmişiyle uyumu, hash'ler (Ek 1).
+      > **Not (27 Aralık gecesi):** 16 sayfanın tamamı okundu; rapora dokunulmadı. Tablo 2, 4, 5, 6, 7 ve 8'deki bütün sayılar `data/` ile tutuyor.
+      > Aşağıda 7 yanlış, 13 yanıltıcı, 12 küçük bulgu var. Teslimden önce en az **Y1–Y7 ile N1–N5** düzeltilmeli.
+      >
+      > **(1) YANLIŞ**
+      >
+      > - **Y1 · s. 9 · "iki model de üç enstrümanda iç bandın içinde kalmış … en büyük mutlak z değeri 0,88'dir."** Yalnızca 24 Aralık kapanışı için doğru.
+      >   Dönem içinde iç bant aşıldı: Brent v1 11, 14, 15, 16 Aralık (en büyük |z| **1,56**, 15 Aralık); Brent v0 11, 14, 15 Aralık (1,27); Nasdaq v0
+      >   1 Aralık (1,34); altın v0 3 ve 4 Aralık (1,05). Şekil 6'da da görünüyor. **Doğrusu:** "24 Aralık'ta iki model de üç enstrümanda iç banttadır; dönem
+      >   boyunca dış bant hiç aşılmamış, en büyük kümülatif |z| 1,56 olmuştur (Brent, v1, 15 Aralık)." Tablo 7'deki sütun başlığı: "son gün v1 iç bantta".
+      >   Kaynak: `data/journal/baslangic/tracking/*_baslangic.csv` ve `*_v1.csv`, `z_cum` sütunu.
+      > - **Y2 · s. 15, Tablo 9 · öğrenci, ons altın: "0aa90113e852c157".** Son karakter yanlış. **Doğrusu: `0aa90113e852c153`.** Diğer 8 parmak izi doğru.
+      >   Raporun doğrulanabilirlik iddiası bu tabloya dayanıyor. Kaynak: `data/forecasts/human/XAUUSD_2026-11-28_baslangic.json`, `forecast_hash`.
+      > - **Y3 · s. 1 · "tarih, kaynak ve yön tutarlılığı otomatik kontrol edilir."** Tarih ve kaynak kontrolü var, **yön kontrolü kodda yok**. Denetçi de bunu eksik
+      >   olarak yazmış ("Yön (işaret) tutarlılığı kontrolü yok"). **Doğrusu:** "tarih ve kaynak tutarlılığı". Kaynak: `quant/agents/validate.py:39-118`;
+      >   `data/events/audit_replay_2026-08-31.json`, `systemic_issues`.
+      > - **Y4 · s. 1, 2, 5 · "güven düzeyini yapay zekâ değil kod atar."** Yalnızca API ile taranan 3 gün için doğru (30 Kasım, 1 ve 10 Aralık). Geriye dönük denemenin
+      >   (Tablo 6) kullandığı 81 olayın güvenini **ajan kendisi yazdı**; bu dosyalar `validate_daily`'den geçmedi. Kural sonradan uygulanınca 81 olayın 4'ünde
+      >   sonuç farklı çıkıyor. **Doğrusu:** "Günlük taramada güven düzeyini kod atar; geriye dönük denemenin ilk arşivinde ajan aynı kurala göre atamıştır (81 olayın
+      >   77'si kuralla uyumludur)." Kaynak: tek çağrı `scripts/gazeteci.py:95`; `quant/causal/build.py:101,168`; `data/events/stories_2026.json` (45),
+      >   `events_2026-10_2026-11.json` (36).
+      > - **Y5 · s. 5 · "üçünün birlikte düşmesi 'genel risk kaçışı' olarak sınıflandırılır."** Kod **"Belirsiz (birden fazla imza)"** döndürüyor: "Fed şahin" kuralı Brent'e
+      >   bakmadığı için o da eşleşiyor (çalıştırılarak denendi). **Doğrusu (örnek değişsin):** "petrol ve Nasdaq-100 düşerken altının yükselmesi 'resesyon / büyüme
+      >   korkusu'". Kaynak: `quant/fingerprint/rules.py:39-40, 51-52, 102-103`.
+      > - **Y6 · s. 4 · "Birbirine en çok iki işlem günü uzaklıktaki şok günleri tek bir epizot".** Kod, **aralarında en çok iki sakin gün** olanları birleştiriyor; yani uzaklık
+      >   en çok **üç** işlem günü. Kaynak: `quant/deviation/engine.py:121-126` (`<= gap + 1`), `quant/config.py:81`.
+      > - **Y7 · s. 4, 5, 9, 10, 15 · "27 Kasım 2026'da dondurulan" tahminler.** 27 Kasım son **veri** günü; altı model tahmini de **28 Kasım'da** (cumartesi) üretilip
+      >   kaydedildi (v0 18.07, v1 19.35–19.41 UTC; commit 21.16 ve 22.58, TSİ). Arada seans olmadığı için sonuç değişmez, ama hakem git'e bakarsa tarih tutmaz.
+      >   **Doğrusu:** "27 Kasım kapanışıyla kurulup 28 Kasım 2026'da dondurulan". Kaynak: `data/forecasts/*.json`, `created_at_utc`; commit `7f791f2`, `09c2468`.
+      >
+      > **(2) YANILTICI**
+      >
+      > - **N1 · s. 1, 10, 13 · "Canlı dönemdeki üç şok", "Canlı şokların etiketlenmesi", "canlı dönemde üç [şok]".** Rapor s. 9'da canlı dönemde **hiç şok yok** diyor; çelişki.
+      >   Bu üç gün 31 Ağustos çapalı geriye dönük denemenin şoklarıdır. **Doğrusu:** "canlı döneme denk gelen, geriye dönük denemenin şok saydığı üç gün".
+      >   Kaynak: `data/report_tables/tablo_sok_canli_replay.csv`; `data/labels/canli_2026-12.json`, `description`.
+      > - **N2 · s. 1, 13 · "Olayların gecikmeli ve zincirleme etkisini hesaba katan navigasyon … doğru kök nedeni bulmuştur."** Algoritma bunu yapabiliyor, ama sonuçlar bunu
+      >   göstermiyor: Tablo 6'daki 7 vakanın ilk iki rotasında (14 rota) **ara kanal hiç yok**; birinci rotalarda gecikme yalnızca 5 Kasım'da var (2 gün), diğer 6'sında 0.
+      >   Başarı "gecikme ve zincir" sayesinde diye okunmamalı; sınırlılık olarak yazılmalı. Kaynak: `data/replay/2026-08-31/navigation.json`, `channel`, `lead_days`.
+      > - **N3 · s. 10, 13 · Hürmüz zinciri: "navigasyon yaklaşımının öngördüğü zincirin canlı bir örneği", "canlı dönemde bulunan".** Zinciri **algoritma bulmadı**: Brent 1 Aralık
+      >   şok değil (z = 1,41), navigasyon o hareket için çalışmadı. Bağlantı öğrencinin etiketinden ve analist denetiminden geliyor. **Doğrusu:** "elle kurulan, yaklaşımın
+      >   fikrine uyan bir örnek". Kaynak: `data/labels/canli_2026-12.json`, `oncul_olay` (`sok_mu: false`); `quant/causal/build.py:133`.
+      > - **N4 · s. 1, 5, 7 · Ortanca "sonuçlar görülmeden" seçildi.** Depo bunu **kanıtlamıyor**: ortanca kalibrasyonu ile geçmiş testinin sonuçları aynı commit'te
+      >   (`4ac2550`, 23 Aralık); "ortanca kalıyor" kararı da alternatiflerin sonuçları görüldükten sonra yazılmış. Mert gerçekten önce seçtiyse "öğrencinin beyanına göre" ya da
+      >   "alternatifler denenmeden önce" denmeli; seçmediyse cümle çıkmalı. **Mert'in cevabı gerekiyor.**
+      > - **N5 · s. 1, 8, 13 · "0/7" ile "5/6" karşılaştırması.** İki yöntem **farklı cevap anahtarıyla** ölçülüyor (parmak izi: tek kategori; navigasyon: ilk iki rotada kök hikâye).
+      >   Navigasyonun anahtarı, rotaları **görerek** inceleyen Denetçi'nin kararından türetildi; yani kör değil. 20 Kasım'daki iki vakada "doğru" sayılan 2. rotalar
+      >   Denetçi'den ONAY değil ŞÜPHELİ aldı. Sınırlılıklara yazılmalı. Aynı ölçüte en yakın sayı birinci rota: 3/6. Kaynak:
+      >   `data/labels/navigasyon_kokleri_2026-08-31.json`, `description`; `data/labels/replay_2026-08-31.json`; `audit_replay_2026-08-31.json`.
+      > - **N6 · s. 11 · "Rusya–Ukrayna savaşında petrol ve altın birlikte yükselmiştir (r = +0,51)."** Pozitif r, aynı günlerde aynı yöne hareket demektir. Tablodaki
+      >   dönemde (24 Şubat–30 Haziran 2022) Brent +%15,9, altın **−%6,2**. "COVID'de petrol ve hisseler birlikte düşmüş" de öyle: 20 Şubat–30 Haziran 2020'de Brent −%30,6,
+      >   Nasdaq-100 **+%5,5**. **Doğrusu:** "günlük hareketleri aynı yönlü olmuştur". Tarihler de raporda yazmıyor. Kaynak: `quant/backtest/correlation.py:20-24`; fiyatlar `data/cache/`.
+      > - **N7 · s. 4 · σ ve bant formülü iki model için de geçerliymiş gibi.** İma edilen oynaklık yalnızca **v1**'de. **v0**'ın σ'sı bir yıllık getirilerin düz standart sapması
+      >   (Brent %3,63; v1'de %2,89) ve v0'da yalnızca ±2σ bandı dondurulmuş. Bu yüzden Tablo 7'deki z (v0) ile z (v1) farklı σ ile ölçülüyor. Tablo 4–5 ile Şekil 5–6'daki
+      >   bantlar da yalnızca v1'in; yazılmalı. Kaynak: `quant/forecast/build.py:94,117`; `build_v1.py:143-147`; `quant/backtest/walkforward.py:114-135`.
+      > - **N8 · s. 5 · Zamanla azalan güven "0,25·0,5^(gün/7)".** Bütün olay–fiyat bağlantılarına uygulanmıyor; yalnızca kaynağın nedeni **açıkça yazmadığı**, yakınlığa dayanan
+      >   bağlantılara. Kaynaklı bağlantıda azalma yok. Sonuçları belirleyen sabitler de raporda yok: kaynak katmanı 0,90 / 0,80 / 0,40; olay–hikâye 0,90 / 0,70 / 0,40
+      >   (ipucuysa 0,60); aynı gün çarpanı 0,90. Bunlar veriden hesaplanmadı, elle seçildi. Kaynak: `quant/causal/graph.py:39-42`; `build.py:20-23, 138-174`.
+      > - **N9 · s. 1, 5 · "Gazeteci" ve "Denetçi" tek tip ajan gibi.** Tablo 6'yı besleyen haber arşivi API'deki Gazeteci'den değil, 29 Kasım'daki ajan denemesinden ("Gazeteci A/B")
+      >   geliyor; API ile yalnızca 3 gün tarandı. **Denetçi'nin depoda kodu yok**; 29 Kasım'da bir kez çalıştırıldı, tekrar üretilemez. Kaynak: `data/events/costs.csv`;
+      >   `generated_on` ve `audited_on` alanları; commit `7105ae2`.
+      > - **N10 · s. 5 · Canlı tahminler "her gün izlenmiştir".** Her işlem günü **ölçüldü**, ama takip 2, 23 ve 27 Aralık'ta topluca çalıştırıldı. **Doğrusu:** "her işlem günü için
+      >   ölçülmüştür". Tablo 3'te Aralık 2. ve 3. haftadaki X'ler için depoda kayıt yok (3–22 Aralık arası commit yok). Kaynak: `git log -- data/journal/baslangic`.
+      > - **N11 · s. 9 · Brent'in 87,94'e inmesi "85'e doğru dip aşamasıyla uyumludur".** Öğrencinin senaryosunda **önce** 100–110 testi var; 27 Kasım'dan sonra en yüksek kapanış
+      >   95,66. Yani ilk aşama gerçekleşmedi. Kaynak: `data/forecasts/human/BRENT_2026-11-28_baslangic.json`, `rationale`; takip CSV'si.
+      > - **N12 · s. 11 · "Öğrenci de Gazeteci ajanı da düşüşü … enflasyon verisine bağlamıştır."** Bağımsız iki görüş gibi; öğrenci Gazeteci'nin sonucunu **önceden görmüştü**.
+      >   Kaynak: `data/labels/canli_2026-12.json`, `kor_etiket: false`.
+      > - **N13 · s. 1 · "Yazılım ajanının her adımı öğrencinin onayıyla yapılmış".** İzin ayarı test, commit ve push'un **sormadan** yapılmasına izin veriyor. **Doğrusu:** "iş listesi
+      >   ve yöntem kararları öğrencinin onayıyla". Kaynak: `.claude/settings.json`; commit `c4f4b99`.
+      >
+      > **(3) KÜÇÜK**
+      >
+      > - **K1 · s. 16 · "altı sayfalık bir canlı pano".** Artık **yedi**; listeye "sözlük" eklenmeli. Kaynak: `quant/pano/site.py`.
+      > - **K2 · s. 6 · k ortalaması 1'e yakın, demek ki piyasa oynaklığı "doğru ölçtü".** Ortalamayı kriz çeyrekleri yukarı çekiyor: k'nın ortancası 0,80 / 0,87 / 0,90 ve 28 çeyreğin
+      >   yalnızca 7 / 7 / 10'unda k > 1. "Ortalamada yakın, tipik çeyrekte fazla" denmeli (girişteki Carr ve Wu cümlesiyle de uyumlu olur). Kaynak: `data/backtest/ceyrekler.csv`.
+      > - **K3 · s. 5 · "Eylül–Kasım döneminde bulunan yedi şok".** Deneme o dönemde **sekiz** şok buldu; 30 Kasım, 23 Kasım'la örtüştüğü için sayılmadı. Yazılmalı. Kaynak: `episodes.json`.
+      > - **K4 · s. 5, 7 · "28 çeyrek", "çeyrek sonu fiyatı".** Son çeyrek bitmedi: Brent ve altın 22 Aralık'a, Nasdaq 21 Aralık'a kadar. Kaynak: `ceyrekler.csv`, `horizon_end`.
+      > - **K5 · s. 4 · "bir yıllık veriyle kurulmuş".** Eğim 252 günle; v1'in model seçimi 378 günle. Kaynak: `quant/forecast/build_v1.py:97`.
+      > - **K6 · s. 4 · Geometrik dizi formülü.** φ = 1'de tanımsız (0/0); "φ = 1 ise r·h" eklenmeli. Üstel biçimde toplam, fiyata değil ln P'ye eklenir. Kaynak: `quant/mathlib/trend.py:68-72`;
+      >   `build_v1.py:74-79`.
+      > - **K7 · s. 3, Tablo 1 · z skoru satırı.** Kümülatif z'yi tanımlayıp 2,5 şok eşiğini ona bağlıyor; eşik yalnızca 1 ve 5 günlük z için. Panoda aynı hata 0c.1'de düzeltildi.
+      > - **K8 · s. 5, 12 · Olay pencereleri.** Buradaki z, 3. bölümdekinden farklı: önceki günün oynaklık endeksiyle ölçülür, tahmin yolu çıkarılmaz. ±1,14 iki standart hatadır
+      >   (2·√(10/31)); raporda "2" yazmıyor. 31 gün yalnızca orta/yüksek güvenli olaylar. Kaynak: `quant/causal/event_windows.py:33, 44-47, 98-100`.
+      > - **K9 · s. 10 · 0'a karşı 3 şok.** 30 Kasım'ın 5 günlük penceresi 27 Kasım'dan önce başlıyor; canlı takip onu ölçemezdi (`z5_canli` boş). Canlı σ ile de z ≈ 1,67 olurdu, sonuç değişmiyor.
+      > - **K10 · s. 8 · "haber ajansları … %7,6".** Bu değeri veren ajans tek: AP. Kaynak: `audit_replay_2026-08-31.json`.
+      > - **K11 · s. 5–6, Tablo 3.** Gazeteci 23 Aralık'ta iki kez daha çalıştı, "Aralık 4. hafta" X'i eksik; Denetçi yalnızca Kasım'da. Literatür taramasının depoda kaydı yok, bu yüzden
+      >   "tarihler kayıt tarihlerine dayanır" cümlesi o satır için geçerli değil. Kaynak: `costs.csv`; `git log`.
+      > - **K12 · biçim.** s. 1'de tematik alanın yanında taslak notu duruyor ("listeden seçilip kesinleştirilecek"). Şekil 5–6'nın açıklamasında "Mert" yazıyor, s. 16'daki adreslerde
+      >   kullanıcı adı var; yarışma kuralı raporda kimlik bilgisi yasaklıyorsa bunlar da sayılabilir. **Kuralı Mert kontrol etsin**, ben doğrulamadım.
+      >
+      > **Doğru çıkanlar:** kapsama, kalibrasyon ve hata sayıları; kontrat düzeltmesi (−10,94 → −6,57; −0,91 → +4,32); Tablo 6'daki güvenler ve kararlar; Tablo 7'nin son gün değerleri;
+      > korelasyonlar ve yıldızlar; 2025'teki +0,64; +0,09 ve ±1,14; Gazeteci maliyeti (0,86–1,94 USD); σ, OVX/VXN/GVZ ve öğrencinin hedefleri.
+      > **Kontrol edilemeyenler:** kaynakçadaki yayınların içeriği, dış haber sayıları (yalnızca `data/` içindeki kayıtla karşılaştırıldı), "öğrencinin kendi ifadeleriyle yeniden yazılmıştır" beyanı.
 
 ## Öncelik 1 (24 Aralık)
 
