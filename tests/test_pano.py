@@ -64,3 +64,16 @@ def test_note_html_nests_lists_and_escapes():
 
     html = note_html("**Başlık**\n- bir\n  devamı\n- iki\n  - alt <b>")
     assert html == "<p><strong>Başlık</strong></p><ul><li>bir devamı</li><li>iki<ul><li>alt &lt;b&gt;</li></ul></li></ul>"
+
+
+def test_qr_image_matches_site_address_and_prints_at_least_3_cm():
+    import matplotlib.image as mpimg
+
+    from quant.config import FIGURE_DIR
+
+    qr = _script("build_qr")
+    img = mpimg.imread(FIGURE_DIR / "qr_pano.png")
+    img = img if img.ndim == 2 else img[..., 0]
+    code = img[::qr.SCALE, ::qr.SCALE][qr.BORDER:-qr.BORDER, qr.BORDER:-qr.BORDER]
+    assert (code < 0.5).astype(int).tolist() == [list(row) for row in qr.make_qr().matrix]
+    assert code.shape[0] * qr.SCALE / qr.DPI * 2.54 >= 3

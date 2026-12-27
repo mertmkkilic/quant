@@ -69,7 +69,10 @@ Rapor 28 Aralık'ta TÜBİTAK'a gidiyor. Baş analist bu akşam raporu yazıyor;
       >   "Mert'in etiketi" yalnızca son 3 vakada ve birebir.
       > - Pano kendi kendine veri çekmez (0.6 yapılmadı): yeni kapanış için karne ve takip komutları çalıştırılıp push edilmeli.
       > - Tahminlerin 28 Kasım'da gönderildiği GitHub'ın sunucu kaydıyla doğrulandı (depo Activity sayfası: 28 Kasım, 18:16 ve 19:58 UTC).
-- [ ] **0.5 QR kod.** Pano adresi için siyah-beyaz QR kod: `data/report_figures/qr_pano.png` (300 dpi, en az 3 cm basılacak). Adres canlıya çıkmadan da üretilebilir.
+- [x] **0.5 QR kod.** Pano adresi için siyah-beyaz QR kod: `data/report_figures/qr_pano.png` (300 dpi, en az 3 cm basılacak). Adres canlıya çıkmadan da üretilebilir.
+      > **Not (27 Aralık):** `scripts/build_qr.py` → `data/report_figures/qr_pano.png` (300 dpi, 592 piksel = 5,0 cm, boş kenar dahil).
+      > Kod bağımsız bir okuyucuyla (OpenCV) çözüldü ve pano adresini verdi. 3 cm'ye küçültülebilir; çevresindeki beyaz kenar kırpılmamalı.
+      > Yeni geliştirme bağımlılığı: `segno`.
 - [ ] **0.6 Otomatik günlük güncelleme: YAPMA.** Teslimden sonra (29 Aralık+) ele alınacak.
 
 ## Öncelik 1 (24 Aralık)
