@@ -231,6 +231,27 @@ Metinlerde bir hata ya da veriyle çelişki görürsen düzeltme, handoff'a yaz.
       > **Doğru çıkanlar:** kapsama, kalibrasyon ve hata sayıları; kontrat düzeltmesi (−10,94 → −6,57; −0,91 → +4,32); Tablo 6'daki güvenler ve kararlar; Tablo 7'nin son gün değerleri;
       > korelasyonlar ve yıldızlar; 2025'teki +0,64; +0,09 ve ±1,14; Gazeteci maliyeti (0,86–1,94 USD); σ, OVX/VXN/GVZ ve öğrencinin hedefleri.
       > **Kontrol edilemeyenler:** kaynakçadaki yayınların içeriği, dış haber sayıları (yalnızca `data/` içindeki kayıtla karşılaştırıldı), "öğrencinin kendi ifadeleriyle yeniden yazılmıştır" beyanı.
+      >
+      > **İkinci kontrol (27 Aralık gecesi, PDF 21.58 sürümü, 17 sayfa).** 33 maddenin **30'u düzeltilmiş**, 3'ü kısmen; ayrıca düzeltmelerle gelen 4 yeni bulgu var.
+      > - **Düzeltilmiş:** Y1–Y8, N1–N6, N8–N13, K1–K10. (Y8 bu listedeki kalanlar da işlenince tam doğru olur. N4'ün eski cümlesi düzeldi, ama yerine gelen gerekçe yanlış: E1.)
+      > - **Kısmen:**
+      >   - **N7:** v0/v1 farkı, Tablo 4 ve Şekil 1 tamam; **Şekil 5–6'nın açıklamasında** bantların yalnızca v1'e ait olduğu hâlâ yazmıyor.
+      >   - **K11:** Gazeteci ve Denetçi tamam; "Canlı takip ölçümleri (toplu çalıştırma: 2, 23, 27 Aralık)" satırında **Kasım 4. haftada da X** var. Satırın kendi tarihleriyle
+      >     çelişiyor; ilk çalıştırma 2 Aralık (commit `d509d80`). O X silinmeli.
+      >   - **K12:** s. 1'deki "(başvuru sistemindeki listeden seçilip kesinleştirilecek)" notu, Şekil 5–6'daki "Mert" ve s. 17'deki kullanıcı adı duruyor. İsim kuralı Mert'in kararı.
+      > - **Yeni bulgular:**
+      >   - **E1 · YANLIŞ · s. 5 · "İlk denemede ortalama kullanılmış; tek bir aşırı çeyrek (COVID) … (bir çeyrekte bant genişliği %16.000'i aştı) … ortanca seçilmiştir."**
+      >     Patlamayı ortanca çözmez. Böyle bir genişlik yalnızca Brent 2020-Ç2'de, k **tek bir** önceki çeyrekten (2,96) alınınca çıkıyor; tek sayının ortalaması da ortancası da aynıdır:
+      >     ikisi de **%15.588** veriyor. Sorunu çözen, **en az dört önceki çeyrek** kuralı: bu kuralla en geniş bant ortalamada %130, ortancada %99 (ikisi de Brent 2026-Ç2).
+      >     Ayrıca "%16.000" ve ilk deneme depoda kayıtlı değil (yalnızca `tests/test_backtest.py:60`'ta sayısız bir not var) ve bugünkü veriyle eşik aşılmıyor.
+      >     **Doğrusu:** "k yalnızca bir önceki çeyrekten hesaplandığında COVID çeyreği bandı aşırı genişlettiği için en az dört önceki çeyrek şartı konmuş; aşırı değerlere dayanıklı olduğu
+      >     için de ortalama yerine ortanca seçilmiştir." Sayı istenirse "%15.000'in üzerinde". Kaynak: `quant/backtest/walkforward.py:88, 132`; `data/backtest/ceyrekler.csv`
+      >     (exp(2·k·σ·√gün) − 1; σ_realized / sigma_used).
+      >   - **E2 · YANILTICI · s. 5 · "81 olay … iki bağımsız ajan taramasıyla".** İki ajan aynı işi bağımsız yapmadı: A 2026 hikâyelerini (45 olay), B Ekim–Kasım olaylarını (36) topladı.
+      >     5 olay kimliği iki dosyada da var, yani **81 kayıt, 76 farklı kimlik**. "81 kayıt" ve "işi bölüşen iki ajan" denmeli. "Sohbet arayüzünde" ve "aynı talimatlarla" ifadelerinin
+      >     depoda kanıtı yok; Mert doğrulasın. (81'i "olay" diye ben de yazmıştım, Y4; düzeltiyorum.) Kaynak: `data/events/stories_2026.json`, `events_2026-10_2026-11.json`.
+      >   - **E3 · KÜÇÜK · s. 12 · İran savaşında petrol "ters yönlü olmuştur (−0,29 ve −0,31)".** Bunlar zayıf korelasyon; "ters yönlü olma eğilimi göstermiştir" denmeli.
+      >   - **E4 · KÜÇÜK · yazım · s. 6 "kalan yedi epizodunun" → "epizodun"; s. 5 "zamana yakınlığa" → "zaman yakınlığına".**
 
 ## Öncelik 1 (24 Aralık)
 
