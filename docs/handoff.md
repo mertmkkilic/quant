@@ -75,6 +75,9 @@ Rapor 28 Aralık'ta TÜBİTAK'a gidiyor. Baş analist bu akşam raporu yazıyor;
       > Yeni geliştirme bağımlılığı: `segno`.
 - [ ] **0.6 Otomatik günlük güncelleme: YAPMA.** Teslimden sonra (29 Aralık+) ele alınacak.
 
+> **Öncelik 0 tamamlandı (27 Aralık).** 0.1–0.5 bitti; 0.6 bilinçli olarak yapılmadı (teslimden sonra).
+> 0.2 kararı (Mert): `CLAUDE.md` 4. satırdaki kişisel bilgiler çıkarıldı, GitHub kullanıcı adı olduğu gibi kaldı.
+
 ## Öncelik 1 (24 Aralık)
 
 - [x] **Tahmin karnesi (canlı ara sonuç).** v0, v1 ve Mert'in tahminleri için bugünkü durum: son kapanış,
